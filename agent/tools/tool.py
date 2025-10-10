@@ -1,0 +1,112 @@
+import dotenv
+import hashlib
+import numpy as np
+from typing import Optional, Type, Any
+from langchain.tools import BaseTool
+from pydantic import BaseModel, Field, PrivateAttr
+from langchain_community.vectorstores import FAISS
+import json
+from collections import defaultdict
+
+dotenv.load_dotenv()
+
+# Define GraphState here to avoid circular import
+# get vector from faiss
+# ################# retrieve similarity document #############
+"""
+initiaal retriever
+def retriever(state: GraphState) -> GraphState:
+    # get user input embedding
+    result = vectorstors.similarity_search(state["query"])
+    # fatch the suit doc
+    fact = [doc.page_content for doc in result]
+    return {**state, "facts":fact}
+"""
+
+# use baseTool to define a custom tool
+# identify the tool parameter
+# define reduce duplicate funciton
+def _h(s):
+    return hashlib.sha1(s.strip().lower().encode("utf-8")).hexdigest()
+def _norm(v):
+    v = np.array(v, dtype=np.float32)
+    return v / (np.linalg.norm(v) + 1e-5)
+
+def cleaned_reult(query, store, k = 8, fetch_k = 50, near = 0.95, per_doc = 3):
+    # get similarity by useing MMR or SSS the best candidate is MMR
+    try:
+        docs = store.max_marginal_relevance_search(query, k = k, fetch_k = fetch_k, lambda_mult = 0.4)
+    except Exception:
+        docs = [d for d, _ in store.similarity_search_with_score(query, k = fetch_k)]
+    
+    # drop duplicate
+    unq, seen_id, seen_hash, kept_vecs = [], set(), set(), []
+    for d in docs:
+        key = (d.metadata.get("doc_id"), d.metadata.get("page", 0))
+        if key in seen_id:
+            continue
+        h = _h(d.page_content)
+        if h in seen_hash:
+            continue
+        v =_norm(store.embedding_function.embed_query(d.page_content))
+        if kept_vecs and max( v @ kv for kv in kept_vecs) >= near:
+            continue
+        seen_id.add(key)
+        seen_hash.add(h)
+        unq.append(d)
+        kept_vecs.append(v)
+    bucket = defaultdict(list)
+    for d in unq:
+        bucket[d.metadata["doc_id"]].append(d)
+    out = []
+    for _, arr in bucket.items():
+        out.extend(arr[:per_doc])
+    return out[:k]
+    
+
+class SearchArgs(BaseModel):
+    q: str = Field(
+        ...,
+        description="Natural-language query to retrieve facts for.",
+    )
+    k: int = Field(
+        3,
+        ge=1,
+        le=50,
+        description="Top-k doces to retrievet",
+    )
+
+# use BaesTool DIY a  retrieve tool
+class SearchTool(BaseTool):
+    name: str = "search_facts"
+    args_schema: Type[BaseModel] = SearchArgs
+    description: str = "Retrieve top-k facts from local FAISS and return a newline-joined text."
+    
+    _vstore: Any = PrivateAttr()
+    #_k_default: int = PrivateAttr(default=3)
+    
+    def __init__(self, vstore, **kwargs):
+        # **kwargs will combine the other parameters to a dic and send to BaseTool
+        super().__init__(**kwargs)
+        # vectore an the top k number
+        self._vstore = vstore
+        #self._k_default = k_default
+
+    def _run(self, q: str, k: Optional[int] = None) -> str:
+        # get vector from faiss
+        #kk = k if k is not None else self._k_default
+        result = cleaned_reult(q,self._vstore)
+        item = []
+        for i in result:
+            item.append({
+                "page_content": i.page_content,
+                "source": getattr(i, "matadata", {}).get("source"),
+                "doc_id": getattr(i, "matadata", {}).get("doc_id"),
+                "page": getattr(i, "matadata", {}).get("page",0),
+            })
+        
+        return json.dumps({"results": item})
+
+    async def _arun(self, q: str, k: Optional[int] = None) -> str:
+        return self._run(q,k)
+    

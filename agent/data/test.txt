@@ -1,0 +1,18 @@
+LangGraph is a framework for building stateful, multi-actor applications with LLMs.
+It extends LangChain by adding the ability to create cyclical graphs.
+LangGraph is great for building agent systems and complex workflows.
+
+The main components of LangGraph are StateGraph, nodes, edges, and checkpoints.
+StateGraph allows you to define the structure of your application.
+Nodes represent different processing steps in your workflow.
+Edges connect nodes and define the flow of execution.
+
+Checkpoints enable persistence and allow you to save and resume graph execution.
+This is useful for long-running processes and error recovery.
+
+LangGraph supports conditional edges for dynamic routing based on state.
+You can use it to build RAG systems, multi-agent systems, and complex chatbots.
+
+The framework integrates seamlessly with LangChain tools and chains.
+It provides built-in support for memory and conversation history.
+LangGraph is ideal for production-grade AI applications.
