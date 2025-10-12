@@ -11,11 +11,12 @@ from operator import add
 # citiations is the citation of the retrieved document
 class GraphState(TypedDict):
     query: str
-    facts: Annotated[list, add]
+    facts: List[str]
     output: str
     chat_history: List[BaseMessage]
     message: List[BaseMessage]
     suggest_question: List[str]
-    citations: Annotated[list, add]
+    citations: List[dict]
+    LongMemory_store: List[dict]
     
     

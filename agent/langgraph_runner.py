@@ -5,7 +5,7 @@ from langgraph.checkpoint.memory import MemorySaver
 from langchain_core.messages import HumanMessage
 from State import GraphState
 from generator.generate import generate_response
-from memory.memory import get_memory
+from memory.RedisMemory import ShortMemory, LongMemory
 from planner.planning import plan
 from tools.tool_box import TOOL_LIST
 from tools.Tool_result_col import Tool_result_col
@@ -38,12 +38,6 @@ def tool_wrapper(state: GraphState):
     state["message"] = updated_messages
     return state
 
-# beacuse the facts and citations will accumulate in continue conversation so make a clean node to delete them
-# deprecated
-def clean_state(state: GraphState):
-    state["facts"] = []
-    state["citations"] = []
-    return state
 
 graph = StateGraph(GraphState)
 graph.add_node("plan", plan)
@@ -64,14 +58,16 @@ memory = MemorySaver()
 agent_chain = graph.compile(checkpointer=memory)
 
 def run_agent(query: str, session_id: str = "default"):
-    """Run the agent with in-memory state (no Redis)"""
+    # Create memory
+    short_memory = ShortMemory(session_id=session_id)
 
+    short_memory.add_Hmessage(query)
     # Create initial state
     initial_state = {
         "query": query,
         "facts": [],
         "output": "",
-        "chat_history": [],
+        "chat_history": [short_memory.get_history()],
         "message": [HumanMessage(content=query)],
         "suggest_question": [],
         "citations": []
@@ -80,5 +76,7 @@ def run_agent(query: str, session_id: str = "default"):
     # Run the agent
     config = {"configurable": {"thread_id": session_id}}
     result = agent_chain.invoke(initial_state, config=config)
-
+    # Update short memory
+    short_memory.add_Amessage(result["output"])
+    print(result["chat_history"])
     return result

@@ -20,9 +20,9 @@ def agent(query: str, session_id: str = "default"):
         print("=" * 60)
         print(f"\nAnswer:\n{result.get('output', 'No output generated')}")
         print("\n" + "=" * 60)
-        print(f"\nContext:\n{result.get('facts', 'No facts generated')[:5]}")
+        print(f"\nContext:\n{result.get('facts', 'No facts generated')[:1]}")
         print("\n" + "=" * 60)
-        print(f"\citations:\n{result.get('citations', 'No citations generated')[:5]}")
+        print(f"\citations:\n{result.get('citations', 'No citations generated')[:1]}")
 
         if result.get('suggest_question'):
             print(f"\n\nSuggested follow-up questions:")

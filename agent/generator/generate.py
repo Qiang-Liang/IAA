@@ -66,16 +66,9 @@ def generate_response(state: GraphState) -> GraphState:
         main = full_text
         suggestions = []
     
-    # the chat history 
-    update_history = state.get("chat_history", []) + [
-        HumanMessage(content=state["query"]),
-        AIMessage(content=main)
-    ]
-    
     return {
         **state,
         "output" : main,
-        "chat_history": update_history,
         "suggest_question":suggestions
     }
     
