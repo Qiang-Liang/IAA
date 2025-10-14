@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+}
+
+@keyframes dot-flash {
+  0% { opacity: 0.2; }
+  20% { opacity: 1; }
+  100% { opacity: 0.2; }
+}
+
+.animate-dots::after {
+  content: "...";
+  animation: dot-flash 1.2s infinite;
+}

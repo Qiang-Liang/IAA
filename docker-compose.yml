@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  redis:
+    image: redis:7
+    ports:
+      - "6380:6380"
+    command: ["redis-server", "--appendonly", "yes"]
+    restart: unless-stopped
+    networks:
+      - academic-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  academic-advisor:
+    build: .
+    ports:
+      - "3901:3900"
+    volumes:
+      # Mount the database file to persist data
+      - ./backend/app/unsw_academic.db:/app/backend/app/unsw_academic.db
+      # Mount the .env file for Redis configuration
+      - ./agent/.env:/app/agent/.env
+      # Optional: Mount the entire agent folder if you want to update AI models
+      # - ./agent:/app/agent
+    environment:
+      - FLASK_ENV=production
+      - PYTHONUNBUFFERED=1
+      - FLASK_DEBUG=1
+      - REDIS_HOST=redis  # Use the service name for internal Docker network
+      - REDIS_PORT=6379
+      - REDIS_DB=0
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    # Force logging to be displayed
+    tty: true
+    stdin_open: true
+    networks:
+      - academic-network
+
+networks:
+  academic-network:
+    driver: bridge

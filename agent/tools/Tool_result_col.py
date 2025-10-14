@@ -33,8 +33,10 @@ def Tool_result_col(state: GraphState) -> GraphState:
     # this only thge attribute not exist create it not reset it
     state.setdefault("facts",[])
     state.setdefault("citations",[])
+    
     #print(items)
     # in the item have page_content, source, doc_id, page 4 attributes
+    
     for i in items:
         # Handle different formats of tool results
         if "page_content" in i:
@@ -54,6 +56,10 @@ def Tool_result_col(state: GraphState) -> GraphState:
 
 # function for long memory extracted result and change graph state
 def Longmemory_extract(tool_name, payload):
-    if tool_name =="SearchTool" and payload is not None:
-        pass
-    pass
+    if tool_name =="SearchTool":
+        # preprocess the long memory fields 
+        return {
+            "type": "fact",
+            "topic": "UNSW handbook",
+            "content": payload["text_content"],
+        }

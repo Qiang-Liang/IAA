@@ -1,0 +1,3230 @@
+{
+  "area": "Engineering Science",
+  "study_level": "Postgraduate",
+  "program_code": "8338",
+  "program_name": "Engineering Science",
+  "program_uoc": "96",
+  "program_link": "https://www.handbook.unsw.edu.au/postgraduate/programs/2025/8338",
+  "program_faculty": "Faculty of Engineering",
+  "year": "2025",
+  "specializations": [
+    {
+      "specialization_code": "BIOMFS",
+      "specialization_name": "Biomedical Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/BIOMFS",
+      "structures": [
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "PHSL2121",
+                "PHSL2221",
+                "ANAT2511",
+                "BABS1201"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Core",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "BIOM9410",
+                "BIOM9332"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9810",
+                "GSOE9997",
+                "GSOE9712",
+                "GSOE9830",
+                "GSOE9820",
+                "GSOE9340"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "BIOM9910",
+                "BIOM9310",
+                "BIOM9610",
+                "BIOM9920",
+                "BIOM9561",
+                "BIOM9420",
+                "BIOM9640"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Master Project (Half Time)",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "BIOM9020",
+                "BIOM9021"
+              ]
+            },
+            {
+              "sub_category": "One of the following:",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "GSOE9220",
+                "GSOE9010",
+                "GSOE9011"
+              ]
+            },
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "BIOM9914"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "BIOM9027",
+                "MECH9650",
+                "BIOM9551",
+                "BIOM9450",
+                "BINF9020",
+                "BIOM9311",
+                "BIOM9660",
+                "BIOM9621",
+                "BIOM9650",
+                "BIOM9333",
+                "BIOM9541",
+                "BIOM9711",
+                "BIOM9701"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CEICKS",
+      "specialization_name": "Chemical Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CEICKS",
+      "structures": [
+        {
+          "course_category": "Engineering Technical Management Core Course",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CEIC8204"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": " Engineering Technical Management Elective Courses",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9888",
+                "GSOE9712",
+                "GSOE9510",
+                "GSOE9830",
+                "GSOE9820",
+                "CVEN9892",
+                "GSOE9810",
+                "GSOE9340",
+                "CVEN9701",
+                "GSOE9997",
+                "CVEN9731",
+                "CEIC4000",
+                "FOOD9104",
+                "GSOE9017",
+                "GSOE9210"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Elective Courses",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CEIC8105",
+                "CEIC6711",
+                "CHEN6706",
+                "CEIC8102",
+                "FOOD8450",
+                "CEIC6789",
+                "CEIC4954",
+                "CHEN6701",
+                "CEIC8341",
+                "FOOD8801"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core Courses",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CEIC3006",
+                "CEIC3004",
+                "CEIC3005"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Product Design Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CEIC9007",
+                "CEIC9008"
+              ]
+            },
+            {
+              "sub_category": "Research Project ",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CEIC9451",
+                "CEIC9452"
+              ]
+            },
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "GSOE9011",
+                "GSOE9010"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Elective Courses",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9111",
+                "CEIC8104",
+                "CEIC6713",
+                "GSOE9997",
+                "FOOD8010",
+                "CEIC6714",
+                "CHEN6703",
+                "CEIC6712"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Core Courses",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "CEIC6711",
+                "CEIC8105"
+              ]
+            },
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "CHEN6701",
+                "CHEN6706",
+                "CEIC8102",
+                "FOOD8801",
+                "CEIC8341"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENXT",
+      "specialization_name": "Civil Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENXT",
+      "structures": [
+        {
+          "course_category": "Foundational Core Courses",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9625",
+                "CVEN3304",
+                "CVEN9525",
+                "CVEN3303"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Courses",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9513",
+                "CVEN9701",
+                "CVEN9421",
+                "CVEN9872",
+                "CVEN9522",
+                "CVEN9887",
+                "CVEN9524",
+                "CVEN9731",
+                "CVEN9526",
+                "CVEN9512",
+                "GEOS9016",
+                "CVEN9806",
+                "CVEN9888",
+                "CVEN9840",
+                "CVEN9802",
+                "CVEN9620",
+                "CVEN9886",
+                "CVEN9742",
+                "CVEN9855",
+                "CVEN9857",
+                "CVEN9809",
+                "CVEN9723",
+                "CVEN9611",
+                "CVEN9743",
+                "CVEN9885",
+                "CVEN9422",
+                "CVEN9702",
+                "CVEN9407",
+                "GMAT9600",
+                "CVEN9630",
+                "CVEN9892",
+                "CVEN9824",
+                "CVEN9744",
+                "CVEN9822",
+                "GMAT9606",
+                "CVEN9820",
+                "CVEN9510",
+                "GMAT9205",
+                "CVEN9856",
+                "CVEN9511",
+                "CVEN9640",
+                "CVEN9415",
+                "CVEN9405",
+                "CVEN9521",
+                "CVEN9818",
+                "CVEN9826",
+                "CVEN9612",
+                "CVEN9741"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management Course",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9820",
+                "MANF6860",
+                "GSOE9997",
+                "GSOE9510",
+                "GSOE9830",
+                "COMP9021",
+                "SOLA9103",
+                "CVEN9888",
+                "CVEN9723",
+                "GSOE9445",
+                "GSOE9712",
+                "GSOE9810",
+                "CVEN9731",
+                "GSOE9360",
+                "GSOE9210",
+                "CEIC8204",
+                "MATH5165",
+                "MANF9400",
+                "GSOE9017",
+                "GSOE9340",
+                "CVEN9701",
+                "MANF9472",
+                "CVEN9892"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Project/Capstone Courses",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CVEN9453",
+                "CVEN9451",
+                "CVEN9452"
+              ]
+            },
+            {
+              "sub_category": "Masters Practice Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CVEN9050",
+                "CVEN9051"
+              ]
+            },
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9010",
+                "GSOE9220",
+                "GSOE9011"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN4706",
+                "CVEN4800",
+                "GMAT9205",
+                "CVEN9818",
+                "CVEN9640",
+                "CVEN9857",
+                "CVEN4202",
+                "CVEN9611",
+                "CVEN9741",
+                "CVEN9415",
+                "CVEN4504",
+                "CVEN9840",
+                "CVEN4103",
+                "CVEN4503",
+                "CVEN4102",
+                "CVEN4309",
+                "CVEN9405",
+                "CVEN9731",
+                "CVEN9710",
+                "CVEN4507",
+                "CVEN4204",
+                "CVEN4201",
+                "CVEN9885",
+                "GMAT9600",
+                "CVEN9743",
+                "CVEN9513",
+                "CVEN9701",
+                "CVEN9824",
+                "CVEN9612",
+                "CVEN4104",
+                "CVEN9522",
+                "CVEN9630",
+                "CVEN4703",
+                "CVEN9511",
+                "CVEN9802",
+                "CVEN9856",
+                "CVEN9872",
+                "CVEN9886",
+                "CVEN9512",
+                "GEOS9016",
+                "CVEN9742",
+                "CVEN9422",
+                "CVEN9888",
+                "CVEN9820",
+                "CVEN4308",
+                "CVEN9822",
+                "CVEN9702",
+                "CVEN9421",
+                "CVEN9892",
+                "CVEN4301",
+                "CVEN4405",
+                "CVEN9524",
+                "CVEN9826",
+                "CVEN4705",
+                "CVEN9723",
+                "CVEN4404",
+                "CVEN9887",
+                "CVEN9806",
+                "CVEN9855",
+                "CVEN9521",
+                "CVEN9744",
+                "CVEN9809",
+                "YENG5581",
+                "CVEN9620",
+                "CVEN4402",
+                "CVEN9407",
+                "GMAT9606"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENOS",
+      "specialization_name": "Environmental Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENOS",
+      "structures": [
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "30",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN4404",
+                "CVEN9612",
+                "CVEN4103",
+                "CVEN9886",
+                "CVEN4705",
+                "CVEN9405",
+                "CVEN9885",
+                "CVEN4504",
+                "CVEN9881",
+                "CVEN4102",
+                "CVEN4706",
+                "CVEN9856",
+                "GMAT9600",
+                "CVEN9630",
+                "CVEN9620",
+                "CVEN9892",
+                "GMAT9606",
+                "CVEN4703",
+                "YENG5581",
+                "CVEN9415",
+                "GSOE9740",
+                "GMAT9205",
+                "CVEN9857",
+                "CVEN9855",
+                "CVEN9640",
+                "CVEN4405",
+                "CVEN9407",
+                "CVEN4104",
+                "CVEN4503",
+                "CVEN4507",
+                "CVEN4800",
+                "CVEN9611",
+                "CVEN9887",
+                "CVEN4402",
+                "CVEN9888",
+                "CVEN9872"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9892",
+                "CVEN9887",
+                "CVEN9888",
+                "CVEN9885",
+                "CVEN9886"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9625"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9731",
+                "CVEN9701",
+                "MANF6860",
+                "SOLA9103",
+                "GSOE9830",
+                "MATH5165",
+                "CEIC8204",
+                "CVEN9723",
+                "COMP9021",
+                "GSOE9017",
+                "GSOE9340",
+                "GSOE9210",
+                "GSOE9712",
+                "CVEN9888",
+                "MANF9400",
+                "GSOE9445",
+                "GSOE9810",
+                "CVEN9892",
+                "GSOE9997",
+                "GSOE9360",
+                "GSOE9820",
+                "GSOE9510",
+                "MANF9472"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Project/Capstone",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9220",
+                "GSOE9011",
+                "GSOE9010"
+              ]
+            },
+            {
+              "sub_category": "Masters Practice Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9051",
+                "CVEN9050"
+              ]
+            },
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9451",
+                "CVEN9452",
+                "CVEN9453"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9857",
+                "CVEN9612",
+                "GMAT9600",
+                "CVEN9620",
+                "CVEN9510",
+                "CVEN9892",
+                "CVEN9415",
+                "GMAT9606",
+                "CVEN9856",
+                "CVEN9888",
+                "GSOE9740",
+                "CVEN9855",
+                "CVEN9881",
+                "CVEN9611",
+                "CVEN9885",
+                "CVEN9630",
+                "CVEN9640",
+                "CVEN9886",
+                "CVEN9407",
+                "CVEN9872",
+                "CVEN9405",
+                "CVEN9887",
+                "GMAT9205"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENTT",
+      "specialization_name": "Geotechnical Engineering and Engineering Geology (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENTT",
+      "structures": [
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "30",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9888",
+                "CVEN9512",
+                "CVEN9513",
+                "CVEN4102",
+                "CVEN9806",
+                "CVEN9855",
+                "CVEN9521",
+                "CVEN9702",
+                "CVEN9620",
+                "CVEN9611",
+                "CVEN9744",
+                "CVEN4204",
+                "CVEN9741",
+                "CVEN4301",
+                "CVEN9522",
+                "CVEN9742",
+                "CVEN9818",
+                "CVEN9511",
+                "CVEN9612",
+                "CVEN9407",
+                "CVEN9723",
+                "CVEN9524",
+                "CVEN9701",
+                "CVEN9820",
+                "CVEN9415",
+                "CVEN9640",
+                "CVEN9802",
+                "CVEN9421",
+                "CVEN9531",
+                "CVEN9824",
+                "GMAT9205",
+                "CVEN9422",
+                "CVEN9892",
+                "CVEN9630",
+                "CVEN9809",
+                "CVEN4201",
+                "CVEN9710",
+                "CVEN9405",
+                "CVEN4308",
+                "GMAT9606",
+                "CVEN9822",
+                "YENG5581",
+                "CVEN9743",
+                "CVEN4202",
+                "CVEN9826",
+                "CVEN9840",
+                "CVEN9731",
+                "GMAT9600"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9526",
+                "CVEN9510",
+                "CVEN9521",
+                "CVEN9524",
+                "CVEN9512",
+                "CVEN9522",
+                "CVEN9513",
+                "CVEN9511",
+                "CVEN9531"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Project/Capstone",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9453",
+                "CVEN9451",
+                "CVEN9452"
+              ]
+            },
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9011",
+                "GSOE9220",
+                "GSOE9010"
+              ]
+            },
+            {
+              "sub_category": "Masters Practice Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9050",
+                "CVEN9051"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9525"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9407",
+                "CVEN9513",
+                "GMAT9600",
+                "CVEN9723",
+                "CVEN9521",
+                "CVEN9822",
+                "CVEN9630",
+                "CVEN9731",
+                "GMAT9205",
+                "CVEN9855",
+                "CVEN9415",
+                "CVEN9802",
+                "CVEN9742",
+                "CVEN9405",
+                "CVEN9421",
+                "CVEN9522",
+                "CVEN9524",
+                "CVEN9806",
+                "CVEN9826",
+                "CVEN9701",
+                "CVEN9820",
+                "CVEN9888",
+                "CVEN9640",
+                "CVEN9743",
+                "CVEN9840",
+                "CVEN9702",
+                "CVEN9611",
+                "CVEN9744",
+                "CVEN9809",
+                "CVEN9531",
+                "CVEN9741",
+                "CVEN9892",
+                "CVEN9818",
+                "CVEN9512",
+                "GMAT9606",
+                "CVEN9710",
+                "CVEN9824",
+                "CVEN9620",
+                "CVEN9422",
+                "CVEN9511",
+                "CVEN9612"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9731",
+                "SOLA9103",
+                "GSOE9445",
+                "GSOE9712",
+                "CVEN9888",
+                "CEIC8204",
+                "MANF9400",
+                "MANF9472",
+                "CVEN9723",
+                "COMP9021",
+                "CVEN9892",
+                "GSOE9210",
+                "MATH5165",
+                "GSOE9340",
+                "GSOE9830",
+                "GSOE9810",
+                "GSOE9997",
+                "GSOE9360",
+                "GSOE9017",
+                "MANF6860",
+                "GSOE9820",
+                "GSOE9510",
+                "CVEN9701"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENES",
+      "specialization_name": "Project Management (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENES",
+      "structures": [
+        {
+          "course_category": "Research/Professional Core",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Practice Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9050",
+                "CVEN9051"
+              ]
+            },
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9453",
+                "CVEN9451",
+                "CVEN9452"
+              ]
+            },
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9010",
+                "GSOE9220",
+                "GSOE9011"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9723",
+                "CVEN9744",
+                "CVEN9742",
+                "CVEN9702",
+                "CVEN9743",
+                "CVEN9731",
+                "CVEN9741",
+                "CVEN9710",
+                "CVEN9701"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9510",
+                "CVEN9887",
+                "GMAT9600",
+                "CVEN9524",
+                "CVEN9407",
+                "CVEN9415",
+                "CVEN9422",
+                "CVEN9855",
+                "CVEN9826",
+                "CVEN9809",
+                "CVEN9744",
+                "CVEN9818",
+                "CVEN9885",
+                "CVEN9522",
+                "CVEN9701",
+                "GEOS9016",
+                "CVEN9822",
+                "CVEN9824",
+                "CVEN9512",
+                "CVEN9741",
+                "CVEN9856",
+                "CVEN9630",
+                "CVEN9820",
+                "CVEN9857",
+                "CVEN9723",
+                "CVEN9620",
+                "CVEN9405",
+                "CVEN9743",
+                "CVEN9731",
+                "CVEN9611",
+                "CVEN9421",
+                "CVEN9513",
+                "CVEN9526",
+                "CVEN9511",
+                "GMAT9205",
+                "CVEN9806",
+                "CVEN9892",
+                "CVEN9888",
+                "CVEN9521",
+                "CVEN9640",
+                "CVEN9886",
+                "CVEN9802",
+                "GMAT9606",
+                "CVEN9710",
+                "CVEN9742",
+                "CVEN9872",
+                "CVEN9840",
+                "CVEN9612"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "30",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GMAT9205",
+                "CVEN9640",
+                "CVEN9886",
+                "CVEN9824",
+                "CVEN4301",
+                "GMAT9606",
+                "CVEN9630",
+                "CVEN9826",
+                "CVEN4800",
+                "CVEN9892",
+                "CVEN9640",
+                "CVEN9885",
+                "CVEN9888",
+                "CVEN9620",
+                "CVEN9524",
+                "CVEN9887",
+                "CVEN4308",
+                "CVEN4201",
+                "CVEN9744",
+                "CVEN9820",
+                "CVEN4706",
+                "GEOS9016",
+                "GMAT9600",
+                "CVEN9802",
+                "CVEN9710",
+                "CVEN4204",
+                "CVEN9742",
+                "CVEN9407",
+                "CVEN4504",
+                "CVEN9818",
+                "CVEN9513",
+                "CVEN9855",
+                "CVEN4404",
+                "CVEN9809",
+                "CVEN4503",
+                "CVEN4202",
+                "CVEN9405",
+                "CVEN9521",
+                "CVEN4402",
+                "CVEN9512",
+                "CVEN9701",
+                "CVEN9422",
+                "CVEN9612",
+                "CVEN9741",
+                "CVEN9511",
+                "CVEN9723",
+                "CVEN9611",
+                "CVEN4507",
+                "CVEN9415",
+                "CVEN4405",
+                "CVEN9857",
+                "CVEN9806",
+                "CVEN4309",
+                "CVEN9743",
+                "YENG5581",
+                "CVEN9421",
+                "CVEN9822",
+                "CVEN9702",
+                "CVEN9872",
+                "CVEN4103",
+                "CVEN9840",
+                "CVEN4705",
+                "CVEN4102",
+                "CVEN4104",
+                "CVEN9731",
+                "CVEN4703",
+                "CVEN9522",
+                "CVEN9856"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CEIC8204",
+                "MANF9472",
+                "CVEN9701",
+                "GSOE9820",
+                "GSOE9712",
+                "GSOE9810",
+                "GSOE9830",
+                "COMP9021",
+                "CVEN9723",
+                "GSOE9997",
+                "CVEN9892",
+                "GSOE9017",
+                "GSOE9360",
+                "SOLA9103",
+                "MANF6860",
+                "GSOE9340",
+                "CVEN9888",
+                "GSOE9210",
+                "CVEN9731",
+                "GSOE9445",
+                "GSOE9510",
+                "MANF9400"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENLS",
+      "specialization_name": "Structural Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENLS",
+      "structures": [
+        {
+          "course_category": "Research/Project/Capstone",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Practice Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9051",
+                "CVEN9050"
+              ]
+            },
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9453",
+                "CVEN9452",
+                "CVEN9451"
+              ]
+            },
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9011",
+                "GSOE9010",
+                "GSOE9220"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9888",
+                "COMP9021",
+                "GSOE9017",
+                "GSOE9997",
+                "CVEN9723",
+                "MANF9472",
+                "GSOE9445",
+                "GSOE9712",
+                "GSOE9510",
+                "SOLA9103",
+                "MANF9400",
+                "GSOE9210",
+                "CEIC8204",
+                "GSOE9810",
+                "GSOE9830",
+                "GSOE9360",
+                "MATH5165",
+                "GSOE9340",
+                "MANF6860",
+                "GSOE9820",
+                "CVEN9731",
+                "CVEN9701",
+                "CVEN9892"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9802",
+                "CVEN9820",
+                "CVEN9822",
+                "CVEN9806",
+                "CVEN9809",
+                "CVEN9840",
+                "CVEN9826",
+                "CVEN9818",
+                "CVEN9824"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Electives",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9612",
+                "CVEN4309",
+                "CVEN9820",
+                "CVEN9405",
+                "CVEN9824",
+                "CVEN9511",
+                "CVEN9513",
+                "CVEN4103",
+                "CVEN9744",
+                "CVEN9512",
+                "CVEN9620",
+                "CVEN9855",
+                "CVEN9630",
+                "YENG5581",
+                "CVEN9802",
+                "CVEN9640",
+                "CVEN9741",
+                "CVEN4308",
+                "CVEN4204",
+                "CVEN9701",
+                "CVEN9742",
+                "CVEN9731",
+                "CVEN9826",
+                "GMAT9606",
+                "CVEN9818",
+                "CVEN4301",
+                "CVEN9421",
+                "CVEN9743",
+                "CVEN9522",
+                "CVEN9840",
+                "CVEN9710",
+                "CVEN9888",
+                "CVEN9822",
+                "CVEN9723",
+                "CVEN9892",
+                "CVEN4104",
+                "CVEN9521",
+                "GMAT9600",
+                "CVEN9524",
+                "CVEN9806",
+                "CVEN9809",
+                "CVEN9422",
+                "GMAT9205",
+                "CVEN4202",
+                "CVEN4102",
+                "CVEN9611",
+                "CVEN9407",
+                "CVEN4201",
+                "CVEN9415"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "ENGG2400",
+                "CVEN3304",
+                "CVEN3303",
+                "ENGG1300"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENHS",
+      "specialization_name": "Transport Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENHS",
+      "structures": [
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN3401"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9445",
+                "GSOE9712",
+                "CVEN9888",
+                "MANF9472",
+                "CVEN9892",
+                "GSOE9820",
+                "GSOE9210",
+                "MANF9400",
+                "GSOE9360",
+                "SOLA9103",
+                "GSOE9830",
+                "CVEN9731",
+                "GSOE9017",
+                "GSOE9510",
+                "MANF6860",
+                "GSOE9810",
+                "GSOE9997",
+                "CVEN9701",
+                "COMP9021",
+                "GSOE9340",
+                "CVEN9723",
+                "CEIC8204"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "30",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN4201",
+                "AVIA5040",
+                "CVEN4104",
+                "AVIA5004",
+                "AVIA5008",
+                "CVEN9901",
+                "CVEN4103",
+                "AVIA5030",
+                "MATH5165",
+                "GMAT9606",
+                "CVEN9731",
+                "CVEN9702",
+                "CVEN9723",
+                "GMAT9205",
+                "CVEN4404",
+                "MATH5855",
+                "CVEN4405",
+                "CVEN9701",
+                "CVEN9886",
+                "CVEN9887",
+                "CVEN9885",
+                "CVEN9710",
+                "CVEN9888",
+                "COMP9024",
+                "CVEN9892",
+                "GMAT9600",
+                "GEOS9016",
+                "COMP9021",
+                "YENG5581",
+                "CVEN9855",
+                "CVEN4402"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9421",
+                "CVEN9855",
+                "CVEN9888",
+                "CVEN9405",
+                "CVEN9702",
+                "CVEN9886",
+                "AVIA5040",
+                "COMP9024",
+                "CVEN9415",
+                "CVEN9710",
+                "CVEN9731",
+                "COMP9021",
+                "CVEN9407",
+                "CVEN9510",
+                "GEOS9016",
+                "GMAT9600",
+                "CVEN9723",
+                "CVEN9701",
+                "CVEN9422",
+                "CVEN9901",
+                "CVEN9892",
+                "CVEN9887",
+                "GMAT9606",
+                "CVEN9526",
+                "GMAT9205",
+                "CVEN9885"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9415",
+                "CVEN9422",
+                "CVEN9421",
+                "CVEN9405",
+                "CVEN9407"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Project/Capstone",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Practice Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9050",
+                "CVEN9051"
+              ]
+            },
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9011",
+                "GSOE9220",
+                "GSOE9010"
+              ]
+            },
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9452",
+                "CVEN9453",
+                "CVEN9451"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENCS",
+      "specialization_name": "Water Engineering: Catchments to Coasts (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENCS",
+      "structures": [
+        {
+          "course_category": "Foundational Core Course",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9625"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Professional Core Courses",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Practice Project ",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CVEN9051",
+                "CVEN9050"
+              ]
+            },
+            {
+              "sub_category": "Masters Project ",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CVEN9452",
+                "CVEN9451",
+                "CVEN9453"
+              ]
+            },
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9011",
+                "GSOE9220",
+                "GSOE9010"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives ",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9513",
+                "CVEN9888",
+                "CVEN9640",
+                "CVEN9820",
+                "CVEN9822",
+                "CVEN9802",
+                "CVEN9818",
+                "CVEN9840",
+                "CVEN9741",
+                "CVEN9522",
+                "GMAT9606",
+                "CVEN9806",
+                "CVEN9744",
+                "CVEN9723",
+                "CVEN9422",
+                "CVEN9512",
+                "CVEN9524",
+                "CVEN9620",
+                "CVEN9511",
+                "CVEN9701",
+                "CVEN9611",
+                "CVEN9743",
+                "CVEN9405",
+                "CVEN9612",
+                "CVEN9630",
+                "GMAT9600",
+                "CVEN9809",
+                "CVEN9892",
+                "CVEN9407",
+                "CVEN9826",
+                "CVEN9415",
+                "CVEN9824",
+                "CVEN9710",
+                "CVEN9742",
+                "CVEN9421",
+                "CVEN9855",
+                "CVEN9731",
+                "GMAT9205",
+                "CVEN9521"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives ",
+          "credit_requirement": "30",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN4201",
+                "CVEN9701",
+                "CVEN9611",
+                "CVEN9826",
+                "CVEN4507",
+                "CVEN9522",
+                "CVEN9710",
+                "YENG5581",
+                "CVEN9742",
+                "CVEN9612",
+                "CVEN9892",
+                "CVEN4504",
+                "CVEN9840",
+                "CVEN9802",
+                "CVEN9822",
+                "CVEN9415",
+                "CVEN9421",
+                "CVEN9422",
+                "CVEN4309",
+                "CVEN9521",
+                "CVEN4503",
+                "CVEN4204",
+                "CVEN9512",
+                "CVEN9524",
+                "CVEN4405",
+                "CVEN4404",
+                "GMAT9600",
+                "CVEN4706",
+                "CVEN4800",
+                "CVEN9743",
+                "CVEN4705",
+                "CVEN9407",
+                "CVEN4703",
+                "CVEN9806",
+                "CVEN9513",
+                "CVEN9723",
+                "CVEN4202",
+                "CVEN9824",
+                "CVEN4103",
+                "CVEN4104",
+                "CVEN4402",
+                "CVEN9809",
+                "CVEN9511",
+                "CVEN9818",
+                "CVEN9620",
+                "GMAT9205",
+                "CVEN9855",
+                "CVEN4102",
+                "CVEN9888",
+                "CVEN9630",
+                "CVEN4308",
+                "GMAT9606",
+                "CVEN9741",
+                "CVEN9820",
+                "CVEN9640",
+                "CVEN9731",
+                "CVEN9744",
+                "CVEN9405",
+                "CVEN4301"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core Courses ",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9640",
+                "CVEN9620",
+                "CVEN9630",
+                "CVEN9612",
+                "CVEN9611"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management Courses ",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9210",
+                "MANF6860",
+                "GSOE9445",
+                "GSOE9360",
+                "GSOE9820",
+                "CVEN9723",
+                "GSOE9810",
+                "GSOE9017",
+                "GSOE9510",
+                "SOLA9103",
+                "MANF9472",
+                "CVEN9888",
+                "GSOE9997",
+                "CEIC8204",
+                "MATH5165",
+                "GSOE9712",
+                "COMP9021",
+                "CVEN9731",
+                "MANF9400",
+                "CVEN9892",
+                "CVEN9701",
+                "GSOE9830",
+                "GSOE9340"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "CVENDS",
+      "specialization_name": "Water, Wastewater and Waste Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/CVENDS",
+      "structures": [
+        {
+          "course_category": "Foundational Core Course",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9625"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Courses",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9857",
+                "CVEN9881",
+                "CVEN9872",
+                "CVEN9856",
+                "CVEN9855"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core Courses",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9886",
+                "CVEN9887"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management Courses",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9510",
+                "GSOE9830",
+                "CVEN9888",
+                "GSOE9712",
+                "MANF9400",
+                "GSOE9210",
+                "COMP9021",
+                "GSOE9810",
+                "CVEN9701",
+                "CVEN9723",
+                "GSOE9997",
+                "SOLA9103",
+                "CEIC8204",
+                "GSOE9017",
+                "CVEN9892",
+                "MANF9472",
+                "MANF6860",
+                "CVEN9731",
+                "GSOE9445",
+                "GSOE9820",
+                "MATH5165",
+                "GSOE9340",
+                "GSOE9360"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "30",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9620",
+                "CVEN9818",
+                "CVEN9822",
+                "CVEN9731",
+                "CVEN9855",
+                "CVEN9710",
+                "CVEN9522",
+                "GMAT9205",
+                "CVEN9611",
+                "CVEN9744",
+                "CVEN9856",
+                "CVEN9701",
+                "CVEN9415",
+                "CVEN9809",
+                "CVEN9872",
+                "GMAT9600",
+                "CVEN9802",
+                "CVEN4703",
+                "CVEN9512",
+                "CVEN9407",
+                "CVEN9826",
+                "CVEN4503",
+                "CVEN9630",
+                "CVEN9521",
+                "CVEN9405",
+                "CVEN9723",
+                "CVEN9881",
+                "CVEN9612",
+                "CVEN4504",
+                "CVEN9741",
+                "CVEN9888",
+                "CVEN9640",
+                "CVEN9742",
+                "CVEN9824",
+                "CVEN9840",
+                "CVEN4705",
+                "CVEN9513",
+                "CVEN9743",
+                "CVEN9820",
+                "CVEN9511",
+                "CVEN9422",
+                "CVEN9892",
+                "CVEN9524",
+                "GMAT9606",
+                "CVEN4507",
+                "YENG5581",
+                "CVEN9857",
+                "CVEN9806",
+                "CVEN9421",
+                "CVEN9702"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CVEN9422",
+                "CVEN9822",
+                "CVEN9521",
+                "CVEN9856",
+                "CVEN9809",
+                "CVEN9818",
+                "CVEN9710",
+                "CVEN9723",
+                "CVEN9512",
+                "CVEN9881",
+                "CVEN9405",
+                "CVEN9824",
+                "GMAT9205",
+                "CVEN9522",
+                "CVEN9731",
+                "GMAT9600",
+                "CVEN9702",
+                "CVEN9524",
+                "CVEN9630",
+                "CVEN9806",
+                "CVEN9421",
+                "CVEN9892",
+                "CVEN9611",
+                "CVEN9513",
+                "CVEN9802",
+                "CVEN9820",
+                "CVEN9742",
+                "CVEN9855",
+                "CVEN9840",
+                "CVEN9612",
+                "GMAT9606",
+                "CVEN9415",
+                "CVEN9741",
+                "CVEN9701",
+                "CVEN9620",
+                "CVEN9407",
+                "CVEN9857",
+                "CVEN9826",
+                "CVEN9743",
+                "CVEN9888",
+                "CVEN9640",
+                "CVEN9511",
+                "CVEN9872"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Professional Core Courses",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Practice Project ",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CVEN9051",
+                "CVEN9050"
+              ]
+            },
+            {
+              "sub_category": "one of the following ",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9010",
+                "GSOE9220",
+                "GSOE9011"
+              ]
+            },
+            {
+              "sub_category": "Masters Project ",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CVEN9453",
+                "CVEN9451",
+                "CVEN9452"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "ENGGCS",
+      "specialization_name": "Sustainable Systems (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/ENGGCS",
+      "structures": [
+        {
+          "course_category": "Foundational Core ",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "ARTS1240",
+                "ARTS2240",
+                "BIOS1301",
+                "CEIC4000"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Project/Capstone",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Project ",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9453",
+                "CVEN9451",
+                "CVEN9452"
+              ]
+            },
+            {
+              "sub_category": "Masters Practice Project ",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "CVEN9051",
+                "CVEN9050"
+              ]
+            },
+            {
+              "sub_category": "One of the following:",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9220",
+                "GSOE9011",
+                "GSOE9010"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SUSD0003",
+                "MINE8780",
+                "ELEC9711",
+                "IEST6911",
+                "IEST5005",
+                "IEST7200",
+                "IEST6910",
+                "IEST6908",
+                "SUSD0016",
+                "CVEN9701",
+                "GSOE9830",
+                "IEST5008",
+                "IEST7500",
+                "GMAT9205",
+                "GSOE9997",
+                "IEST5007",
+                "CVEN9731",
+                "GEOS9016",
+                "IEST6001",
+                "AGSM9119",
+                "DDES9014",
+                "ELEC9714",
+                "CVEN9710",
+                "GSOE9142",
+                "SUSD0010",
+                "GSOE9820",
+                "SUSD0001",
+                "IEST7600",
+                "ACCT5961",
+                "SUSD0009",
+                "ELEC9715",
+                "IEST6912",
+                "IEST5021",
+                "GSOE9712",
+                "ATSI3003",
+                "COMM5709"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Core",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9510"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "30",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA3010",
+                "SUSD0002",
+                "CEIC4000",
+                "IEST7600",
+                "SOLA5057",
+                "CVEN9898",
+                "GEOS9011",
+                "CVEN4504",
+                "CVEN9857",
+                "CVEN9888",
+                "CVEN9886",
+                "YENG5582",
+                "GSOE9017",
+                "IEST7200",
+                "GMAT9600",
+                "CVEN9872",
+                "SOLA5050",
+                "IEST7001",
+                "GSOE9111",
+                "CVEN4104",
+                "CVEN9855",
+                "CVEN9881",
+                "CVEN9892"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Electives",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SUSD0002",
+                "CVEN9857",
+                "YENG5582",
+                "GSOE9111",
+                "CVEN9872",
+                "CVEN9892",
+                "GEOS9011",
+                "GSOE9017",
+                "CVEN9888",
+                "CVEN9881"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9740",
+                "IEST5022",
+                "GSOE9340"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "ENGGFS",
+      "specialization_name": "Nuclear Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/ENGGFS",
+      "structures": [
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Research/Capstone/Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "MMAN9453",
+                "MMAN9451",
+                "MMAN9452"
+              ]
+            },
+            {
+              "sub_category": "One of the following:",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9010",
+                "GSOE9220",
+                "GSOE9011"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management ",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9210",
+                "MATH5846",
+                "GSOE9017",
+                "CVEN9892",
+                "GSOE9445",
+                "GSOE9360",
+                "SOLA9103",
+                "MANF6860",
+                "GSOE9810",
+                "GSOE9712",
+                "GSOE9997",
+                "COMP9021",
+                "CVEN9888",
+                "GSOE9510",
+                "MATH5165",
+                "MANF9472",
+                "MANF9400"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MINE8930",
+                "ENGG9744",
+                "MMAN9350"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": []
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Core",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "one of the following ",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "YENG9742",
+                "ENGG9742"
+              ]
+            },
+            {
+              "sub_category": "Advanced Disciplinary Knowledge Core",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "ENGG9743"
+              ]
+            },
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "ENGG9741",
+                "YENG9741"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "FOODCS",
+      "specialization_name": "Food Process Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/FOODCS",
+      "structures": [
+        {
+          "course_category": "Research/Capstone/Project ",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Research Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CEIC9451",
+                "CEIC9452"
+              ]
+            },
+            {
+              "sub_category": "One of the Following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "GSOE9011",
+                "GSOE9010"
+              ]
+            },
+            {
+              "sub_category": "Product Design Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "CEIC9007",
+                "CEIC9008"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives ",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CEIC8102",
+                "FOOD9100",
+                "CEIC4954",
+                "CEIC8341",
+                "FOOD8450",
+                "CEIC6789"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Core ",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "FOOD8020",
+                "FOOD8010",
+                "CEIC6711",
+                "FOOD8030"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management Electives ",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9997",
+                "GSOE9510",
+                "GSOE9340",
+                "GSOE9810",
+                "GSOE9820",
+                "CVEN9701",
+                "CVEN9731",
+                "CVEN9888",
+                "GSOE9712",
+                "GSOE9830",
+                "FOOD9104",
+                "GSOE9017",
+                "GSOE9210",
+                "CVEN9892",
+                "CEIC4000"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management Core ",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "CEIC8204"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives ",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "FOOD8110",
+                "FOOD8320",
+                "CEIC6712",
+                "FOOD9103",
+                "GSOE9997",
+                "FOOD8220",
+                "FOOD8403",
+                "FOOD9102"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core ",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "FOOD3060",
+                "FOOD1120"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Core ",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "FOOD8801"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "MECHJS",
+      "specialization_name": "Mechanical and Advanced Manufacturing Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/MECHJS",
+      "structures": [
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MANF4150",
+                "GSOE9820",
+                "MECH4900",
+                "MANF4430",
+                "MECH4770",
+                "MMAN4400",
+                "GSOE9340",
+                "GSOE9810",
+                "MECH4305",
+                "MMAN4410",
+                "MMAN4250",
+                "MECH4620",
+                "MECH4880",
+                "MECH4100"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MECH9420",
+                "MECH9761",
+                "MANF9543",
+                "MECH9650",
+                "MECH9325",
+                "MMAN9350",
+                "MECH9720"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9011",
+                "GSOE9220",
+                "GSOE9010"
+              ]
+            },
+            {
+              "sub_category": "Master of Engineering Science Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "MMAN9451",
+                "MMAN9453",
+                "MMAN9452"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MANF9472",
+                "GSOE9712",
+                "MANF6860",
+                "GSOE9830",
+                "CVEN9731",
+                "GSOE9210",
+                "GSOE9340",
+                "GSOE9360",
+                "CVEN9892",
+                "SOLA9103",
+                "CEIC8204",
+                "GSOE9017",
+                "COMP9021",
+                "GSOE9510",
+                "MANF9400",
+                "GSOE9810",
+                "CVEN9701",
+                "CVEN9888",
+                "GSOE9997",
+                "GSOE9820",
+                "GSOE9445"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MECH3110",
+                "MMAN3200",
+                "MECH3610",
+                "MMAN3400"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "MEREAS",
+      "specialization_name": "Geoenergy and Geostorage Engineering (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/MEREAS",
+      "structures": [
+        {
+          "course_category": "Research/Project/Capstone Courses",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "GSOE9010",
+                "GSOE9220",
+                "GSOE9011"
+              ]
+            },
+            {
+              "sub_category": "Masters Project CoursesÂ ",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "MERE9451",
+                "MERE9453",
+                "MERE9452"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MINE3310",
+                "MERE5004",
+                "MERE5008",
+                "MERE5007",
+                "MERE5006",
+                "MERE5005",
+                "MERE5003"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management Courses",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "COMP9021",
+                "CVEN9701",
+                "SOLA9103",
+                "GSOE9210",
+                "MANF9472",
+                "CEIC8204",
+                "CVEN9731",
+                "GSOE9820",
+                "GSOE9712",
+                "MANF9400",
+                "MATH5846",
+                "MANF6860",
+                "GSOE9360",
+                "CVEN9892",
+                "GSOE9340",
+                "GSOE9017",
+                "GSOE9445",
+                "GSOE9830",
+                "GSOE9810",
+                "MATH5165",
+                "CVEN9888",
+                "GSOE9510",
+                "CVEN9723"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Core Courses",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MERE9004",
+                "PTRL5119",
+                "PTRL5102",
+                "MERE8810",
+                "MERE9003"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core Courses",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GEOS1111",
+                "MERE3001",
+                "MERE3003",
+                "MERE3002"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "MTRNFS",
+      "specialization_name": "Robotics (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/MTRNFS",
+      "structures": [
+        {
+          "course_category": "Disciplinary Knowledge Core",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MTRN3500",
+                "MTRN3100"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MMAN3200",
+                "ENGG2400",
+                "COMP9021",
+                "ENGG1300"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9830",
+                "GSOE9360",
+                "GSOE9810",
+                "GSOE9340",
+                "GSOE9510",
+                "GSOE9820",
+                "GSOE9997",
+                "GSOE9712"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "one of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9011",
+                "GSOE9010",
+                "GSOE9220"
+              ]
+            },
+            {
+              "sub_category": "Master of Engineering Science Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "MMAN9453",
+                "MMAN9451",
+                "MMAN9452"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Core",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "Advanced Autonomous Systems & Robotics",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "MTRN4230",
+                "MTRN4010"
+              ]
+            },
+            {
+              "sub_category": "two of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "ELEC9731",
+                "ELEC9732",
+                "MTRN9400"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge & Disciplinary Knowledge Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "MTRN4231",
+                "MECH4770",
+                "ELEC9721",
+                "COMP9331",
+                "ELEC4621",
+                "ELEC4632",
+                "COMP9101",
+                "ELEC9725",
+                "MANF4611",
+                "COMP9434",
+                "GSOE9841",
+                "COMP6733",
+                "ELEC4633",
+                "MMAN9350",
+                "COMP4121",
+                "COMP4418",
+                "ELEC4631",
+                "COMP9517",
+                "COMP9024",
+                "COMP9414",
+                "ELEC4601",
+                "COMP9444"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "SOLAHS",
+      "specialization_name": "Photovoltaics and Solar Energy (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/SOLAHS",
+      "structures": [
+        {
+          "course_category": "Engineering Technical Management",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9510",
+                "GSOE9830",
+                "GSOE9017",
+                "GSOE9997",
+                "SOLA9103",
+                "GSOE9445",
+                "GSOE9820",
+                "GSOE9340"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Electives ",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA4012",
+                "SOLA5056",
+                "SOLA3020",
+                "SOLA5050",
+                "SOLA3507",
+                "SOLA5051"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Core",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA9001"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Electives",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA3010",
+                "SOLA3020",
+                "ELEC2911",
+                "COMP9021",
+                "SOLA3507"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "GSOE9010",
+                "GSOE9011",
+                "GSOE9220"
+              ]
+            },
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "12",
+              "courses": [
+                "SOLA9453",
+                "SOLA9452",
+                "SOLA9451"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Advanced Disciplinary Knowledge Electives",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9017",
+                "SOLA9120",
+                "SOLA9103",
+                "SOLA9101",
+                "SOLA9104",
+                "SOLA9102",
+                "GSOE9111"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA2060",
+                "ELEC1111"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "SOLAMS",
+      "specialization_name": "Renewable Energy (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/SOLAMS",
+      "structures": [
+        {
+          "course_category": "Advanced Disciplinary Knowledge Elective Courses",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9017",
+                "MECH9720",
+                "ELEC9715",
+                "SOLA9101",
+                "ELEC9714",
+                "SOLA9103",
+                "GSOE9111",
+                "SOLA9104"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Elective Courses",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA3010",
+                "ELEC2911",
+                "COMP9021"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering Technical Management Courses",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9017",
+                "GSOE9820",
+                "GSOE9830",
+                "GSOE9997",
+                "GSOE9340",
+                "GSOE9510",
+                "SOLA9103"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core Courses",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA2060",
+                "ELEC1111"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "Masters Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "SOLA9451",
+                "SOLA9453",
+                "SOLA9452"
+              ]
+            },
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9220",
+                "GSOE9010",
+                "GSOE9011"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Elective Courses",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA4012",
+                "SOLA5052",
+                "SOLA5050",
+                "SOLA5056",
+                "SOLA5053",
+                "SOLA5051"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Core Courses",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "SOLA9001"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "specialization_code": "TELEES",
+      "specialization_name": "Telecommunications (8338)",
+      "specialization_uoc": "96",
+      "specialization_link": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/2025/TELEES",
+      "structures": [
+        {
+          "course_category": "Advanced Disciplinary Knowledge Elective Courses",
+          "credit_requirement": "24",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "ELEC9725",
+                "ELEC9721",
+                "TELE9754",
+                "ELEC9762",
+                "TELE9751",
+                "TELE9752",
+                "TELE9755",
+                "ELEC9764",
+                "TELE9756",
+                "TELE9757",
+                "TELE9782",
+                "TELE9781",
+                "GSOE9758",
+                "TELE9753",
+                "ELEC9741"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Disciplinary Knowledge Elective Courses",
+          "credit_requirement": "36",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "TELE4651",
+                "TELE4653",
+                "ELEC4612",
+                "PHTN4661",
+                "TELE4642",
+                "TELE4652",
+                "ELEC4631",
+                "ELEC4621",
+                "ELEC4602",
+                "PHTN4662"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Foundational Core Courses",
+          "credit_requirement": "12",
+          "sub_option": [
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "TELE3113",
+                "TELE3118"
+              ]
+            },
+            {
+              "sub_category": "One of the following",
+              "sub_credit_requirement": "6",
+              "courses": [
+                "ELEC3115",
+                "ELEC3104",
+                "ELEC3117"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Research/Capstone/Project",
+          "credit_requirement": "18",
+          "sub_option": [
+            {
+              "sub_category": "One of the following ",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "GSOE9010",
+                "GSOE9011",
+                "GSOE9220"
+              ]
+            },
+            {
+              "sub_category": "Capstone Project",
+              "sub_credit_requirement": "0",
+              "courses": [
+                "ELEC9773"
+              ]
+            }
+          ]
+        },
+        {
+          "course_category": "Engineering and Technical Management Courses",
+          "credit_requirement": "6",
+          "sub_option": [
+            {
+              "sub_category": "",
+              "sub_credit_requirement": "",
+              "courses": [
+                "GSOE9210",
+                "GSOE9830",
+                "GSOE9820",
+                "GSOE9997",
+                "GSOE9510",
+                "GSOE9445"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

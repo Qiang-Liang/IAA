@@ -16,3 +16,8 @@ python-dotenv>=1.0.0
 
 # Optional (if using OpenAI)
 langchain-openai>=0.0.5
+
+langchain-huggingface>=0.0.1
+
+# Embeddings
+sentence-transformers>=2.2.0
