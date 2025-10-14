@@ -78,5 +78,5 @@ def run_agent(query: str, session_id: str = "default"):
     result = agent_chain.invoke(initial_state, config=config)
     # Update short memory
     short_memory.add_Amessage(result["output"])
-    print(result["chat_history"])
+    #print(result["chat_history"])
     return result
