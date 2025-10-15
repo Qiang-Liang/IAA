@@ -64,10 +64,11 @@ for chunk_text, meta in chunk_file(str(data_path), chunk_size=800, chunk_overlap
     })
 
 # ---------- create / load FAISS (MPNet -> COSINE) ----------
-faiss_dir = "faiss_idx"
+# Use absolute path relative to this file, so it works from any working directory
+faiss_dir = Path(__file__).parent.parent / "faiss_idx"
 if (Path(faiss_dir) / "index.faiss").exists():
     vectorstore = FAISS.load_local(
-        faiss_dir,
+        str(faiss_dir),
         embeddings=embedding_model,
         allow_dangerous_deserialization=True,
         distance_strategy=DistanceStrategy.COSINE,
@@ -79,6 +80,6 @@ else:
         metadatas=metadatas,
         distance_strategy=DistanceStrategy.COSINE,
     )
-    vectorstore.save_local(faiss_dir)
+    vectorstore.save_local(str(faiss_dir))
 
 print(f"FAISS ready. Chunks: {len(texts)}; dir: {faiss_dir}")

@@ -80,7 +80,13 @@ class SearchArgs(BaseModel):
 class SearchTool(BaseTool):
     name: str = "search_facts"
     args_schema: Type[BaseModel] = SearchArgs
-    description: str = "Retrieve top-k facts from local FAISS and return a newline-joined text."
+    description: str = """Search the UNSW handbook database for information about courses, programs, degrees, and academic policies.
+    Use this tool to retrieve accurate facts about:
+    - Course details (ACCT1511, COMP9900, etc.)
+    - Program structures and requirements
+    - Prerequisites and exclusions
+    - Academic regulations
+    Always use this tool when answering questions about UNSW academic information."""
     
     _vstore: Any = PrivateAttr()
     #_k_default: int = PrivateAttr(default=3)

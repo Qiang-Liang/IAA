@@ -1,7 +1,7 @@
 import os
 import dotenv
 from langchain_core.messages import HumanMessage, AIMessage
-from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 from State import GraphState
 
@@ -10,11 +10,10 @@ dotenv.load_dotenv()
 
 # ############# LLM generate node #############
 # initial llm
-llm = ChatOpenAI(
-    model="openai/gpt-4o-mini",
+llm = ChatGoogleGenerativeAI(
+    model="gemini-2.0-flash-exp",
     temperature=0,
-    base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ.get("OPENROUTER_API_KEY")
+    google_api_key=os.environ.get("GEMINI_API_KEY")
 )
 
 
@@ -47,13 +46,15 @@ def generate_response(state: GraphState) -> GraphState:
     full_text = response.content
     
     # extract the follow-up and main answer
-    if "\n\n" in full_text:
+    #if "\n\n" in full_text:
+        
         # the structure of LLM reply is like
-        """
+    """
         <main answer>
         1. suggest question
         2. suggest question
         """
+    """
         main, last_block = full_text.strip().rsplit("\n\n", 1)
         lines = last_block.strip().split("\n")
         suggestions = [
@@ -63,6 +64,7 @@ def generate_response(state: GraphState) -> GraphState:
         if not suggestions:
             main = full_text
     else:
+<<<<<<< HEAD
         main = full_text
         suggestions = []
     
@@ -70,5 +72,13 @@ def generate_response(state: GraphState) -> GraphState:
         **state,
         "output" : main,
         "suggest_question":suggestions
+=======
+    """
+    main = full_text
+    
+    return {
+        **state,
+        "output" : main,    
+>>>>>>> 2a82b8ab (add entire memory)
     }
     
