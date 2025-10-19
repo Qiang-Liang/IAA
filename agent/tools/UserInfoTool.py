@@ -15,6 +15,7 @@ except ImportError:
 # Global variable to store the user info retrieval function
 _user_info_retriever = None
 
+
 def set_user_info_retriever(retriever_func):
     """Set the function to retrieve user information from the database"""
     global _user_info_retriever
@@ -60,22 +61,37 @@ class UserInfoTool(BaseTool):
             user_info = None
             if REDIS_AVAILABLE:
                 user_profile_mem = UserProfileMemory(user_id=self.user_id)
-                user_info = user_profile_mem.get_user_info()
-                if user_info:
-                    print(f"[UserInfoTool] Retrieved user profile from Redis for {self.user_id}")
 
-            # Fallback to database if Redis doesn't have the info
-            if not user_info and _user_info_retriever:
-                user_info = _user_info_retriever(self.user_id)
-                if user_info:
-                    print(f"[UserInfoTool] Retrieved user profile from database for {self.user_id}")
-                    # Store in Redis for future use
-                    if REDIS_AVAILABLE:
-                        user_profile_mem = UserProfileMemory(user_id=self.user_id)
-                        # Clean user_info: remove sensitive and non-serializable fields
-                        clean_user_info = {k: v for k, v in user_info.items()
-                                         if k not in ['password', '_id'] and not isinstance(v, bytes)}
+                # Check if profile has changed
+                if user_profile_mem.is_stale():
+                    print(f"[UserInfoTool] Redis need update for user {self.user_id}, fetching from DB")
+
+                    if _user_info_retriever:
+                        user_info = _user_info_retriever(self.user_id)
+                    if user_info:
+                        clean_user_info = {
+                            k: v for k, v in user_info.items()
+                            if k not in ["password", "_id"] and not isinstance(v, bytes)
+                        }
                         user_profile_mem.store_user_info(clean_user_info)
+                        user_profile_mem.clear_stale()
+                        print(f"[UserInfoTool] Updated Redis cache for user {self.user_id}")
+                else:
+                    user_info = user_profile_mem.get_user_info()
+                    if user_info:
+                        print(f"[UserInfoTool] Retrieved user info from Redis for user {self.user_id}")
+
+            # If not in Redis, get from database
+            if not user_info and _user_info_retriever:
+                print(f"[UserInfoTool] Fetching user info from DB for user {self.user_id}")
+                user_info = _user_info_retriever(self.user_id)
+                if REDIS_AVAILABLE and user_info:
+                    clean_user_info = {
+                        k: v for k, v in user_info.items()
+                        if k not in ["password", "_id"] and not isinstance(v, bytes)
+                    }
+                    user_profile_mem.store_user_info(clean_user_info)
+                    print(f"[UserInfoTool] Stored user info in Redis for user {self.user_id}")
 
             if not user_info:
                 return "Error: User not found"

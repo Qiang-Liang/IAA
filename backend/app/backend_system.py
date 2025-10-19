@@ -1,7 +1,7 @@
 import requests
 from flask import Flask, jsonify, request, Response, stream_with_context, send_from_directory
 from flask_cors import CORS
-from backend.app.db_manager import db, MockCollection
+from db_manager import db, MockCollection
 from datetime import datetime, timedelta
 import jwt
 import bcrypt
@@ -28,6 +28,22 @@ try:
     from langgraph_runner import run_agent  # type: ignore[import]
     AGENT_AVAILABLE = True
     print("AI Agent module loaded successfully")
+
+    # Set up user info retrieval for UserInfoTool
+    try:
+        from tools.UserInfoTool import set_user_info_retriever  # type: ignore[import]
+
+        def get_user_info_from_db(user_id: str):
+            """Retrieve user info from database for UserInfoTool"""
+            from backend.app.db_manager import db
+            user_collection = db.find_user({"user_id": user_id})
+            return user_collection
+
+        set_user_info_retriever(get_user_info_from_db)
+        print("UserInfoTool database retriever configured")
+    except Exception as e:
+        print(f"Warning: Could not configure UserInfoTool retriever: {e}")
+
 except ImportError as e:
     AGENT_AVAILABLE = False
     print(f"AI Agent module failed to load: {e}")
@@ -514,7 +530,21 @@ def login():
         return jsonify({"status": "error", "msg": "User not found"}), 404
 
     saved_password = user_info["password"]
-    if bcrypt.checkpw(input_password, saved_password):  # user_info.get("password") == password:
+
+    # Handle password that might be stored as string or bytes
+    if isinstance(saved_password, str):
+        saved_password = saved_password.encode()
+
+    # Try to verify the password
+    try:
+        password_valid = bcrypt.checkpw(input_password, saved_password)
+    except (ValueError, Exception) as e:
+        print(f"Password verification error for user {user_id}: {e}")
+        print(f"Password data type: {type(user_info['password'])}")
+        print(f"Password value (truncated): {str(user_info['password'])[:50]}...")
+        password_valid = False
+
+    if password_valid:
         token = generate_token(user_id)
         response = {
             "status": "Success",
@@ -576,11 +606,11 @@ def chat_welcome():
 
 @app.route("/chat_recall", methods=['GET'])
 def chat_recall():
-    
+
     auth_header = request.headers.get('Authorization')
     if not auth_header or not auth_header.startswith("Bearer "):
         response = {
-            "status": "error", 
+            "status": "error",
             "msg": "Missing or invalid token"
         }
         return jsonify(response), 401
@@ -590,18 +620,18 @@ def chat_recall():
 
     if not user_id:
         response = {
-            "status": "error", 
+            "status": "error",
             "msg": "Invalid or expired token"
         }
         return jsonify(response), 401
-    
+
     """
     user_id = "99000004"
     """
     user_info = user_collection.find_one({"user_id": user_id},{"history":{"$slice": -1}})
     user_history = user_info.get("history",[])[0] if user_info else None
     #user_history = user_info.get("history",[]) # check
-    
+
     response = {
         "status": "Success",
         "user_history": user_history
@@ -609,6 +639,224 @@ def chat_recall():
     print(response)
 
     return jsonify(response), 200
+
+
+@app.route("/chat/new", methods=['DELETE', 'POST'])
+def chat_new():
+    """Clear chat history and start a new chat session
+
+    This clears:
+    1. SQL database history
+    2. Redis ShortMemory (RedisChatMessageHistory)
+    """
+    auth_header = request.headers.get('Authorization')
+    if not auth_header or not auth_header.startswith("Bearer "):
+        response = {
+            "status": "error",
+            "msg": "Missing or invalid token"
+        }
+        return jsonify(response), 401
+
+    token = auth_header.split(" ")[1]
+    user_id = verify_token(token)
+
+    if not user_id:
+        response = {
+            "status": "error",
+            "msg": "Invalid or expired token"
+        }
+        return jsonify(response), 401
+
+    # Get optional conversation_id from query params or body
+    data = request.json if request.json else {}
+    conversation_id = request.args.get('conversation_id') or data.get('conversation_id')
+
+    try:
+        # Import ShortMemory to clear Redis chat history
+        sys.path.insert(0, agent_path)
+        from memory.RedisMemory import ShortMemory
+
+        import redis
+        redis_host = os.getenv("REDIS_HOST", "localhost")
+        redis_port = int(os.getenv("REDIS_PORT", 6379))
+        redis_db = int(os.getenv("REDIS_DB", 0))
+        redis_client = redis.Redis(host=redis_host, port=redis_port, db=redis_db, decode_responses=False)
+
+        if conversation_id:
+            # Clear specific conversation from SQL
+            result = user_collection.update_one(
+                {"user_id": user_id},
+                {"$pull": {"history": {"conversation_id": conversation_id}}}
+            )
+
+            # Clear specific conversation from Redis using ShortMemory
+            short_memory = ShortMemory(session_id=conversation_id)
+            short_memory.clear_history()
+
+            print(f"[CHAT NEW] Cleared conversation {conversation_id} for user {user_id}")
+            msg = f"Conversation {conversation_id} cleared successfully"
+            new_conversation_id = user_id  # Start fresh with user_id
+        else:
+            # Clear all conversations from SQL
+            result = user_collection.update_one(
+                {"user_id": user_id},
+                {"$set": {"history": []}}
+            )
+
+            # Clear the default user conversation from Redis
+            default_conversation_id = user_id
+            short_memory = ShortMemory(session_id=default_conversation_id)
+            short_memory.clear_history()
+
+            # Also clear any other Redis keys for this user
+            # RedisChatMessageHistory uses keys with pattern like "message_store:*"
+            patterns = [f"*{user_id}*", f"message_store:{user_id}"]
+            deleted_count = 0
+            for pattern in patterns:
+                keys = redis_client.keys(pattern)
+                if keys:
+                    redis_client.delete(*keys)
+                    deleted_count += len(keys)
+
+            if deleted_count > 0:
+                print(f"[CHAT NEW] Deleted {deleted_count} additional Redis keys")
+
+            print(f"[CHAT NEW] Cleared all conversations for user {user_id}")
+            msg = "All chat history cleared successfully. Starting new chat."
+            new_conversation_id = user_id
+
+        if result.matched_count == 0:
+            return jsonify({"status": "error", "msg": "User not found"}), 404
+
+        return jsonify({
+            "status": "success",
+            "msg": msg,
+            "conversation_id": new_conversation_id
+        }), 200
+
+    except Exception as e:
+        print(f"[CHAT NEW ERROR] {e}")
+        import traceback
+        traceback.print_exc()
+        return jsonify({
+            "status": "error",
+            "msg": f"Failed to clear chat history: {str(e)}"
+        }), 500
+
+
+@app.route("/chat/clear-all", methods=['POST', 'DELETE'])
+def clear_all_chat_history():
+    """Clear all chat history including SQL, Redis short memory, and profile cache
+
+    This is a comprehensive cleanup that clears:
+    1. SQL database chat history
+    2. Redis short-term memory (RedisChatMessageHistory)
+    3. Redis user profile cache
+    """
+    print(f"\n{'='*60}")
+    print(f"[CLEAR ALL] ⚡ Endpoint called: /chat/clear-all")
+    print(f"{'='*60}")
+
+    auth_header = request.headers.get('Authorization')
+    if not auth_header or not auth_header.startswith("Bearer "):
+        print(f"[CLEAR ALL] ❌ Missing or invalid authorization header")
+        return jsonify({
+            "status": "error",
+            "msg": "Missing or invalid token"
+        }), 401
+
+    token = auth_header.split(" ")[1]
+    user_id = verify_token(token)
+
+    if not user_id:
+        print(f"[CLEAR ALL] ❌ Invalid or expired token")
+        return jsonify({
+            "status": "error",
+            "msg": "Invalid or expired token"
+        }), 401
+
+    print(f"[CLEAR ALL] 👤 User ID: {user_id}")
+
+    try:
+        # Import memory classes
+        sys.path.insert(0, agent_path)
+        from memory.RedisMemory import ShortMemory, UserProfileMemory
+
+        import redis
+        redis_host = os.getenv("REDIS_HOST", "localhost")
+        redis_port = int(os.getenv("REDIS_PORT", 6379))
+        redis_db = int(os.getenv("REDIS_DB", 0))
+        print(f"[CLEAR ALL] 🔌 Connecting to Redis at {redis_host}:{redis_port} (db={redis_db})")
+        redis_client = redis.Redis(host=redis_host, port=redis_port, db=redis_db, decode_responses=False)
+
+        # 1. Clear SQL database history
+        print(f"[CLEAR ALL] 📊 Step 1/3: Clearing SQL database history...")
+        result = user_collection.update_one(
+            {"user_id": user_id},
+            {"$set": {"history": []}}
+        )
+
+        if result.matched_count == 0:
+            print(f"[CLEAR ALL] ❌ User {user_id} not found in database")
+            return jsonify({"status": "error", "msg": "User not found"}), 404
+
+        print(f"[CLEAR ALL] ✅ Step 1/3: SQL history cleared (matched={result.matched_count}, modified={result.modified_count})")
+
+        # 2. Clear Redis short-term memory
+        print(f"[CLEAR ALL] 🔴 Step 2/3: Clearing Redis short-term memory...")
+        default_conversation_id = user_id
+        short_memory = ShortMemory(session_id=default_conversation_id)
+        short_memory.clear_history()
+        print(f"[CLEAR ALL]   - ShortMemory.clear_history() called for session: {default_conversation_id}")
+
+        # Clear all Redis keys related to this user
+        patterns = [f"*{user_id}*", f"message_store:{user_id}"]
+        deleted_count = 0
+        for pattern in patterns:
+            keys = redis_client.keys(pattern)
+            if keys:
+                print(f"[CLEAR ALL]   - Found {len(keys)} keys matching pattern '{pattern}'")
+                for key in keys:
+                    key_str = key.decode('utf-8') if isinstance(key, bytes) else key
+                    print(f"[CLEAR ALL]   - Deleting key: {key_str}")
+                redis_client.delete(*keys)
+                deleted_count += len(keys)
+
+        print(f"[CLEAR ALL] ✅ Step 2/3: Redis short memory cleared ({deleted_count} keys deleted)")
+
+        # 3. Clear Redis user profile cache
+        print(f"[CLEAR ALL] 👤 Step 3/3: Clearing Redis profile cache...")
+        user_profile_mem = UserProfileMemory(user_id=user_id)
+        user_profile_mem.clear_user_info()
+        print(f"[CLEAR ALL] ✅ Step 3/3: Redis profile cache cleared")
+
+        print(f"\n{'='*60}")
+        print(f"[CLEAR ALL] ✅ ALL OPERATIONS COMPLETED SUCCESSFULLY")
+        print(f"{'='*60}\n")
+
+        return jsonify({
+            "status": "success",
+            "msg": "All chat history and memory cleared successfully",
+            "conversation_id": user_id,
+            "details": {
+                "sql_cleared": True,
+                "redis_keys_deleted": deleted_count,
+                "profile_cache_cleared": True
+            }
+        }), 200
+
+    except Exception as e:
+        print(f"\n{'='*60}")
+        print(f"[CLEAR ALL] ❌ ERROR OCCURRED")
+        print(f"[CLEAR ALL] Error: {e}")
+        print(f"{'='*60}")
+        import traceback
+        traceback.print_exc()
+        print(f"{'='*60}\n")
+        return jsonify({
+            "status": "error",
+            "msg": f"Failed to clear all chat history: {str(e)}"
+        }), 500
 
 
     
@@ -619,7 +867,7 @@ def chat_ai():
     auth_header = request.headers.get('Authorization')
     if not auth_header or not auth_header.startswith("Bearer "):
         response = {
-            "status": "error", 
+            "status": "error",
             "msg": "Missing or invalid token"
         }
         return jsonify(response), 401
@@ -628,7 +876,7 @@ def chat_ai():
     user_id = verify_token(token)
     if not user_id:
         response = {
-            "status": "error", 
+            "status": "error",
             "msg": "Invalid or expired token"
         }
         return jsonify(response), 401
@@ -636,80 +884,39 @@ def chat_ai():
     user_input = request.json.get("message")
     if not user_input:
         response = {
-            "status": "error", 
+            "status": "error",
             "msg": "Missing 'message' in request body"
         }
         return jsonify(response), 400
-    
+
     # Check if Agent is available
     if not AGENT_AVAILABLE:
         return jsonify({
-            "status": "error", 
+            "status": "error",
             "msg": "AI Agent module is not available"
         }), 503
 
     user_info = user_collection.find_one({"user_id": user_id})
     if not user_info:
         return jsonify({"status": "error", "msg": "User not found"}), 404
-        
-    user_type = user_info.get("userType", "")
+    
     # Handle empty conversation_id string
     conversation_id = request.json.get("conversation_id") or user_id
 
-    # Build user context information (add to query)
-    context_parts = [user_input]
-    
-    if user_type == "Enrolled":
-        # Enrolled student context
-        passed_list = [course["code"] for course in user_info.get("courses", []) 
-                       if course.get("status") == "Taken" and course.get("grade") == "Pass"]
-        failed_list = [course["code"] for course in user_info.get("courses", []) 
-                       if course.get("status") == "Taken" and course.get("grade") == "Failed"]
-        enrolled_list = [course["code"] for course in user_info.get("courses", []) 
-                       if course.get("status") == "Enrolled"]
-        
-        context_parts.append(f"\n[User Info: Degree: {user_info.get('degree', 'N/A')}, "
-                           f"Program: {user_info.get('program', 'N/A')}, "
-                           f"Enroll Year: {user_info.get('enroll_year', 'N/A')}, "
-                           f"Major: {user_info.get('specialization', 'N/A')}")
-        if passed_list:
-            context_parts.append(f"Passed Courses: {', '.join(passed_list)}")
-        if failed_list:
-            context_parts.append(f"Failed Courses: {', '.join(failed_list)}")
-        if enrolled_list:
-            context_parts.append(f"Currently Enrolled: {', '.join(enrolled_list)}")
-        context_parts.append("]")
-        
-    elif user_type == "Prospective":
-        # Prospective student context
-        bookmark_list = [program.get("Program Code", "") for program in user_info.get("favorite_program", []) 
-                        if "Program Code" in program]
-        
-        context_parts.append(f"\n[User Info:")
-        if user_info.get("academic_background"):
-            context_parts.append(f"Academic Background: {user_info.get('academic_background')}")
-        if user_info.get("interest"):
-            context_parts.append(f"Interests: {user_info.get('interest')}")
-        if user_info.get("career_aspirations"):
-            context_parts.append(f"Career Goals: {user_info.get('career_aspirations')}")
-        if bookmark_list:
-            context_parts.append(f"Bookmarked Programs: {', '.join(bookmark_list)}")
-        context_parts.append("]")
-    
-    # Merge context
-    enhanced_query = "\n".join(context_parts)
-    
+    # Only send user info on first query of the session (not in query anymore)
+    # The agent will use UserInfoTool to retrieve user information when needed
+
     try:
-        # Call LangGraph Agent
+        # Call LangGraph Agent with just the user query (no user info in context)
         print(f"Calling Agent - User: {user_id}, Query: {user_input[:50]}...")
-        result = run_agent(query=enhanced_query, session_id=conversation_id)
-        
+        result = run_agent(query=user_input, session_id=conversation_id, user_id=user_id)
+
         # Extract answer from agent result
         model_answer = result.get("output", "Sorry, I cannot answer this question right now.")
         suggest_questions = result.get("suggest_question", [])
-        
+
         print(f"Agent response success (length: {len(model_answer)})")
-        
+
         # Save chat history to database
         add_history = user_collection.update_one(
             {
@@ -721,11 +928,11 @@ def chat_ai():
                     "history.$.details": {
                         "user": user_input,
                         "model": model_answer
-                    }    
-                }                    
+                    }
+                }
             }
         )
-        
+
         # If no existing session found, create new session
         if add_history.modified_count == 0:
             user_collection.update_one(
@@ -741,22 +948,22 @@ def chat_ai():
                                     "model": model_answer
                                 }
                             ]
-                        }    
-                    }                                        
+                        }
+                    }
                 }
             )
-        
+
         response = {
             "model_answer": model_answer,
             "conversation_id": conversation_id
         }
-        
+
         # Add suggested questions if available
         if suggest_questions:
             response["suggest_questions"] = suggest_questions
-            
+
         return jsonify(response), 200
-        
+
     except Exception as e:
         print(f"Agent error: {e}")
         import traceback
@@ -1641,62 +1848,23 @@ def chat_ai_stream():
     user_info = user_collection.find_one({"user_id": user_id})
     if not user_info:
         return jsonify({"status": "error", "msg": "User not found"}), 404
-        
-    user_type = user_info.get("userType", "")
 
-    # Build user context information
-    context_parts = [user_input]
-    
-    if user_type == "Enrolled":
-        passed_list = [course["code"] for course in user_info.get("courses", []) 
-                       if course.get("status") == "Taken" and course.get("grade") == "Pass"]
-        failed_list = [course["code"] for course in user_info.get("courses", []) 
-                       if course.get("status") == "Taken" and course.get("grade") == "Failed"]
-        enrolled_list = [course["code"] for course in user_info.get("courses", []) 
-                       if course.get("status") == "Enrolled"]
-        
-        context_parts.append(f"\n[User Info: Degree: {user_info.get('degree', 'N/A')}, "
-                           f"Program: {user_info.get('program', 'N/A')}, "
-                           f"Enroll Year: {user_info.get('enroll_year', 'N/A')}, "
-                           f"Major: {user_info.get('specialization', 'N/A')}")
-        if passed_list:
-            context_parts.append(f"Passed Courses: {', '.join(passed_list)}")
-        if failed_list:
-            context_parts.append(f"Failed Courses: {', '.join(failed_list)}")
-        if enrolled_list:
-            context_parts.append(f"Currently Enrolled: {', '.join(enrolled_list)}")
-        context_parts.append("]")
-        
-    elif user_type == "Prospective":
-        bookmark_list = [program.get("Program Code", "") for program in user_info.get("favorite_program", []) 
-                        if "Program Code" in program]
-        
-        context_parts.append(f"\n[User Info:")
-        if user_info.get("academic_background"):
-            context_parts.append(f"Academic Background: {user_info.get('academic_background')}")
-        if user_info.get("interest"):
-            context_parts.append(f"Interests: {user_info.get('interest')}")
-        if user_info.get("career_aspirations"):
-            context_parts.append(f"Career Goals: {user_info.get('career_aspirations')}")
-        if bookmark_list:
-            context_parts.append(f"Bookmarked Programs: {', '.join(bookmark_list)}")
-        context_parts.append("]")
+    # Only send user info on first query of the session (not in query anymore)
+    # The agent will use UserInfoTool to retrieve user information when needed
 
-    enhanced_query = "\n".join(context_parts)
-    
     print(f"Calling Agent (streaming) - User: {user_id}, Query: {user_input[:50]}...")
 
     def generate():
         """Generator function - simulate streaming output"""
         buffer = ""
         conv_id = conversation_id
-        
+
         try:
             # Send conversation_id first
             yield json.dumps({"conversation_id": conv_id}) + "\n"
-            
-            # Call Agent (currently blocking mode)
-            result = run_agent(query=enhanced_query, session_id=conv_id)
+
+            # Call Agent (currently blocking mode) with user_id and user_info
+            result = run_agent(query=user_input, session_id=conv_id, user_id=user_id)
             model_answer = result.get("output", "Sorry, I cannot answer this question right now.")
             buffer = model_answer
             
@@ -1774,4 +1942,4 @@ def chat_ai_stream():
 
 
 if __name__ == '__main__':
-    app.run(port=3900, debug=True)
+    app.run(host='0.0.0.0', port=3900, debug=True)

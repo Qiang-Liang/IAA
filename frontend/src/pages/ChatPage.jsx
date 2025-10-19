@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import Sidebar from "../components/Sidebar";
 import Topbar from "../components/Topbar";
 import MarkdownRenderer from "../components/MarkdownRenderer";
-import { streamChatMessage } from "../api";
+import { streamChatMessage, clearAllChatHistory } from "../api";
 import {
   getUserInfo,
   checkChatStatus,
@@ -62,7 +62,22 @@ const ChatPage = () => {
     }
   }, [chatHistory]);
 
-  const startNewConversation = (type = userType) => {
+  const startNewConversation = async (type = userType) => {
+    console.log("🔄 Starting new conversation...");
+    console.log("  Type:", type);
+
+    try {
+      console.log("📞 Calling clearAllChatHistory API...");
+      // Call API to clear all chat history (SQL + Redis)
+      const response = await clearAllChatHistory();
+      console.log("✅ All chat history cleared successfully");
+      console.log("  Response:", response);
+    } catch (err) {
+      console.error("❌ Failed to clear chat history:", err);
+      console.error("  Error details:", err.message);
+      // Continue anyway - show welcome message even if clearing fails
+    }
+
     let welcomeText = "";
 
     if (type === "enrolled") {

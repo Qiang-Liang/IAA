@@ -16,15 +16,9 @@ class GraphState(TypedDict):
     output: str
     chat_history: List[BaseMessage]
     message: List[BaseMessage]
-<<<<<<< HEAD
-    suggest_question: List[str]
-    citations: List[dict]
-    LongMemory_store: List[dict]
-=======
     #suggest_question: List[str]
     citations: List[dict]
     LongMemory_store: List[dict]
     user_id: Optional[str]  # User ID for retrieving user information
->>>>>>> 2a82b8ab (add entire memory)
     
     

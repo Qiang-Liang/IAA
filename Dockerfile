@@ -8,7 +8,7 @@ COPY frontend/package*.json ./
 RUN npm ci
 
 # Copy frontend source and build
-COPY frontend/ ./
+COPY frontend/ /app/frontend/
 RUN npm run build && ls -la /app/frontend/dist || echo "Build failed or dist not created"
 
 # Stage 2: Python backend with frontend
@@ -29,42 +29,18 @@ RUN apt-get update && apt-get install -y \
 RUN pip install --upgrade pip setuptools wheel
 
 # Copy Python dependency files
-COPY requirements.txt .
+COPY requirements.txt ./
 
 # Install core dependencies first
-RUN pip install --no-cache-dir \
-    Flask \
-    flask-cors \
-    requests \
-    PyJWT \
-    bcrypt \
-    pdfplumber \
-    pytz \
-    python-dotenv \
-    redis
-
-# Install LangChain dependencies (these can be heavy)
-RUN pip install --no-cache-dir \
-    langchain \
-    langchain-community \
-    langchain-core \
-    faiss-cpu \
-    langgraph
-
-# Try to install AI/ML dependencies, but allow failure for now
-RUN pip install --no-cache-dir \
-    langchain-google-genai \
-    langchain-openai \
-    || echo "Some AI packages failed to install, continuing..."
-
-# Install sentence-transformers separately as it's optional
-RUN pip install --no-cache-dir sentence-transformers langchain-huggingface \
-    || echo "Sentence transformers not installed - AI features will be limited"
-
+RUN pip install --no-cache-dir -r /app/requirements.txt
 
 # Copy the backend code
-COPY backend/ ./backend/
-COPY agent/ ./agent/
+COPY backend/app/ /app/backend/app/
+COPY agent/ /app/agent/
+
+# Copy FAISS index directory if it exists
+RUN mkdir -p /app/faiss_idx
+COPY faiss_idx ./faiss_idx
 
 # Copy frontend build artifacts from the build stage
 # Adjust the path based on where your frontend build outputs (usually dist or build)
@@ -81,20 +57,5 @@ ENV FLASK_APP=backend.app.backend_system
 ENV FLASK_ENV=production
 ENV PYTHONPATH=/app
 
-# Create a startup script to debug
-RUN echo '#!/bin/bash\n\
-echo "=== Container Starting ==="\n\
-echo "Checking frontend files..."\n\
-ls -la /app/frontend/ || echo "No frontend directory"\n\
-ls -la /app/frontend/dist/ || echo "No dist directory"\n\
-echo "Checking database..."\n\
-ls -la /app/backend/app/*.db 2>/dev/null || echo "No database files found"\n\
-echo "Python path: $PYTHONPATH"\n\
-echo "Flask app: $FLASK_APP"\n\
-echo "Starting Flask app on port 3900..."\n\
-cd /app\n\
-exec python -m flask run --host=0.0.0.0 --port=3900\n\
-' > /app/start.sh && chmod +x /app/start.sh
 
-# Start the application
-CMD ["/app/start.sh"]
+CMD ["python", "/app/backend/app/backend_system.py"]

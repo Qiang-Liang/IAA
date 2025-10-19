@@ -64,21 +64,11 @@ def generate_response(state: GraphState) -> GraphState:
         if not suggestions:
             main = full_text
     else:
-<<<<<<< HEAD
-        main = full_text
-        suggestions = []
-    
-    return {
-        **state,
-        "output" : main,
-        "suggest_question":suggestions
-=======
     """
     main = full_text
     
     return {
         **state,
         "output" : main,    
->>>>>>> 2a82b8ab (add entire memory)
     }
     

@@ -1,8 +1,5 @@
 from tools.RAGtool import SearchTool
-<<<<<<< HEAD
-=======
 from tools.UserInfoTool import UserInfoTool
->>>>>>> 2a82b8ab (add entire memory)
 from vec_extact import vectorstore
 
 # Note: UserInfoTool will be created with user_id in langgraph_runner

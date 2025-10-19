@@ -10,7 +10,22 @@ import json
 from datetime import datetime
 from contextlib import contextmanager
 import os
+import sys
 
+# Import Redis memory for cache invalidation
+try:
+    # Add agent module path to import RedisMemory
+    project_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    agent_path = os.path.join(project_root, 'agent')
+    if agent_path not in sys.path:
+        sys.path.insert(0, agent_path)
+
+    from memory.RedisMemory import UserProfileMemory
+    REDIS_AVAILABLE = True
+except ImportError:
+    REDIS_AVAILABLE = False
+    print("[DatabaseManager] Warning: Redis memory not available for cache invalidation")
+    
 # Mock UpdateResult to mimic MongoDB's return object
 class UpdateResult:
     def __init__(self, matched_count, modified_count):
@@ -19,9 +34,14 @@ class UpdateResult:
 
 class DatabaseManager:
     """SQLite Database Manager"""
-    
+
     def __init__(self, db_path='unsw_academic.db'):
         """Initialize database connection"""
+        # Ensure we use the correct absolute path
+        if not os.path.isabs(db_path):
+            # Get the directory where this module is located
+            module_dir = os.path.dirname(os.path.abspath(__file__))
+            db_path = os.path.join(module_dir, db_path)
         self.db_path = db_path
         self.init_database()
     
@@ -340,10 +360,18 @@ class DatabaseManager:
             sql = f'UPDATE users SET {set_clause} WHERE {where_clause}'
             print(f"[DEBUG] Executing SQL: {sql[:100]}...")
             cursor.execute(sql, values + where_values)
-            
+
             rowcount = cursor.rowcount
             print(f"[DEBUG] SQL executed, rows affected: {rowcount}")
-            
+
+            if rowcount > 0 and user_id and REDIS_AVAILABLE:
+                try:
+                    user_profile_mem = UserProfileMemory(user_id=user_id)
+                    user_profile_mem.mark_updated()
+                    print(f"[DEBUG] Marked profile as stale for user {user_id}")
+                except Exception as e:
+                    print(f"[DEBUG] Failed to invalidate Redis cache: {e}")
+
             return UpdateResult(matched_count=rowcount, modified_count=rowcount)
     
     def delete_user(self, query):
@@ -352,7 +380,18 @@ class DatabaseManager:
             cursor = conn.cursor()
             user_id = query.get('user_id')
             cursor.execute('DELETE FROM users WHERE user_id = ?', (user_id,))
-            return cursor.rowcount
+            rowcount = cursor.rowcount
+
+            # Invalidate Redis cache for this user if deletion was successful
+            if rowcount > 0 and user_id and REDIS_AVAILABLE:
+                try:
+                    user_profile_mem = UserProfileMemory(user_id=user_id)
+                    user_profile_mem.clear_user_info()
+                    print(f"[DEBUG] Invalidated Redis cache for deleted user {user_id}")
+                except Exception as e:
+                    print(f"[DEBUG] Failed to invalidate Redis cache: {e}")
+
+            return rowcount
     
     def count_users(self, query):
         """Count users"""
@@ -654,7 +693,7 @@ class DatabaseManager:
     
     def count_documents(self, collection, query):
         """Count documents (compatible with MongoDB interface)"""
-        if collection == 'users':
+        if collection == 'users' or collection == 'user':
             return self.count_users(query)
         # Other collections can be extended
         return 0
@@ -676,7 +715,7 @@ class MockCollection:
     
     def find_one(self, query, projection=None):
         """Find single document"""
-        if self.name == 'user':
+        if self.name == 'user' or self.name == 'users':
             return self.db.find_user(query, projection)
         elif self.name.startswith('courses'):
             # For courses, return first match
@@ -689,7 +728,7 @@ class MockCollection:
     
     def find(self, query={}, projection=None):
         """Find multiple documents"""
-        if self.name == 'user':
+        if self.name == 'user' or self.name == 'users':
             return self.db.find_users(query, projection, skip=0, limit=1000)
         elif self.name == 'program_list':
             return self.db.find_programs(query, projection)
@@ -703,7 +742,7 @@ class MockCollection:
     
     def insert_one(self, document):
         """Insert single document"""
-        if self.name == 'user':
+        if self.name == 'user' or self.name == 'users':
             return self.db.create_user(document)
         elif self.name == 'program_list':
             return self.db.insert_program(document)
@@ -717,13 +756,13 @@ class MockCollection:
     
     def update_one(self, query, update):
         """Update single document"""
-        if self.name == 'user':
+        if self.name == 'user' or self.name == 'users':
             return self.db.update_user(query, update)
         return UpdateResult(matched_count=0, modified_count=0)
     
     def delete_one(self, query):
         """Delete single document"""
-        if self.name == 'user':
+        if self.name == 'user' or self.name == 'users':
             return self.db.delete_user(query)
         return 0
     
@@ -733,7 +772,7 @@ class MockCollection:
     
     def replace_one(self, query, replacement):
         """Replace single document"""
-        if self.name == 'user':
+        if self.name == 'user' or self.name == 'users':
             # For user collection, use update with $set
             return self.db.update_user(query, {'$set': replacement})
         elif self.name.startswith('courses'):

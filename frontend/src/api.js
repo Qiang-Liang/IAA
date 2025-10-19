@@ -383,3 +383,22 @@ export async function streamChatMessage(message, conversationId) {
 
   return response.body.getReader();
 }
+
+// Clear all chat history (SQL + Redis short memory + profile cache)
+export const clearAllChatHistory = async () => {
+  const token = localStorage.getItem("token");
+  const res = await fetch(`${API_BASE}/chat/clear-all`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+    },
+  });
+
+  if (!res.ok) {
+    const error = await res.json();
+    throw new Error(error.msg || "Failed to clear chat history");
+  }
+
+  return await res.json();
+};

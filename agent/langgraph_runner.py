@@ -64,32 +64,11 @@ graph.set_finish_point("generate")
 memory = MemorySaver()
 agent_chain = graph.compile(checkpointer=memory)
 
-<<<<<<< HEAD
-def run_agent(query: str, session_id: str = "default"):
+def run_agent(query: str, session_id: str = "default", user_id: str = None):
     # Create memory
     short_memory = ShortMemory(session_id=session_id)
 
-=======
-def run_agent(query: str, session_id: str = "default", user_id: str = None, user_info: dict = None):
-    # Create memory
-    short_memory = ShortMemory(session_id=session_id)
 
-    # Initialize user profile memory if user_id and user_info are provided
-    if user_id and user_info:
-        from memory.RedisMemory import UserProfileMemory
-        user_profile_mem = UserProfileMemory(user_id=user_id)
-
-        # Store user info in Redis if not already stored
-        if not user_profile_mem.exists():
-            print(f"[UserProfileMemory] Storing user profile for {user_id} in Redis")
-            # Clean user_info: remove sensitive and non-serializable fields
-            clean_user_info = {k: v for k, v in user_info.items()
-                             if k not in ['password', '_id'] and not isinstance(v, bytes)}
-            user_profile_mem.store_user_info(clean_user_info)
-        else:
-            print(f"[UserProfileMemory] User profile for {user_id} already in Redis")
-
->>>>>>> 2a82b8ab (add entire memory)
     short_memory.add_Hmessage(query)
     # Create initial state
     initial_state = {
