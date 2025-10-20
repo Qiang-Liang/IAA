@@ -16,17 +16,18 @@ def Tool_result_col(state: GraphState) -> GraphState:
         return state
 
     # this the called tool id 
-    call_idx = set(getattr(tc, "id", tc.get("id")) for tc in message[ai_idx].tool_calls)
-
+    call_idx = {getattr(tc, "id", tc.get("id")):tc.get('name') for tc in message[ai_idx].tool_calls}
+    
     # collect the tool output
     items = []
     for m in message[ai_idx + 1:]:
         if isinstance(m, AIMessage):
             break
-        if isinstance(m, ToolMessage) and m.tool_call_id in call_idx:
+        if isinstance(m, ToolMessage) and m.tool_call_id in call_idx.keys():
             try:
                 payload = json.loads(m.content)
                 items.extend(payload.get("results", []))
+                items.append({"tool_name":call_idx[m.tool_call_id]})
             except Exception:
                 items.append({"text": str(m.content), "source": "tool", "score": 0.0})
     
@@ -52,6 +53,25 @@ def Tool_result_col(state: GraphState) -> GraphState:
             "doc_id": i.get("doc_id", ""),
             "page": i.get("page", 0),
         })
+        if i.get("tool_name","") == "search_facts":
+            # Initialize blacklist if not exists
+            if "blacklist" not in state:
+                state["blacklist"] = []
+            if "RAG_cache" not in state:
+                state["RAG_cache"] = []
+
+            # Add to blacklist to prevent repeated searches
+            if "search_facts" not in state["blacklist"]:
+                state["blacklist"].append("search_facts")
+
+            # Cache the search results
+            if "page_content" in i:
+                state["RAG_cache"].append(i["page_content"])
+            elif "text" in i:
+                state["RAG_cache"].append(i["text"])
+            else:
+                state["RAG_cache"].append(str(i))
+            
     return state
 
 # function for long memory extracted result and change graph state

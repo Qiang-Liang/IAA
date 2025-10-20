@@ -7,7 +7,7 @@ from State import GraphState
 from generator.generate import generate_response
 from memory.RedisMemory import ShortMemory, LongMemory
 from planner.planning import plan
-from tools.tool_box import get_tool_list, TOOL_LIST
+from tools.tool_box import get_tool_list
 from tools.Tool_result_col import Tool_result_col
 dotenv.load_dotenv()
 
@@ -22,9 +22,9 @@ def need_tool(state: GraphState):
     return has_tools
 
 # Build LangGraph DAG with dynamic tools
-def create_tool_node(user_id=None):
+def create_tool_node(user_id=None, state=None):
     """Create tool node with user context"""
-    tool_list = get_tool_list(user_id)
+    tool_list = get_tool_list(user_id=user_id, state=state)
     return ToolNode(tool_list)
 
 # Create a wrapper to adapt the state for the tool node
@@ -33,7 +33,7 @@ def tool_wrapper(state: GraphState):
     # Tool node expects 'messages' key
     # Create tool node with user context
     user_id = state.get("user_id")
-    tool_node = create_tool_node(user_id)
+    tool_node = create_tool_node(user_id=user_id, state=state)
 
     messages = state.get("message", [])
     result = tool_node.invoke({"messages": messages})
@@ -79,7 +79,9 @@ def run_agent(query: str, session_id: str = "default", user_id: str = None):
         "message": [HumanMessage(content=query)],
         #"suggest_question": [],
         "citations": [],
-        "user_id": user_id  # Pass user_id to state
+        "user_id": user_id,  # Pass user_id to state
+        "blacklist": [],
+        "RAG_cache": [],
     }
 
     # Run the agent

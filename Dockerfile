@@ -25,8 +25,8 @@ RUN apt-get update && apt-get install -y \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
-# Upgrade pip and install wheel for better package handling
-RUN pip install --upgrade pip setuptools wheel
+# Upgrade pip to a stable version and install wheel for better package handling
+RUN pip install --upgrade pip==24.3.1 setuptools wheel
 
 # Copy Python dependency files
 COPY requirements.txt ./
@@ -40,7 +40,7 @@ COPY agent/ /app/agent/
 
 # Copy FAISS index directory if it exists
 RUN mkdir -p /app/faiss_idx
-COPY faiss_idx ./faiss_idx
+
 
 # Copy frontend build artifacts from the build stage
 # Adjust the path based on where your frontend build outputs (usually dist or build)

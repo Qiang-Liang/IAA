@@ -1,6 +1,5 @@
 import os
 import dotenv
-from langchain_core.messages import HumanMessage, AIMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 from State import GraphState
@@ -30,7 +29,9 @@ User Question:
 retrieved facts:
 {facts}
 
-Answer clearly first, then suggest 2-3 intelligent follow-up questions that the user might ask next.
+Answer computersively first.
+and list the top 1 most relative facts if not have this ignore it.
+then suggest 2-3 intelligent follow-up questions that the user might ask next.
 """)
 # send prompt to LLM
 chain = prompt | llm

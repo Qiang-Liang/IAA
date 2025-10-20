@@ -15,6 +15,10 @@ langgraph>=0.0.20
 langchain-community>=0.0.20
 langchain-core>=0.1.0
 langchain-google-genai>=1.0.0
+langchain-huggingface>=0.0.1
+
+# Embeddings
+sentence-transformers>=2.2.0
 
 # Vector Store
 faiss-cpu>=1.7.4

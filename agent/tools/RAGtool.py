@@ -1,10 +1,11 @@
 import dotenv
 import hashlib
 import numpy as np
-from typing import Optional, Type, Any
+from typing import Optional, Type, Any, List
 from langchain.tools import BaseTool
 from pydantic import BaseModel, Field, PrivateAttr
 from langchain_community.vectorstores import FAISS
+from sentence_transformers import CrossEncoder
 import json
 from collections import defaultdict
 
@@ -63,6 +64,32 @@ def cleaned_reult(query, store, k = 8, fetch_k = 50, near = 0.95, per_doc = 3):
         out.extend(arr[:per_doc])
     return out[:k]
     
+def rerank(query: str,recalled_docs: List,top_k: int = 10):
+        
+    if not recalled_docs:
+        return []
+    
+    print(f" Reranking to top {top_k} documents...")
+    
+    pairs = [(query, doc.page_content) for doc in recalled_docs]
+
+    # Get or initialize rerank model
+    rerank_model = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
+
+    # Get rerank scores
+    rerank_scores = rerank_model.predict(pairs)
+
+    # Create list of (doc, score) tuples
+    doc_scores = list(zip(recalled_docs, rerank_scores))
+
+    # Sort by score (descending)
+    reranked_docs = sorted(doc_scores, key=lambda x: x[1], reverse=True)
+
+    # Take top_k and extract just the documents
+    final_docs = [doc for doc, score in reranked_docs[:top_k]]
+
+    print(f"Reranked to top {len(final_docs)} documents")
+    return final_docs
 
 class SearchArgs(BaseModel):
     q: str = Field(
@@ -101,16 +128,17 @@ class SearchTool(BaseTool):
     def _run(self, q: str, k: Optional[int] = None) -> str:
         # get vector from faiss
         #kk = k if k is not None else self._k_default
-        result = cleaned_reult(q,self._vstore)
+        recall = cleaned_reult(q,self._vstore)
+        result = rerank(q, recall, top_k = k if k is not None else 10)
         item = []
         for i in result:
             item.append({
                 "page_content": i.page_content,
-                "source": getattr(i, "matadata", {}).get("source"),
-                "doc_id": getattr(i, "matadata", {}).get("doc_id"),
-                "page": getattr(i, "matadata", {}).get("page",0),
+                "source": i.metadata.get("source"),
+                "doc_id": i.metadata.get("doc_id"),
+                "page": i.metadata.get("page", 0),
             })
-        
+
         return json.dumps({"results": item})
 
     async def _arun(self, q: str, k: Optional[int] = None) -> str:

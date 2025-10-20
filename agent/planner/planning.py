@@ -59,12 +59,12 @@ def plan(state: GraphState) -> GraphState:
     try:
         # Get user_id from state and bind tools dynamically
         user_id = state.get("user_id")
-        tool_list = get_tool_list(user_id)
+        tool_list = get_tool_list(user_id=user_id, state=state)
         llm = base_llm.bind_tools(tool_list)
 
         # Invoke the LLM
         ai_ms = llm.invoke(messages)
-        print(f"AI response has tool calls: {bool(getattr(ai_ms, 'tool_calls', None))}")
+        print(f"Agent response has tool calls: {bool(getattr(ai_ms, 'tool_calls', None))}")
         if getattr(ai_ms, 'tool_calls', None):
             print(f"Tool calls: {[tc.get('name') for tc in ai_ms.tool_calls]}")
         # Add the AI response to messages

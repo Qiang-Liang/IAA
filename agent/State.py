@@ -20,5 +20,6 @@ class GraphState(TypedDict):
     citations: List[dict]
     LongMemory_store: List[dict]
     user_id: Optional[str]  # User ID for retrieving user information
-    
+    blacklist: Optional[List[str]]  # cant be used tool list
+    RAG_cache: Optional[List[str]]  # RAG use cache
     
