@@ -113,7 +113,7 @@ function LoginPage() {
               <AccountCircleIcon className="text-gray-500 mr-3" />
               <input
                 type="text"
-                placeholder="Account"
+                placeholder="Name/Email"
                 className="w-full focus:outline-none text-sm"
                 value={accountId}
                 onChange={(e) => setAccountId(e.target.value)}

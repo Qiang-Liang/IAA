@@ -223,7 +223,7 @@ function RegisterPage() {
             <AccountCircle className="text-gray-500 mr-2" />
             <input
               type="text"
-              placeholder="Account Name"
+              placeholder="Name"
               className="w-full outline-none text-sm"
               value={accountName}
               onChange={(e) => setAccountName(e.target.value)}
