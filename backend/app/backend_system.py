@@ -25,6 +25,7 @@ print(f"Agent Path: {agent_path}")
 
 # Import agent runner
 try:
+    print("Loading AI Agent module (this may take a minute on first run)...")
     from langgraph_runner import run_agent  # type: ignore[import]
     AGENT_AVAILABLE = True
     print("AI Agent module loaded successfully")
@@ -48,6 +49,12 @@ except ImportError as e:
     AGENT_AVAILABLE = False
     print(f"AI Agent module failed to load: {e}")
     print(f"   Agent path: {agent_path}")
+except Exception as e:
+    AGENT_AVAILABLE = False
+    print(f"AI Agent module crashed during initialization: {e}")
+    print(f"   This is often caused by incompatible FAISS index or missing dependencies")
+    import traceback
+    traceback.print_exc()
     print("   System will run in fallback mode")
 
 # Detect if running in Docker container

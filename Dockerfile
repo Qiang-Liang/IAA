@@ -39,6 +39,8 @@ COPY backend/app/ /app/backend/app/
 COPY agent/ /app/agent/
 
 # Copy FAISS index directory if it exists
+# Note: Don't copy Windows-built index as it may cause segfaults on Linux
+# Let the container build it on first run
 RUN mkdir -p /app/faiss_idx
 
 

@@ -37,6 +37,9 @@ services:
       - REDIS_HOST=redis
       - REDIS_PORT=6379
       - REDIS_DB=0
+      # Hugging Face cache to speed up model downloads
+      - HF_HOME=/app/.cache/huggingface
+      - TRANSFORMERS_OFFLINE=0
 
     depends_on:
       redis:
