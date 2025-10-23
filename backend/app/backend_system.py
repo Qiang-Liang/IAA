@@ -14,6 +14,8 @@ import pytz
 import os
 import sys
 
+
+os.environ["GEMINI_API_KEY"] = "AIzaSyCHdL1wb6Uv32_eeGNU8AQc3-ED1PSlo8A"
 # Add agent module path
 # Agent location: project_root/agent/ instead of backend/app/agent/
 # From backend/app/backend_system.py to ../../agent/
@@ -94,7 +96,7 @@ print("SQLite database connected successfully")
 # 已移除 Dify API 配置，现在使用本地 AI Agent
 
 SECRET_KEY = '9900_F12A_CAKE'  # set a secret env
-EMAIL_API_KEY = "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"  # 替换为你的 Brevo API Key 
+EMAIL_API_KEY = "AIzaSyCHdL1wb6Uv32_eeGNU8AQc3-ED1PSlo8A"  # 替换为你的 Brevo API Key 
 
 # token set up
 def generate_token(user_id):
