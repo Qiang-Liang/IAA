@@ -5,7 +5,7 @@ from langgraph.checkpoint.memory import MemorySaver
 from langchain_core.messages import HumanMessage
 from State import GraphState
 from generator.generate import generate_response
-from memory.RedisMemory import ShortMemory, LongMemory
+from memory.FallbackMemory import ShortMemory, LongMemory
 from planner.planning import plan
 from tools.tool_box import get_tool_list
 from tools.Tool_result_col import Tool_result_col

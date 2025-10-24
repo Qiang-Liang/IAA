@@ -25,7 +25,7 @@ Always use tools to retrieve accurate information rather than guessing."""
 base_llm = ChatGoogleGenerativeAI(
     model="gemini-2.0-flash-exp",
     temperature=0,
-    google_api_key=os.environ.get("GEMINI_API_KEY")
+    google_api_key=os.environ.get("GOOGLE_API_KEY")
 )
 
 

@@ -42,7 +42,7 @@ data_path = Path(__file__).parent / "data" / "unsw_handbook.txt"
 faiss_dir = Path(__file__).parent.parent / "faiss_idx"
 BATCH_SIZE = 1000  # Process in batches to avoid memory issues
 
-def chunk_file_generator(path: str, chunk_size=800, chunk_overlap=150):
+def chunk_file_generator(path: str, chunk_size=1200, chunk_overlap=250):
     """Generator that yields chunks without loading everything into memory"""
     p = Path(path)
 

@@ -1,4 +1,4 @@
-from memory.RedisMemory import ShortMemory
+from memory.FallbackMemory import ShortMemory
 
 sm = ShortMemory(session_id="")
 

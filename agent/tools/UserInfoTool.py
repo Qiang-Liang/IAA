@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 
 # Import Redis memory for user profile retrieval
 try:
-    from memory.RedisMemory import UserProfileMemory
+    from memory.FallbackMemory import UserProfileMemory
     REDIS_AVAILABLE = True
 except ImportError:
     REDIS_AVAILABLE = False

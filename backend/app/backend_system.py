@@ -14,8 +14,6 @@ import pytz
 import os
 import sys
 
-
-os.environ["GEMINI_API_KEY"] = "AIzaSyCHdL1wb6Uv32_eeGNU8AQc3-ED1PSlo8A"
 # Add agent module path
 # Agent location: project_root/agent/ instead of backend/app/agent/
 # From backend/app/backend_system.py to ../../agent/
@@ -96,7 +94,7 @@ print("SQLite database connected successfully")
 # 已移除 Dify API 配置，现在使用本地 AI Agent
 
 SECRET_KEY = '9900_F12A_CAKE'  # set a secret env
-EMAIL_API_KEY = "AIzaSyCHdL1wb6Uv32_eeGNU8AQc3-ED1PSlo8A"  # 替换为你的 Brevo API Key 
+EMAIL_API_KEY = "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"  # 替换为你的 Brevo API Key 
 
 # token set up
 def generate_token(user_id):
@@ -523,39 +521,21 @@ def update_user_by_admin(user_id):
 @app.route('/users/login', methods=['POST'])
 def login():
     data = request.get_json(force =True)
-    login_input = data.get("user_id")  # Can be user_id, email, or accountName
-    input_password = data.get("password")
-    
-    if not login_input:
-        return jsonify({"status": "error", "msg": "Missing login credentials"}), 400
+    user_id = str(data.get("user_id"))
+    input_password = data.get("password").encode()
+    #user_data["password"].encode()
+    if not user_id :
+        return jsonify({"status": "error", "msg": "User not found"}), 404
     if not input_password:
-        return jsonify({"status": "error", "msg": "No password input"}), 400
+        return jsonify({"status": "error", "msg": "No password input"}), 404
     
-    # Convert password to bytes
-    input_password = input_password.encode()
 
-    # Try to find user by user_id first, then by email or accountName
-    user_info = None
-    
-    # First try: direct user_id lookup
-    if login_input.isdigit() and len(login_input) >= 8:  # user_id is numeric and at least 8 digits
-        user_info = user_collection.find_one({"user_id": login_input})
-    
-    # Second try: email or accountName lookup
-    if user_info is None:
-        user_info = user_collection.find_one({
-            "$or": [
-                {"email": login_input},
-                {"accountName": login_input}
-            ]
-        })
+    user_info = user_collection.find_one({"user_id": user_id})
 
-    # Check if user exists
+    # Check if user exists first
     if user_info is None:
         return jsonify({"status": "error", "msg": "User not found"}), 404
 
-    # Get the actual user_id for token generation
-    actual_user_id = user_info["user_id"]
     saved_password = user_info["password"]
 
     # Handle password that might be stored as string or bytes
@@ -566,13 +546,13 @@ def login():
     try:
         password_valid = bcrypt.checkpw(input_password, saved_password)
     except (ValueError, Exception) as e:
-        print(f"Password verification error for user {actual_user_id}: {e}")
+        print(f"Password verification error for user {user_id}: {e}")
         print(f"Password data type: {type(user_info['password'])}")
         print(f"Password value (truncated): {str(user_info['password'])[:50]}...")
         password_valid = False
 
     if password_valid:
-        token = generate_token(actual_user_id)
+        token = generate_token(user_id)
         response = {
             "status": "Success",
             "token": token
@@ -656,9 +636,7 @@ def chat_recall():
     user_id = "99000004"
     """
     user_info = user_collection.find_one({"user_id": user_id},{"history":{"$slice": -1}})
-    # 安全地获取历史记录，避免IndexError
-    history_list = user_info.get("history", []) if user_info else []
-    user_history = history_list[0] if history_list else None
+    user_history = user_info.get("history",[])[0] if user_info else None
     #user_history = user_info.get("history",[]) # check
 
     response = {
@@ -834,40 +812,30 @@ def clear_all_chat_history():
         # 2. Clear Redis short-term memory
         print(f"[CLEAR ALL] 🔴 Step 2/3: Clearing Redis short-term memory...")
         default_conversation_id = user_id
+        short_memory = ShortMemory(session_id=default_conversation_id)
+        short_memory.clear_history()
+        print(f"[CLEAR ALL]   - ShortMemory.clear_history() called for session: {default_conversation_id}")
+
+        # Clear all Redis keys related to this user
+        patterns = [f"*{user_id}*", f"message_store:{user_id}"]
         deleted_count = 0
-        
-        try:
-            short_memory = ShortMemory(session_id=default_conversation_id)
-            short_memory.clear_history()
-            print(f"[CLEAR ALL]   - ShortMemory.clear_history() called for session: {default_conversation_id}")
+        for pattern in patterns:
+            keys = redis_client.keys(pattern)
+            if keys:
+                print(f"[CLEAR ALL]   - Found {len(keys)} keys matching pattern '{pattern}'")
+                for key in keys:
+                    key_str = key.decode('utf-8') if isinstance(key, bytes) else key
+                    print(f"[CLEAR ALL]   - Deleting key: {key_str}")
+                redis_client.delete(*keys)
+                deleted_count += len(keys)
 
-            # Clear all Redis keys related to this user
-            patterns = [f"*{user_id}*", f"message_store:{user_id}"]
-            for pattern in patterns:
-                keys = redis_client.keys(pattern)
-                if keys:
-                    print(f"[CLEAR ALL]   - Found {len(keys)} keys matching pattern '{pattern}'")
-                    for key in keys:
-                        key_str = key.decode('utf-8') if isinstance(key, bytes) else key
-                        print(f"[CLEAR ALL]   - Deleting key: {key_str}")
-                    redis_client.delete(*keys)
-                    deleted_count += len(keys)
-
-            print(f"[CLEAR ALL] ✅ Step 2/3: Redis short memory cleared ({deleted_count} keys deleted)")
-        except Exception as redis_error:
-            print(f"[CLEAR ALL] ⚠️ Redis connection failed: {redis_error}")
-            print(f"[CLEAR ALL] ⚠️ Continuing without Redis cleanup...")
-            deleted_count = 0
+        print(f"[CLEAR ALL] ✅ Step 2/3: Redis short memory cleared ({deleted_count} keys deleted)")
 
         # 3. Clear Redis user profile cache
         print(f"[CLEAR ALL] 👤 Step 3/3: Clearing Redis profile cache...")
-        try:
-            user_profile_mem = UserProfileMemory(user_id=user_id)
-            user_profile_mem.clear_user_info()
-            print(f"[CLEAR ALL] ✅ Step 3/3: Redis profile cache cleared")
-        except Exception as profile_error:
-            print(f"[CLEAR ALL] ⚠️ Redis profile cache clear failed: {profile_error}")
-            print(f"[CLEAR ALL] ⚠️ Continuing without profile cache cleanup...")
+        user_profile_mem = UserProfileMemory(user_id=user_id)
+        user_profile_mem.clear_user_info()
+        print(f"[CLEAR ALL] ✅ Step 3/3: Redis profile cache cleared")
 
         print(f"\n{'='*60}")
         print(f"[CLEAR ALL] ✅ ALL OPERATIONS COMPLETED SUCCESSFULLY")

@@ -54,7 +54,7 @@ pip install -r requirements.txt
 Copy `.env` and add your API keys:
 
 ```bash
-GEMINI_API_KEY=your_gemini_api_key_here
+GOOGLE_API_KEY=your_google_api_key_here
 REDIS_HOST=localhost
 REDIS_PORT=6379
 REDIS_DB=0
@@ -167,7 +167,7 @@ deleted = manager.cleanup_old_sessions(days_old=30)
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `GEMINI_API_KEY` | Google Gemini API key | Required |
+| `GOOGLE_API_KEY` | Google Gemini API key | Required |
 | `REDIS_HOST` | Redis server host | localhost |
 | `REDIS_PORT` | Redis server port | 6379 |
 | `REDIS_DB` | Redis database number | 0 |
