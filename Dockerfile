@@ -38,10 +38,9 @@ RUN pip install --no-cache-dir -r /app/requirements.txt
 COPY backend/app/ /app/backend/app/
 COPY agent/ /app/agent/
 
-# Copy FAISS index directory if it exists
-# Note: Don't copy Windows-built index as it may cause segfaults on Linux
-# Let the container build it on first run
+# Copy FAISS index directory
 RUN mkdir -p /app/faiss_idx
+COPY faiss_idx/ /app/faiss_idx/
 
 
 # Copy frontend build artifacts from the build stage

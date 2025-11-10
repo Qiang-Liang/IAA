@@ -1,0 +1,687 @@
+DATA - DATA (DATA)
+================================================================================
+总课程数: 6
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/DATA1001
+抓取时间: 2025-10-14 04:33:58
+================================================================================
+
+Handbook - Introduction to Data Science and Decisions
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Introduction to Data Science and Decisions page
+bookmark_border
+Introduction to Data Science and Decisions
+DATA1001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+Students will be provided with a broad overview of Data Science as a platform for further studies in Data Science and an understanding and appreciation of Data Science in the modern world.Students will study the fundamentals of Data Science as it is applied in Computer Science, Economics and Mathematics and… For more content click the Read More button below.
+Students will be provided with a broad overview of Data Science as a platform for further studies in Data Science and an understanding and appreciation of Data Science in the modern world.
+Students will study the fundamentals of Data Science as it is applied in Computer Science, Economics and Mathematics and Statistics. They will be introduced to topics such as databases, data analytics, data mining, Bayesian statistics, statistical software, econometrics, machine learning and business forecasting.
+The content of this course will be delivered via weekly live lectures with academics from three different schools, the School of Mathematics and Statistics, the School of Economics and the School of Computer Science and Engineering. These concepts will be further explored through a series of tutorials/workshops.
+Read More
+about Overview
+Course Attributes
+Expand all
+General Education
+keyboard_arrow_down
+This course is available as general education and normally taken outside the study area in which the student’s program is based. Availability of general education courses outside of the owning Faculty may be restricted by the Program Authority, usually because they are closely related to the study area of the student’s program.
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mathematics & Statistics
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010100 Mathematical Sciences
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/DATA3001
+抓取时间: 2025-10-14 04:34:02
+================================================================================
+
+Handbook - Data Science and Decisions in Practice
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Data Science and Decisions in Practice page
+bookmark_border
+Data Science and Decisions in Practice
+DATA3001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This is the capstone course for the Data Science and Decisions program. The course will bring students in the three Data Science Majors together to share their knowledge, expertise and training in a way that is typical of industry. Students will attend seminars by industry representatives from Data Science industries,… For more content click the Read More button below.
+This is the capstone course for the Data Science and Decisions program. The course will bring students in the three Data Science Majors together to share their knowledge, expertise and training in a way that is typical of industry. Students will attend seminars by industry representatives from Data Science industries, and students will work on group projects related to real world industry problems. Typical groups will be composed of students across the three different streams of the Data Science and Decisions program. The course will expose students to Data Science as it is practiced in industry.
+Assumed knowledge: students are assumed to have completed all Level 1 and 2 courses in the 3959 program before enrolling in this course, as well as a level 3 course on advanced modelling methods: one of COMP9417, MATH3821, ECON3208 or ECON3210.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3959 Data Science or 4795 Data Science and Decisions / Law
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hours/week
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mathematics & Statistics
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010100 Mathematical Sciences
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/DATA5002
+抓取时间: 2025-10-14 08:16:18
+================================================================================
+
+Handbook - Data Visualisation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Data Visualisation page
+bookmark_border
+Data Visualisation
+DATA5002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course introduces students to data visualisation in the areas of statistical analysis and data science. Students will learn how to make their own effective and impactful visualisations using software tools including R. There will be a strong focus on developing the skill of data storytelling: combining data, its visualisation,… For more content click the Read More button below.
+This course introduces students to data visualisation in the areas of statistical analysis and data science. Students will learn how to make their own effective and impactful visualisations using software tools including R. There will be a strong focus on developing the skill of data storytelling: combining data, its visualisation, and a narrative to create a powerful story to drive change. Key topics include visualisation for exploratory and statistical data analysis and interactive visualisations such as dashboards.
+Read More
+about Overview
+Conditions for Enrolment
+Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8719 or 8750 or 8959
+Exclusion Courses
+open_in_new
+Course
+HDAT9800
+HDAT9800 - Visualisation and Communication of Health Data
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs weekly
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mathematics & Statistics
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010100 Mathematical Sciences
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/DATA1001
+抓取时间: 2025-10-14 09:35:12
+================================================================================
+
+Handbook - Introduction to Data Science and Decisions
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Introduction to Data Science and Decisions page
+bookmark_border
+Introduction to Data Science and Decisions
+DATA1001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+Students will be provided with a broad overview of Data Science as a platform for further studies in Data Science and an understanding and appreciation of Data Science in the modern world.Students will study the fundamentals of Data Science as it is applied in Computer Science, Economics and Mathematics and… For more content click the Read More button below.
+Students will be provided with a broad overview of Data Science as a platform for further studies in Data Science and an understanding and appreciation of Data Science in the modern world.
+Students will study the fundamentals of Data Science as it is applied in Computer Science, Economics and Mathematics and Statistics. They will be introduced to topics such as databases, data analytics, data mining, Bayesian statistics, statistical software, econometrics, machine learning and business forecasting.
+The content of this course will be delivered via weekly live lectures with academics from three different schools, the School of Mathematics and Statistics, the School of Economics and the School of Computer Science and Engineering. These concepts will be further explored through a series of tutorials/workshops.
+Read More
+about Overview
+Course Attributes
+Expand all
+General Education
+keyboard_arrow_down
+This course is available as general education and normally taken outside the study area in which the student’s program is based. Availability of general education courses outside of the owning Faculty may be restricted by the Program Authority, usually because they are closely related to the study area of the student’s program.
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mathematics & Statistics
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010100 Mathematical Sciences
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/DATA3001
+抓取时间: 2025-10-14 10:15:21
+================================================================================
+
+Handbook - Data Science and Decisions in Practice
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Data Science and Decisions in Practice page
+bookmark_border
+Data Science and Decisions in Practice
+DATA3001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This is the capstone course for the Data Science and Decisions program. The course will bring students in the three Data Science Majors together to share their knowledge, expertise and training in a way that is typical of industry. Students will attend seminars by industry representatives from Data Science industries,… For more content click the Read More button below.
+This is the capstone course for the Data Science and Decisions program. The course will bring students in the three Data Science Majors together to share their knowledge, expertise and training in a way that is typical of industry. Students will attend seminars by industry representatives from Data Science industries, and students will work on group projects related to real world industry problems. Typical groups will be composed of students across the three different streams of the Data Science and Decisions program. The course will expose students to Data Science as it is practiced in industry.
+Assumed knowledge: students are assumed to have completed all Level 1 and 2 courses in the 3959 program before enrolling in this course, as well as a level 3 course on advanced modelling methods: one of COMP9417, MATH3821, ECON3208 or ECON3210.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3959 Data Science or 4795 Data Science and Decisions / Law
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hours/week
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mathematics & Statistics
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010100 Mathematical Sciences
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/DATA5002
+抓取时间: 2025-10-14 10:59:01
+================================================================================
+
+Handbook - Data Visualisation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Data Visualisation page
+bookmark_border
+Data Visualisation
+DATA5002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course introduces students to data visualisation in the areas of statistical analysis and data science. Students will learn how to make their own effective and impactful visualisations using software tools including R. There will be a strong focus on developing the skill of data storytelling: combining data, its visualisation,… For more content click the Read More button below.
+This course introduces students to data visualisation in the areas of statistical analysis and data science. Students will learn how to make their own effective and impactful visualisations using software tools including R. There will be a strong focus on developing the skill of data storytelling: combining data, its visualisation, and a narrative to create a powerful story to drive change. Key topics include visualisation for exploratory and statistical data analysis and interactive visualisations such as dashboards.
+Read More
+about Overview
+Conditions for Enrolment
+Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8719 or 8750 or 8959
+Exclusion Courses
+open_in_new
+Course
+HDAT9800
+HDAT9800 - Visualisation and Communication of Health Data
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs weekly
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mathematics & Statistics
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010100 Mathematical Sciences
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

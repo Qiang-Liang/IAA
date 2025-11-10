@@ -1,0 +1,3635 @@
+CODE - CODE (CODE)
+================================================================================
+总课程数: 36
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2170
+抓取时间: 2025-10-14 05:20:24
+================================================================================
+
+Handbook - Building Information Modelling
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Building Information Modelling page
+bookmark_border
+Building Information Modelling
+CODE2170
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+In this course, you will be introduced to Building Information Modelling (BIM) concepts, standards and methods applicable to the built environment. You will apply Building Information Modelling (BIM) skills for the design, documentation and visualisation of buildings. You will collaborate in multi-disciplinary teams to achieve optimal design solutions.
+In this course, you will be introduced to Building Information Modelling (BIM) concepts, standards and methods applicable to the built environment. You will apply Building Information Modelling (BIM) skills for the design, documentation and visualisation of buildings. You will collaborate in multi-disciplinary teams to achieve optimal design solutions.
+Equivalent Courses
+open_in_new
+Course
+BENV1242
+BENV1242 - Computer-Aided Design
+open_in_new
+Course
+BENV2425
+BENV2425 - Building Information Modelling
+Exclusion Courses
+open_in_new
+Course
+ARCH2170
+ARCH2170 - Building Information Modelling for Sustainable Design: Lifecycle Carbon Analysis
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1240
+抓取时间: 2025-10-14 07:53:33
+================================================================================
+
+Handbook - Computational Design 1 (Building)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 1 (Building) page
+bookmark_border
+Computational Design 1 (Building)
+CODE1240
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Course Attributes
+Delivery
+Overview
+In this course, you will develop and apply fundamental skills in visual programming languages to critically analyse complex environmental conditions while synthesising computational design thinking knowledge and methods for solving building challenges. Theoretical knowledge will cover morphology, algorithmic form, emergence, and systems. You will participate in weekly laboratory-based activities to… For more content click the Read More button below.
+In this course, you will develop and apply fundamental skills in visual programming languages to critically analyse complex environmental conditions while synthesising computational design thinking knowledge and methods for solving building challenges. Theoretical knowledge will cover morphology, algorithmic form, emergence, and systems. You will participate in weekly laboratory-based activities to experiment with and develop architectural forms (buildings). You will also develop your verbal and digital communication skills to demonstrate computational design ideas and results.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BENV1012
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040103 Urban Design and Regional Planning
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2132
+抓取时间: 2025-10-14 07:53:38
+================================================================================
+
+Handbook - Computational Design 3 (Urban)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 3 (Urban) page
+bookmark_border
+Computational Design 3 (Urban)
+CODE2132
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Computational Design 3 (Urban) develops intermediate skills in a visual programming language interface and a text-based programming language to create algorithmic processes for data driven urban design. You will iteratively and collaboratively generate, analyse, and evaluate spatial massing and urban design layouts. You will use a dynamic game engine environment… For more content click the Read More button below.
+Computational Design 3 (Urban) develops intermediate skills in a visual programming language interface and a text-based programming language to create algorithmic processes for data driven urban design. You will iteratively and collaboratively generate, analyse, and evaluate spatial massing and urban design layouts. You will use a dynamic game engine environment to explore and communicate design proposals.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE2121
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2121
+抓取时间: 2025-10-14 07:53:42
+================================================================================
+
+Handbook - Computational Design 2 (Structure)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 2 (Structure) page
+bookmark_border
+Computational Design 2 (Structure)
+CODE2121
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Computational Design 2 (Structure) is the second of five computational design courses that introduce you to parametric design. You will investigate, develop, and apply computational thinking and methods in the context of the engineering discipline and practice to generate, analyse, and evaluate a structurally sound design. You will participate in… For more content click the Read More button below.
+Computational Design 2 (Structure) is the second of five computational design courses that introduce you to parametric design. You will investigate, develop, and apply computational thinking and methods in the context of the engineering discipline and practice to generate, analyse, and evaluate a structurally sound design. You will participate in weekly activities to research, design, model, simulate, analyse and evaluate the performance of structural systems.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BENV1012 and CODE1240
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1231
+抓取时间: 2025-10-14 07:53:51
+================================================================================
+
+Handbook - Urban Computing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Urban Computing page
+bookmark_border
+Urban Computing
+CODE1231
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+In this course, you will be introduced to urban computing, critique, and discourses through case examples of data and data collection. Your knowledge development will inform the application of computational thinking and methods to urban and spatial analysis. In addition, it will support the creation of design projects that adopt… For more content click the Read More button below.
+In this course, you will be introduced to urban computing, critique, and discourses through case examples of data and data collection. Your knowledge development will inform the application of computational thinking and methods to urban and spatial analysis. In addition, it will support the creation of design projects that adopt principles of physical computing, interaction design, human-machine interaction, and data collection. The course culminates in the creation, construction, and presentation of data collection proposals and working prototypes that engage sensing and actuating technologies.
+Read More
+about Overview
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1161
+抓取时间: 2025-10-14 07:53:55
+================================================================================
+
+Handbook - Design Computing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Design Computing page
+bookmark_border
+Design Computing
+CODE1161
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Course Attributes
+Delivery
+Overview
+Design Computing introduces you to the exploration and visualisation of complex data. Using a synthesis of technical and theoretical knowledge of design computing, you will apply skills in a text-based programming language to inform your own design projects and professional work. You will participate in weekly activities to experiment with… For more content click the Read More button below.
+Design Computing introduces you to the exploration and visualisation of complex data. Using a synthesis of technical and theoretical knowledge of design computing, you will apply skills in a text-based programming language to inform your own design projects and professional work. You will participate in weekly activities to experiment with and develop your technical knowledge. You will also develop your verbal and digital communication skills to present explorations and results.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+BENV2428
+BENV2428 - Modelling and Visualisation
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2250
+抓取时间: 2025-10-14 07:53:59
+================================================================================
+
+Handbook - Robotic Computing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotic Computing page
+bookmark_border
+Robotic Computing
+CODE2250
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course introduces and critiques innovative research studies on robotic fabrication techniques and technologies. In this course, you will be provided with the conceptual understanding, technical skills and working methods required to fabricate architectural elements and apply principles of robotics and digital fabrication to your design work. You will use… For more content click the Read More button below.
+The course introduces and critiques innovative research studies on robotic fabrication techniques and technologies. In this course, you will be provided with the conceptual understanding, technical skills and working methods required to fabricate architectural elements and apply principles of robotics and digital fabrication to your design work. You will use programming languages to optimise both the design and fabrication process to improve the performance and function of the elements.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE1161
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1210
+抓取时间: 2025-10-14 07:57:10
+================================================================================
+
+Handbook - Future Cities: Technologies, People and Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Future Cities: Technologies, People and Design page
+bookmark_border
+Future Cities: Technologies, People and Design
+CODE1210
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course explores how digital and computing technologies have been central to visions of future cities since the mid-twentieth century, as well as the ways they are now integral to people’s everyday experiences. You will investigate how networked technologies mediate people’s movements, actions, interactions, and understandings in urban environments. By… For more content click the Read More button below.
+This course explores how digital and computing technologies have been central to visions of future cities since the mid-twentieth century, as well as the ways they are now integral to people’s everyday experiences. You will investigate how networked technologies mediate people’s movements, actions, interactions, and understandings in urban environments. By collecting data, using computational tools, and drawing on scholarly thinking, you will critically analyse contemporary human-technology-environment relations and evaluate their ethical implications.
+Read More
+about Overview
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1110
+抓取时间: 2025-10-14 07:57:15
+================================================================================
+
+Handbook - Computational Design: Technologies, Concepts and Cases
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design: Technologies, Concepts and Cases page
+bookmark_border
+Computational Design: Technologies, Concepts and Cases
+CODE1110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course addresses architecture’s digital turn and introduces you to historical and contemporary discourses. It explores theoretical concepts and ideas through architectural projects that have engaged digital technologies and computational design thinking from the late twentieth century onwards. You will develop skills in verbal, visual, and written modes of analysis.… For more content click the Read More button below.
+This course addresses architecture’s digital turn and introduces you to historical and contemporary discourses. It explores theoretical concepts and ideas through architectural projects that have engaged digital technologies and computational design thinking from the late twentieth century onwards. You will develop skills in verbal, visual, and written modes of analysis. You will critically evaluate discourses and architectural projects relating to digital and computational design technologies. You will also develop your verbal and digital communication skills to present computational knowledge and analysis.
+Read More
+about Overview
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3234
+抓取时间: 2025-10-14 07:57:19
+================================================================================
+
+Handbook - Computational Design 5 (Data)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 5 (Data) page
+bookmark_border
+Computational Design 5 (Data)
+CODE3234
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+In Computational Design 5 (Data) you will apply advanced skills in a visual programming language interface and a text-based programming language of designing parts that operate as part of a system. You will participate to weekly laboratory-based activities to simulate, analyse, evaluate and design parts (building, roads, functions, etc) that… For more content click the Read More button below.
+In Computational Design 5 (Data) you will apply advanced skills in a visual programming language interface and a text-based programming language of designing parts that operate as part of a system. You will participate to weekly laboratory-based activities to simulate, analyse, evaluate and design parts (building, roads, functions, etc) that assembles a system like a city. You will also develop your verbal and digital communication skills, particularly with game engines, to present computational design ideas and results.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE2120
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3100
+抓取时间: 2025-10-14 07:57:24
+================================================================================
+
+Handbook - Digital Collaboration
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Digital Collaboration page
+bookmark_border
+Digital Collaboration
+CODE3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course focuses on the development of design technology concepts and tools to foster ways of designing in the architecture, engineering and construction (AEC) industry that align to the UN Sustainable Development Goals. You will research design processes and production practices in the AEC industry and identify problems and innovation… For more content click the Read More button below.
+This course focuses on the development of design technology concepts and tools to foster ways of designing in the architecture, engineering and construction (AEC) industry that align to the UN Sustainable Development Goals. You will research design processes and production practices in the AEC industry and identify problems and innovation opportunities that can be addressed through the creation of design technology tools and data systems. You will apply methods to source and prepare relevant datasets and create an open access data system that can be used by multiple AEC organisations.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: 72 UOC overall, including CODE2120 and enrolment in an undergraduate Computational Design specialisation or program
+Equivalent Courses
+open_in_new
+Course
+ARCH1392
+ARCH1392 - Digital Collaboration Studio
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3201
+抓取时间: 2025-10-14 07:57:28
+================================================================================
+
+Handbook - Graduation Project Research
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Graduation Project Research page
+bookmark_border
+Graduation Project Research
+CODE3201
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course is the culmination of the Computational Design specialisation in the Bachelor of Design degree. You will research and write a thesis informed by computational design theory and underpinned by your project/practice work in CODE3202 Graduation Project: Practice. The course activities focus on developing your knowledge of theoretical concepts… For more content click the Read More button below.
+This course is the culmination of the Computational Design specialisation in the Bachelor of Design degree. You will research and write a thesis informed by computational design theory and underpinned by your project/practice work in CODE3202 Graduation Project: Practice. The course activities focus on developing your knowledge of theoretical concepts and research skills in relation to practice.
+Read More
+about Overview
+Conditions for Enrolment
+Corequisite: CODE3202
+Prerequisite: CODE3100
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2120
+抓取时间: 2025-10-14 07:57:32
+================================================================================
+
+Handbook - Computational Design 4 (System)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 4 (System) page
+bookmark_border
+Computational Design 4 (System)
+CODE2120
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Computational Design 4 investigates the application of computational thinking and methods to data, formats, and modelling to create optimisation and decision-support workflows and systems for design processes. You will apply advanced skills in visual programming and text-based programming to solve design technology interoperability problems and create systems that can address… For more content click the Read More button below.
+Computational Design 4 investigates the application of computational thinking and methods to data, formats, and modelling to create optimisation and decision-support workflows and systems for design processes. You will apply advanced skills in visual programming and text-based programming to solve design technology interoperability problems and create systems that can address UN Sustainable Development Goals.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE2132
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3202
+抓取时间: 2025-10-14 07:57:37
+================================================================================
+
+Handbook - Graduation Project: Practice
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Graduation Project: Practice page
+bookmark_border
+Graduation Project: Practice
+CODE3202
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+'The Graduation Project is the culmination of the Computational Design studios and the Bachelor of Computational Design degree. CODE3201 and CODE3202 are one package and students must be enrolled in both courses. CODE3202 develops rigorous testing and systematic skills for developing a research informed solution within the context of a… For more content click the Read More button below.
+'The Graduation Project is the culmination of the Computational Design studios and the Bachelor of Computational Design degree. CODE3201 and CODE3202 are one package and students must be enrolled in both courses. CODE3202 develops rigorous testing and systematic skills for developing a research informed solution within the context of a practice-based computational design project. This is aligned with the Computational Design degree overarching goal to prepare students by developing research knowledge and reflective practice, and exposing them to the theoretical and practical principles associated with a research informed approach. Students will be either partnered with an industry-based supevisor to design a solution for a "real-world" problem, or will be requested to develop an independent research question. The course culminates in the authorship of a physical or digital prototype, that reflects a critical thinking as well as a systematic and professional research approach.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE3100. Corequisite: CODE3201
+Exclusion Courses
+open_in_new
+Course
+FADA3030
+FADA3030 - Design Collaboration Studio 3
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE4200
+抓取时间: 2025-10-14 07:59:00
+================================================================================
+
+Handbook - Honours Thesis
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Honours Thesis page
+bookmark_border
+Honours Thesis
+CODE4200
+18 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Fees
+Overview
+In this course you will author a written thesis that communicates your independently-led computational design honours research project. The thesis will follow the generally accepted structure of a research thesis and will include an introduction, literature review, methodology, case study, discussion, and conclusion section. Your thesis will demonstrate the application… For more content click the Read More button below.
+In this course you will author a written thesis that communicates your independently-led computational design honours research project. The thesis will follow the generally accepted structure of a research thesis and will include an introduction, literature review, methodology, case study, discussion, and conclusion section. Your thesis will demonstrate the application of relevant research methods, concepts, and computational design processes and technologies that you have engaged to answer your research question and to meet your research aims.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Fees
+print
+Print  page
+bookmark_border
+Type
+Amount
+Commonwealth Supported Students (if applicable)
+$3493
+Domestic Students
+$18090
+International Students
+$18090
+Disclaimer
+Please note that the University reserves the right to vary student fees in line with relevant legislation. The fee information is indicative and provided as a guide. More specific information about fees, including most recent fees policy, can be found on the fees website
+here
+.
+Where a fee is displayed as “Not Applicable”, including some Work Experience and UNSW Canberra courses, please contact the relevant Faculty for any enquiry.
+Commonwealth Supported Students:
+Where a Commonwealth Supported fee is displayed it does not guarantee that such places are available.
+Please refer to the
+information
+on the fees website about Student Contribution band classifications. Note that grandfathering arrangements are applicable for some cohorts of students, and other special arrangements apply for a limited number of programs. The Field of Education displayed on the right-hand side of this page may be applicable in understanding which fee rate will apply to you.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE4100
+抓取时间: 2025-10-14 07:59:09
+================================================================================
+
+Handbook - Critical Review of the Literature
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Critical Review of the Literature page
+bookmark_border
+Critical Review of the Literature
+CODE4100
+12 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course is a major research-based investigation into a subject related to the student’s area of specialisation. It can be seen as a building block for ARCH 1482 and CODE4200, but it is a standalone project and yields its own outcome – a critical review of the computational design literature.… For more content click the Read More button below.
+This course is a major research-based investigation into a subject related to the student’s area of specialisation. It can be seen as a building block for ARCH 1482 and CODE4200, but it is a standalone project and yields its own outcome – a critical review of the computational design literature. This leads to a culmination of a well-informed understanding of the chosen research topic. It is expected that the critical review of the literature will offer a critical interpretation of the existing knowledge and literature. The length of the final as submitted literature review, should not exceed 8,000 words.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1150
+抓取时间: 2025-10-14 11:16:12
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2170
+抓取时间: 2025-10-14 13:33:18
+================================================================================
+
+Handbook - Building Information Modelling
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Building Information Modelling page
+bookmark_border
+Building Information Modelling
+CODE2170
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+In this course, you will be introduced to Building Information Modelling (BIM) concepts, standards and methods applicable to the built environment. You will apply Building Information Modelling (BIM) skills for the design, documentation and visualisation of buildings. You will collaborate in multi-disciplinary teams to achieve optimal design solutions.
+In this course, you will be introduced to Building Information Modelling (BIM) concepts, standards and methods applicable to the built environment. You will apply Building Information Modelling (BIM) skills for the design, documentation and visualisation of buildings. You will collaborate in multi-disciplinary teams to achieve optimal design solutions.
+Equivalent Courses
+open_in_new
+Course
+BENV1242
+BENV1242 - Computer-Aided Design
+open_in_new
+Course
+BENV2425
+BENV2425 - Building Information Modelling
+Exclusion Courses
+open_in_new
+Course
+ARCH2170
+ARCH2170 - Building Information Modelling for Sustainable Design: Lifecycle Carbon Analysis
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2270
+抓取时间: 2025-10-14 15:35:56
+================================================================================
+
+Handbook - Design Information Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Design Information Management page
+bookmark_border
+Design Information Management
+CODE2270
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+In this course you will analyse and explain design information modelling (DIM) concepts, standards, and methods applicable to the design and delivery of built environment projects. You will apply DIM skills and methods to collaborate in a shared 3D modelling environment and create real-time analysis and evaluations of project schedules… For more content click the Read More button below.
+In this course you will analyse and explain design information modelling (DIM) concepts, standards, and methods applicable to the design and delivery of built environment projects. You will apply DIM skills and methods to collaborate in a shared 3D modelling environment and create real-time analysis and evaluations of project schedules and budgets.
+Equivalent Courses
+open_in_new
+Course
+BENV2427
+BENV2427 - Design Information Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2121
+抓取时间: 2025-10-14 17:07:34
+================================================================================
+
+Handbook - Computational Design 2 (Structure)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 2 (Structure) page
+bookmark_border
+Computational Design 2 (Structure)
+CODE2121
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Computational Design 2 (Structure) is the second of five computational design courses that introduce you to parametric design. You will investigate, develop, and apply computational thinking and methods in the context of the engineering discipline and practice to generate, analyse, and evaluate a structurally sound design. You will participate in… For more content click the Read More button below.
+Computational Design 2 (Structure) is the second of five computational design courses that introduce you to parametric design. You will investigate, develop, and apply computational thinking and methods in the context of the engineering discipline and practice to generate, analyse, and evaluate a structurally sound design. You will participate in weekly activities to research, design, model, simulate, analyse and evaluate the performance of structural systems.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BENV1012 and CODE1240
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2250
+抓取时间: 2025-10-14 17:07:38
+================================================================================
+
+Handbook - Robotic Computing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotic Computing page
+bookmark_border
+Robotic Computing
+CODE2250
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course introduces and critiques innovative research studies on robotic fabrication techniques and technologies. In this course, you will be provided with the conceptual understanding, technical skills and working methods required to fabricate architectural elements and apply principles of robotics and digital fabrication to your design work. You will use… For more content click the Read More button below.
+The course introduces and critiques innovative research studies on robotic fabrication techniques and technologies. In this course, you will be provided with the conceptual understanding, technical skills and working methods required to fabricate architectural elements and apply principles of robotics and digital fabrication to your design work. You will use programming languages to optimise both the design and fabrication process to improve the performance and function of the elements.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE1161
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1161
+抓取时间: 2025-10-14 17:07:43
+================================================================================
+
+Handbook - Design Computing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Design Computing page
+bookmark_border
+Design Computing
+CODE1161
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Course Attributes
+Delivery
+Overview
+Design Computing introduces you to the exploration and visualisation of complex data. Using a synthesis of technical and theoretical knowledge of design computing, you will apply skills in a text-based programming language to inform your own design projects and professional work. You will participate in weekly activities to experiment with… For more content click the Read More button below.
+Design Computing introduces you to the exploration and visualisation of complex data. Using a synthesis of technical and theoretical knowledge of design computing, you will apply skills in a text-based programming language to inform your own design projects and professional work. You will participate in weekly activities to experiment with and develop your technical knowledge. You will also develop your verbal and digital communication skills to present explorations and results.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+BENV2428
+BENV2428 - Modelling and Visualisation
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #23
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1231
+抓取时间: 2025-10-14 17:07:52
+================================================================================
+
+Handbook - Urban Computing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Urban Computing page
+bookmark_border
+Urban Computing
+CODE1231
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+In this course, you will be introduced to urban computing, critique, and discourses through case examples of data and data collection. Your knowledge development will inform the application of computational thinking and methods to urban and spatial analysis. In addition, it will support the creation of design projects that adopt… For more content click the Read More button below.
+In this course, you will be introduced to urban computing, critique, and discourses through case examples of data and data collection. Your knowledge development will inform the application of computational thinking and methods to urban and spatial analysis. In addition, it will support the creation of design projects that adopt principles of physical computing, interaction design, human-machine interaction, and data collection. The course culminates in the creation, construction, and presentation of data collection proposals and working prototypes that engage sensing and actuating technologies.
+Read More
+about Overview
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040199 Architecture and Urban Environment not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #24
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1240
+抓取时间: 2025-10-14 17:07:56
+================================================================================
+
+Handbook - Computational Design 1 (Building)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 1 (Building) page
+bookmark_border
+Computational Design 1 (Building)
+CODE1240
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Course Attributes
+Delivery
+Overview
+In this course, you will develop and apply fundamental skills in visual programming languages to critically analyse complex environmental conditions while synthesising computational design thinking knowledge and methods for solving building challenges. Theoretical knowledge will cover morphology, algorithmic form, emergence, and systems. You will participate in weekly laboratory-based activities to… For more content click the Read More button below.
+In this course, you will develop and apply fundamental skills in visual programming languages to critically analyse complex environmental conditions while synthesising computational design thinking knowledge and methods for solving building challenges. Theoretical knowledge will cover morphology, algorithmic form, emergence, and systems. You will participate in weekly laboratory-based activities to experiment with and develop architectural forms (buildings). You will also develop your verbal and digital communication skills to demonstrate computational design ideas and results.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BENV1012
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040103 Urban Design and Regional Planning
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #25
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2132
+抓取时间: 2025-10-14 17:08:05
+================================================================================
+
+Handbook - Computational Design 3 (Urban)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 3 (Urban) page
+bookmark_border
+Computational Design 3 (Urban)
+CODE2132
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Computational Design 3 (Urban) develops intermediate skills in a visual programming language interface and a text-based programming language to create algorithmic processes for data driven urban design. You will iteratively and collaboratively generate, analyse, and evaluate spatial massing and urban design layouts. You will use a dynamic game engine environment… For more content click the Read More button below.
+Computational Design 3 (Urban) develops intermediate skills in a visual programming language interface and a text-based programming language to create algorithmic processes for data driven urban design. You will iteratively and collaboratively generate, analyse, and evaluate spatial massing and urban design layouts. You will use a dynamic game engine environment to explore and communicate design proposals.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE2121
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #26
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3201
+抓取时间: 2025-10-14 17:22:24
+================================================================================
+
+Handbook - Graduation Project Research
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Graduation Project Research page
+bookmark_border
+Graduation Project Research
+CODE3201
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course is the culmination of the Computational Design specialisation in the Bachelor of Design degree. You will research and write a thesis informed by computational design theory and underpinned by your project/practice work in CODE3202 Graduation Project: Practice. The course activities focus on developing your knowledge of theoretical concepts… For more content click the Read More button below.
+This course is the culmination of the Computational Design specialisation in the Bachelor of Design degree. You will research and write a thesis informed by computational design theory and underpinned by your project/practice work in CODE3202 Graduation Project: Practice. The course activities focus on developing your knowledge of theoretical concepts and research skills in relation to practice.
+Read More
+about Overview
+Conditions for Enrolment
+Corequisite: CODE3202
+Prerequisite: CODE3100
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #27
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3202
+抓取时间: 2025-10-14 17:22:28
+================================================================================
+
+Handbook - Graduation Project: Practice
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Graduation Project: Practice page
+bookmark_border
+Graduation Project: Practice
+CODE3202
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+'The Graduation Project is the culmination of the Computational Design studios and the Bachelor of Computational Design degree. CODE3201 and CODE3202 are one package and students must be enrolled in both courses. CODE3202 develops rigorous testing and systematic skills for developing a research informed solution within the context of a… For more content click the Read More button below.
+'The Graduation Project is the culmination of the Computational Design studios and the Bachelor of Computational Design degree. CODE3201 and CODE3202 are one package and students must be enrolled in both courses. CODE3202 develops rigorous testing and systematic skills for developing a research informed solution within the context of a practice-based computational design project. This is aligned with the Computational Design degree overarching goal to prepare students by developing research knowledge and reflective practice, and exposing them to the theoretical and practical principles associated with a research informed approach. Students will be either partnered with an industry-based supevisor to design a solution for a "real-world" problem, or will be requested to develop an independent research question. The course culminates in the authorship of a physical or digital prototype, that reflects a critical thinking as well as a systematic and professional research approach.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE3100. Corequisite: CODE3201
+Exclusion Courses
+open_in_new
+Course
+FADA3030
+FADA3030 - Design Collaboration Studio 3
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #28
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2120
+抓取时间: 2025-10-14 17:22:33
+================================================================================
+
+Handbook - Computational Design 4 (System)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 4 (System) page
+bookmark_border
+Computational Design 4 (System)
+CODE2120
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Computational Design 4 investigates the application of computational thinking and methods to data, formats, and modelling to create optimisation and decision-support workflows and systems for design processes. You will apply advanced skills in visual programming and text-based programming to solve design technology interoperability problems and create systems that can address… For more content click the Read More button below.
+Computational Design 4 investigates the application of computational thinking and methods to data, formats, and modelling to create optimisation and decision-support workflows and systems for design processes. You will apply advanced skills in visual programming and text-based programming to solve design technology interoperability problems and create systems that can address UN Sustainable Development Goals.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE2132
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #29
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3234
+抓取时间: 2025-10-14 17:22:37
+================================================================================
+
+Handbook - Computational Design 5 (Data)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design 5 (Data) page
+bookmark_border
+Computational Design 5 (Data)
+CODE3234
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+In Computational Design 5 (Data) you will apply advanced skills in a visual programming language interface and a text-based programming language of designing parts that operate as part of a system. You will participate to weekly laboratory-based activities to simulate, analyse, evaluate and design parts (building, roads, functions, etc) that… For more content click the Read More button below.
+In Computational Design 5 (Data) you will apply advanced skills in a visual programming language interface and a text-based programming language of designing parts that operate as part of a system. You will participate to weekly laboratory-based activities to simulate, analyse, evaluate and design parts (building, roads, functions, etc) that assembles a system like a city. You will also develop your verbal and digital communication skills, particularly with game engines, to present computational design ideas and results.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CODE2120
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #30
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1110
+抓取时间: 2025-10-14 17:22:41
+================================================================================
+
+Handbook - Computational Design: Technologies, Concepts and Cases
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Design: Technologies, Concepts and Cases page
+bookmark_border
+Computational Design: Technologies, Concepts and Cases
+CODE1110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course addresses architecture’s digital turn and introduces you to historical and contemporary discourses. It explores theoretical concepts and ideas through architectural projects that have engaged digital technologies and computational design thinking from the late twentieth century onwards. You will develop skills in verbal, visual, and written modes of analysis.… For more content click the Read More button below.
+This course addresses architecture’s digital turn and introduces you to historical and contemporary discourses. It explores theoretical concepts and ideas through architectural projects that have engaged digital technologies and computational design thinking from the late twentieth century onwards. You will develop skills in verbal, visual, and written modes of analysis. You will critically evaluate discourses and architectural projects relating to digital and computational design technologies. You will also develop your verbal and digital communication skills to present computational knowledge and analysis.
+Read More
+about Overview
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #31
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1210
+抓取时间: 2025-10-14 17:22:46
+================================================================================
+
+Handbook - Future Cities: Technologies, People and Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Future Cities: Technologies, People and Design page
+bookmark_border
+Future Cities: Technologies, People and Design
+CODE1210
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course explores how digital and computing technologies have been central to visions of future cities since the mid-twentieth century, as well as the ways they are now integral to people’s everyday experiences. You will investigate how networked technologies mediate people’s movements, actions, interactions, and understandings in urban environments. By… For more content click the Read More button below.
+This course explores how digital and computing technologies have been central to visions of future cities since the mid-twentieth century, as well as the ways they are now integral to people’s everyday experiences. You will investigate how networked technologies mediate people’s movements, actions, interactions, and understandings in urban environments. By collecting data, using computational tools, and drawing on scholarly thinking, you will critically analyse contemporary human-technology-environment relations and evaluate their ethical implications.
+Read More
+about Overview
+Course Attributes
+Expand all
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #32
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE3100
+抓取时间: 2025-10-14 17:22:50
+================================================================================
+
+Handbook - Digital Collaboration
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Digital Collaboration page
+bookmark_border
+Digital Collaboration
+CODE3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course focuses on the development of design technology concepts and tools to foster ways of designing in the architecture, engineering and construction (AEC) industry that align to the UN Sustainable Development Goals. You will research design processes and production practices in the AEC industry and identify problems and innovation… For more content click the Read More button below.
+This course focuses on the development of design technology concepts and tools to foster ways of designing in the architecture, engineering and construction (AEC) industry that align to the UN Sustainable Development Goals. You will research design processes and production practices in the AEC industry and identify problems and innovation opportunities that can be addressed through the creation of design technology tools and data systems. You will apply methods to source and prepare relevant datasets and create an open access data system that can be used by multiple AEC organisations.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: 72 UOC overall, including CODE2120 and enrolment in an undergraduate Computational Design specialisation or program
+Equivalent Courses
+open_in_new
+Course
+ARCH1392
+ARCH1392 - Digital Collaboration Studio
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #33
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE4100
+抓取时间: 2025-10-14 17:23:57
+================================================================================
+
+Handbook - Critical Review of the Literature
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Critical Review of the Literature page
+bookmark_border
+Critical Review of the Literature
+CODE4100
+12 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course is a major research-based investigation into a subject related to the student’s area of specialisation. It can be seen as a building block for ARCH 1482 and CODE4200, but it is a standalone project and yields its own outcome – a critical review of the computational design literature.… For more content click the Read More button below.
+This course is a major research-based investigation into a subject related to the student’s area of specialisation. It can be seen as a building block for ARCH 1482 and CODE4200, but it is a standalone project and yields its own outcome – a critical review of the computational design literature. This leads to a culmination of a well-informed understanding of the chosen research topic. It is expected that the critical review of the literature will offer a critical interpretation of the existing knowledge and literature. The length of the final as submitted literature review, should not exceed 8,000 words.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #34
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE4200
+抓取时间: 2025-10-14 17:24:06
+================================================================================
+
+Handbook - Honours Thesis
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Honours Thesis page
+bookmark_border
+Honours Thesis
+CODE4200
+18 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Fees
+Overview
+In this course you will author a written thesis that communicates your independently-led computational design honours research project. The thesis will follow the generally accepted structure of a research thesis and will include an introduction, literature review, methodology, case study, discussion, and conclusion section. Your thesis will demonstrate the application… For more content click the Read More button below.
+In this course you will author a written thesis that communicates your independently-led computational design honours research project. The thesis will follow the generally accepted structure of a research thesis and will include an introduction, literature review, methodology, case study, discussion, and conclusion section. Your thesis will demonstrate the application of relevant research methods, concepts, and computational design processes and technologies that you have engaged to answer your research question and to meet your research aims.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Fees
+print
+Print  page
+bookmark_border
+Type
+Amount
+Commonwealth Supported Students (if applicable)
+$3493
+Domestic Students
+$18090
+International Students
+$18090
+Disclaimer
+Please note that the University reserves the right to vary student fees in line with relevant legislation. The fee information is indicative and provided as a guide. More specific information about fees, including most recent fees policy, can be found on the fees website
+here
+.
+Where a fee is displayed as “Not Applicable”, including some Work Experience and UNSW Canberra courses, please contact the relevant Faculty for any enquiry.
+Commonwealth Supported Students:
+Where a Commonwealth Supported fee is displayed it does not guarantee that such places are available.
+Please refer to the
+information
+on the fees website about Student Contribution band classifications. Note that grandfathering arrangements are applicable for some cohorts of students, and other special arrangements apply for a limited number of programs. The Field of Education displayed on the right-hand side of this page may be applicable in understanding which fee rate will apply to you.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #35
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE1150
+抓取时间: 2025-10-14 20:16:51
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #36
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CODE2270
+抓取时间: 2025-10-14 22:22:19
+================================================================================
+
+Handbook - Design Information Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Design Information Management page
+bookmark_border
+Design Information Management
+CODE2270
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+In this course you will analyse and explain design information modelling (DIM) concepts, standards, and methods applicable to the design and delivery of built environment projects. You will apply DIM skills and methods to collaborate in a shared 3D modelling environment and create real-time analysis and evaluations of project schedules… For more content click the Read More button below.
+In this course you will analyse and explain design information modelling (DIM) concepts, standards, and methods applicable to the design and delivery of built environment projects. You will apply DIM skills and methods to collaborate in a shared 3D modelling environment and create real-time analysis and evaluations of project schedules and budgets.
+Equivalent Courses
+open_in_new
+Course
+BENV2427
+BENV2427 - Design Information Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040101 Architecture
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

@@ -1,0 +1,4059 @@
+GMAT - GMAT (GMAT)
+================================================================================
+总课程数: 40
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT9600
+抓取时间: 2025-10-14 04:23:14
+================================================================================
+
+Handbook - Principles of Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Remote Sensing page
+bookmark_border
+Principles of Remote Sensing
+GMAT9600
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts… For more content click the Read More button below.
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts (including film and electro-optical sensors), an introduction to data processing and enhancement (including image interpretation procedures). Satellite missions such as Landsat, SPOT, and ERS will be briefly introduced, as well as future remote sensing satellite constellations. The variety of satellite and airborne platforms, and the greater access to imagery, now make it possible to use remote sensing to address a wide range of applications. The diverse and ever-growing applications will be reviewed.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT3500
+GMAT3500 - Remote Sensing and Photogrammetry
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT9606
+抓取时间: 2025-10-14 05:31:29
+================================================================================
+
+Handbook - Microwave Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microwave Remote Sensing page
+bookmark_border
+Microwave Remote Sensing
+GMAT9606
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne… For more content click the Read More button below.
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne microwave sensors.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT1110
+抓取时间: 2025-10-14 05:31:59
+================================================================================
+
+Handbook - Surveying and Geospatial Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying and Geospatial Engineering page
+bookmark_border
+Surveying and Geospatial Engineering
+GMAT1110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+Surveying and Geospatial Engineering deals with the science of determining relative positions of features above, on or below the surface of the Earth for a range of mapping, engineering and construction operations. The course combines lectures, workshops and outdoor practical exercises using modern electronic surveying equipment. Topics include levelling, orientation,… For more content click the Read More button below.
+Surveying and Geospatial Engineering deals with the science of determining relative positions of features above, on or below the surface of the Earth for a range of mapping, engineering and construction operations. The course combines lectures, workshops and outdoor practical exercises using modern electronic surveying equipment. Topics include levelling, orientation, distance measurement which combine into coordinate reference systems. Also traversing and control surveys, electronic detail surveys, construction setout, GPS/GNSS satellite positioning, geographic information systems (GIS) and sources of geospatial data such as laser scanning, remote sensing, aerial photogrammetry (UAVs and planes) and satellite imagery. Basic land law and cadastral surveying for NSW is introduced. The student will learn some basic surveying computations to critically assess spatial data quality. Students will be expected to have a good background in trigonometry and geometry from high school mathematics.
+Read More
+about Overview
+Course Attributes
+Expand all
+General Education
+keyboard_arrow_down
+This course is available as general education and normally taken outside the study area in which the student’s program is based. Availability of general education courses outside of the owning Faculty may be restricted by the Program Authority, usually because they are closely related to the study area of the student’s program.
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3220
+抓取时间: 2025-10-14 05:32:21
+================================================================================
+
+Handbook - Geospatial Information Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geospatial Information Systems page
+bookmark_border
+Geospatial Information Systems
+GMAT3220
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+An overview of the components of Geographic Information Systems (GIS). Database management in the context of spatial data. Data acquisition techniques including overviews of digitising, scanning, field survey and remote sensing. Data conversion process, visualisation of geospatial data, cartography, colour and 3D views. Concepts and definitions of spatial information systems,… For more content click the Read More button below.
+An overview of the components of Geographic Information Systems (GIS). Database management in the context of spatial data. Data acquisition techniques including overviews of digitising, scanning, field survey and remote sensing. Data conversion process, visualisation of geospatial data, cartography, colour and 3D views. Concepts and definitions of spatial information systems, coordinate systems, mapping and spatial issues, data structures including vector, raster and surface modelling. Inputting both spatial and attribute data to the GIS. Transformation of data between coordinate systems, re-projection of map coordinates. GPS-based image registration. Editing data and creating topologically clean data. Tagging spatial data with attributes, linking spatial data to attribute databases. Use of basic analysis functions: spatial selection, attribute selection, making reports of spatial and attribute data, interfacing to the system using a high level language. Use of the World Wide Web to disseminate information.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: GMAT1110
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2120
+抓取时间: 2025-10-14 05:35:07
+================================================================================
+
+Handbook - Surveying and Geospatial Technology
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying and Geospatial Technology page
+bookmark_border
+Surveying and Geospatial Technology
+GMAT2120
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course will cover some contemporary terrestrial surveying instruments and their use. The course will commence with precise digital levelling (bar-code level) instruments, covering design, accuracy, error sources, precise levelling techniques, errors and calibration. The theory will be supported with a practical exercise. Electronic total stations will be introduced, including… For more content click the Read More button below.
+This course will cover some contemporary terrestrial surveying instruments and their use. The course will commence with precise digital levelling (bar-code level) instruments, covering design, accuracy, error sources, precise levelling techniques, errors and calibration. The theory will be supported with a practical exercise. Electronic total stations will be introduced, including circle reading, level sensors, centring systems, constrained centring, precise horizontal and zenith angle measurement, observation procedures and elimination of errors. This theory will be exercised with a larger field project and some minor exercises. Robotic total stations and ATR (automatic tracking) technology will be described. Finally, principles and applications of the Electronic Distance Meter (EDM), phase and pulse measurement techniques, wave propagation in atmosphere, measurement of atmospheric parameters, coefficient of refraction, velocity corrections, geometric reductions, reductions of distances to the ellipsoid, and analysis of errors will be dealt within a field practical exercise. An EDM height traversing practical will round out this course. At the conclusion of this course students will have gained an understanding of the impact specific field techniques and instrumentation on the attainable precision when conducting terrestrial surveys.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisite: GMAT2500 AND GMAT2700
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3100
+抓取时间: 2025-10-14 05:35:12
+================================================================================
+
+Handbook - Surveying Applications and Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Applications and Design page
+bookmark_border
+Surveying Applications and Design
+GMAT3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course introduces the student to a wide variety of surveying applications undertaken as part of engineering projects. Selected topics of specialist survey applications will be dealt with using lectures, guest speakers and technology demonstrations. Topics will be selected from the following: mining surveying (including azimuth transfer, north-seeking gyro theodolites,… For more content click the Read More button below.
+This course introduces the student to a wide variety of surveying applications undertaken as part of engineering projects. Selected topics of specialist survey applications will be dealt with using lectures, guest speakers and technology demonstrations. Topics will be selected from the following: mining surveying (including azimuth transfer, north-seeking gyro theodolites, plumbing of shafts and high structures), industrial surveying, tunnel surveying, hydrographic surveying, alignments, monitoring of deformations and settlement of terrain, structures and machines, design of precise engineering networks, project surveying methodology and advanced least squares analysis.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2120 AND GMAT2550
+Exclusion Courses
+open_in_new
+Course
+CVEN4310
+CVEN4310 - Deformation Monitoring Surveys
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4220
+抓取时间: 2025-10-14 05:35:16
+================================================================================
+
+Handbook - Geospatial Information Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geospatial Information Science page
+bookmark_border
+Geospatial Information Science
+GMAT4220
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Analysis of geospatial problems including components of data acquisition and database development, spatial analysis and display, and customising and performing advanced analysis using macro languages and integrating with other software. Management and institutional issues including how the technology and data is used by various organisations and government departments. Database structures… For more content click the Read More button below.
+Analysis of geospatial problems including components of data acquisition and database development, spatial analysis and display, and customising and performing advanced analysis using macro languages and integrating with other software. Management and institutional issues including how the technology and data is used by various organisations and government departments. Database structures and database management. Data organisation in raster data structures. Visualisation of continuous surfaces. Methods for interpolation. Global prediction using classification models. Global interpolation using trend surfaces. Local deterministic methods for interpolation. Inverse distance interpolation. Digital Elevation Models. Basic Operations for spatial analysis with discretized continuous fields. Spatial analysis using square windows. Spatial approaches to error propagation in numerical modelling.
+Read More
+about Overview
+Conditions for Enrolment
+Pre:GMAT3220
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3700
+抓取时间: 2025-10-14 05:35:20
+================================================================================
+
+Handbook - Geodetic Positioning and Applications
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geodetic Positioning and Applications page
+bookmark_border
+Geodetic Positioning and Applications
+GMAT3700
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Concepts of geodetic positioning using GPS/GNSS. History of geodetic datums in Australia. Introduction to GNSS including GPS, GLONASS, BeiDou, Galileo, QZSS and IRNSS. Satellite orbit representation, analysis of GPS/GNSS carrier phase positioning, differential GNSS, integer ambiguity resolution, static baseline survey, control network design and adjustments, data formats/ protocols, height determination… For more content click the Read More button below.
+Concepts of geodetic positioning using GPS/GNSS. History of geodetic datums in Australia. Introduction to GNSS including GPS, GLONASS, BeiDou, Galileo, QZSS and IRNSS. Satellite orbit representation, analysis of GPS/GNSS carrier phase positioning, differential GNSS, integer ambiguity resolution, static baseline survey, control network design and adjustments, data formats/ protocols, height determination using GPS/GNSS, datum transformations, PPP, online satellite positioning services (govt/commercial), RTK, NRTK and CORS. Rapid Static field project logistics, design, execution, processing, network adjustment and reporting. Discussion of modern geodesy: VLBI, SLR, DORIS & GNSS; gravity field mapping & mass transport; geodetic services and applications; the IAG and the Global Geodetic Observing System. Datum modernisation in Australia plus standards and specifications for geodetic control.
+Read More
+about Overview
+Conditions for Enrolment
+Pre:GMAT2700 AND GMAT2550
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2550
+抓取时间: 2025-10-14 05:35:25
+================================================================================
+
+Handbook - Surveying Computations B
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Computations B page
+bookmark_border
+Surveying Computations B
+GMAT2550
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Least Squares measurement adjustment principles and concepts, with particular reference to surveying observations of distance, height difference, angular directions, GPS solutions. Determining input into, and analysing output from, typical Least Squares adjustment software. Inside Least Squares: Modelling observations, observation equations, parametric method, condition and combined methods, linearisation of equations, derivation… For more content click the Read More button below.
+Least Squares measurement adjustment principles and concepts, with particular reference to surveying observations of distance, height difference, angular directions, GPS solutions. Determining input into, and analysing output from, typical Least Squares adjustment software. Inside Least Squares: Modelling observations, observation equations, parametric method, condition and combined methods, linearisation of equations, derivation of Least Squares algorithm, methods of forming normal equations. Variance-covariance matrices, measurement uncertainty, and error ellipses, and in particular the application of statistics and error analysis in surveying. Worked examples and case studies from various areas of cadastral and engineering surveys. Calibration of EDM instruments.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH1231 OR DPST1014 OR MATH1241
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3500
+抓取时间: 2025-10-14 05:35:29
+================================================================================
+
+Handbook - Remote Sensing and Photogrammetry
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Remote Sensing and Photogrammetry page
+bookmark_border
+Remote Sensing and Photogrammetry
+GMAT3500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Introduction to the geometric and spectral properties of remotely sensed (satellite, aerial or terrestrial) images of the Earth's surface or objects. Description of analogue and digital images - photography, electro-optical and microwave systems. The physics of visible, infrared and microwave remotely sensed imagery, including atmospheric effects. Image geometry - central… For more content click the Read More button below.
+Introduction to the geometric and spectral properties of remotely sensed (satellite, aerial or terrestrial) images of the Earth's surface or objects. Description of analogue and digital images - photography, electro-optical and microwave systems. The physics of visible, infrared and microwave remotely sensed imagery, including atmospheric effects. Image geometry - central projection, scan and microwave systems. The principles of stereovision. Inner orientation of central projection, collinearity equations and deviations from collinearity. Exterior orientation of sensor systems. Object geometry from overlapping images, for block photography for aerial and close range applications. Digital photogrammetric workstations and their functions. Photogrammetric project planning. Image interpretation.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT9600
+GMAT9600 - Principles of Remote Sensing
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4400
+抓取时间: 2025-10-14 05:35:33
+================================================================================
+
+Handbook - Land Management Project
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Land Management Project page
+bookmark_border
+Land Management Project
+GMAT4400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Design and studio project for a residential neighbourhood development, taking into account a range of issues including: (a) constraint and site analysis: preparation of maps of land use, vegetation, surface and soils, drainage and terrain, slopes, climate and aspect; composite overlay maps; (b) structure plan design: infill subdivisions, residential precincts,… For more content click the Read More button below.
+Design and studio project for a residential neighbourhood development, taking into account a range of issues including: (a) constraint and site analysis: preparation of maps of land use, vegetation, surface and soils, drainage and terrain, slopes, climate and aspect; composite overlay maps; (b) structure plan design: infill subdivisions, residential precincts, schools, commercial areas, industrial areas, active and passive recreation, pedestrian ways and road hierarchy; (c) plan of detailed lot layout: shadow diagrams, consideration of access, grades, drainage reserves, parks and pedestrian ways; (d) engineering design and plans: catchment details, road longitudinal and cross-sections, drainage layout, flow schedule, hydraulic grade line calculations, longitudinal sections of kerb profiles, driveway designs.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3420
+抓取时间: 2025-10-14 05:35:38
+================================================================================
+
+Handbook - Cadastral Surveying and Land Law
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Cadastral Surveying and Land Law page
+bookmark_border
+Cadastral Surveying and Land Law
+GMAT3420
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Introduction to the legal system in Australia and NSW. The nature of land law, including land tenure, estates in land, and interests in land. Land title systems, and especially land administration in Australia and NSW. Study of appropriate statutes and regulations. Boundary surveying principles and cadastral mapping in NSW. Survey… For more content click the Read More button below.
+Introduction to the legal system in Australia and NSW. The nature of land law, including land tenure, estates in land, and interests in land. Land title systems, and especially land administration in Australia and NSW. Study of appropriate statutes and regulations. Boundary surveying principles and cadastral mapping in NSW. Survey investigation for both artificial and natural boundaries; survey and title searching; field note preparation for cadastral surveying; survey marking and preparation of plans of survey; cadastral survey techniques for urban and rural properties; the status of roads in NSW; strata plan surveys; identification surveys; consents for MHWM, railways, rivers, kerbs in Sydney; and the role of coordinates in cadastral surveying.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4150
+抓取时间: 2025-10-14 05:35:42
+================================================================================
+
+Handbook - Field Projects 2
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Field Projects 2 page
+bookmark_border
+Field Projects 2
+GMAT4150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Projects will involve small groups of students working as a team to complete the design and execution of selected tasks in Surveying and Geospatial Engineering. Topics may be cadastral surveys, remote sensing analysis of the environment from satellite images, digital photogrammetric mapping tasks, setting up a precise geodetic control network,… For more content click the Read More button below.
+Projects will involve small groups of students working as a team to complete the design and execution of selected tasks in Surveying and Geospatial Engineering. Topics may be cadastral surveys, remote sensing analysis of the environment from satellite images, digital photogrammetric mapping tasks, setting up a precise geodetic control network, the use of precise GNSS techniques, collection of data for and design of a GIS system, a precise engineering survey or the development and analysis of a geospatial database of a region. Students will usually be required to attend a one week off campus field work (survey camp) or regular day trips to an off campus field site and present the results of their group project in a well written technical report and individual presentations to the group.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: GMAT3150
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2700
+抓取时间: 2025-10-14 05:35:47
+================================================================================
+
+Handbook - Foundations of Geodesy & Geospatial Ref Frames
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Foundations of Geodesy & Geospatial Ref Frames page
+bookmark_border
+Foundations of Geodesy & Geospatial Ref Frames
+GMAT2700
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Positioning and timing are critical aspects in surveying, mapping, navigation, and beyond. This course will explore the fundamentals of positioning and timing, including the definitions of modern geospatial reference frames and widely used coordinate systems, such as, International Terrestrial Reference Frames (ITRF), Geocentric Datum of Australia (GDA), Australian Height Datum… For more content click the Read More button below.
+Positioning and timing are critical aspects in surveying, mapping, navigation, and beyond. This course will explore the fundamentals of positioning and timing, including the definitions of modern geospatial reference frames and widely used coordinate systems, such as, International Terrestrial Reference Frames (ITRF), Geocentric Datum of Australia (GDA), Australian Height Datum (AHD). The course offers an in-depth understanding of geodetic theories on the Earth’s shape, gravity field, geoid, reference ellipsoid and map projections. You will use precise GPS/GNSS positioning instruments to define reference frames, as well as to determine coordinates of points in the frame.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: GMAT1110
+Exclusion Courses
+open_in_new
+Course
+GMAT9205
+GMAT9205 - Fundamentals of Geopositioning
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2500
+抓取时间: 2025-10-14 05:35:51
+================================================================================
+
+Handbook - Surveying Computations A
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Computations A page
+bookmark_border
+Surveying Computations A
+GMAT2500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Principles of survey calculations. Radiation, intersection, resection, and trilateration calculations. Traversing: fieldwork, calculations, error detection and adjustment. Detail surveys with engineering surveying CAD software: data transfer with survey instruments, plan editing, and contouring from a digital terrain model. Cadastral calculations. Land Subdivisions in CAD. Design and computation of horizontal and… For more content click the Read More button below.
+Principles of survey calculations. Radiation, intersection, resection, and trilateration calculations. Traversing: fieldwork, calculations, error detection and adjustment. Detail surveys with engineering surveying CAD software: data transfer with survey instruments, plan editing, and contouring from a digital terrain model. Cadastral calculations. Land Subdivisions in CAD. Design and computation of horizontal and vertical curves for roads, rail and pipelines in CAD.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: GMAT1110
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3150
+抓取时间: 2025-10-14 05:36:00
+================================================================================
+
+Handbook - Surveying Field Projects
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Field Projects page
+bookmark_border
+Surveying Field Projects
+GMAT3150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+An off-campus survey camp, where survey projects of substantial extent are carried out involving control survey design and implementation, detail surveys, contour surveys, the design and setting-out of a rural road, and other selected projects. The processing of the field data and the preparation of plans and reports is done… For more content click the Read More button below.
+An off-campus survey camp, where survey projects of substantial extent are carried out involving control survey design and implementation, detail surveys, contour surveys, the design and setting-out of a rural road, and other selected projects. The processing of the field data and the preparation of plans and reports is done during session. Students are required to attend a four-day off-campus survey camp during Term 1 equivalent to three contact hours per week, followed by three hours per week project data processing during session.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2500 AND GMAT2550
+Delivery
+Expand all
+In-person - Intensive
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Intensive
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/GMAT9600
+抓取时间: 2025-10-14 08:21:38
+================================================================================
+
+Handbook - Principles of Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Remote Sensing page
+bookmark_border
+Principles of Remote Sensing
+GMAT9600
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts… For more content click the Read More button below.
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts (including film and electro-optical sensors), an introduction to data processing and enhancement (including image interpretation procedures). Satellite missions such as Landsat, SPOT, and ERS will be briefly introduced, as well as future remote sensing satellite constellations. The variety of satellite and airborne platforms, and the greater access to imagery, now make it possible to use remote sensing to address a wide range of applications. The diverse and ever-growing applications will be reviewed.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT3500
+GMAT3500 - Remote Sensing and Photogrammetry
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4060
+抓取时间: 2025-10-14 08:42:08
+================================================================================
+
+Handbook - Thesis A
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Thesis A page
+bookmark_border
+Thesis A
+GMAT4060
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Overview
+This course is the first of two parts and is undertaken before GMAT4061 Thesis B, which should be taken in the following term. The Thesis involves formulating the designs for and solution to open-ended surveying and geospatial engineering problems, as well as challenging applications. The thesis project topics will be… For more content click the Read More button below.
+This course is the first of two parts and is undertaken before GMAT4061 Thesis B, which should be taken in the following term. The Thesis involves formulating the designs for and solution to open-ended surveying and geospatial engineering problems, as well as challenging applications. The thesis project topics will be drawn from industry and emerging areas of research. The thesis projects will involve applications of material and skills learnt throughout the undergraduate program and will require creative thought. GMAT4060 Thesis A involves the formulation of a research project plan, research case study, project brief and documents and involves review of various literature.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: GMAT3100, GMAT3500, GMAT3700
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/GMAT9205
+抓取时间: 2025-10-14 08:45:26
+================================================================================
+
+Handbook - Fundamentals of Geopositioning
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Geopositioning page
+bookmark_border
+Fundamentals of Geopositioning
+GMAT9205
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Basic concept of geodesy, fundamentals of positioning, Cartesian and geodetic coordinate systems and datums for spatial information applications, including mathematical conversions between geodetic, Cartesian and topocentric coordinate systems, basic ellipsoid geometry, and transformations between national and international datums. Orthometric and ellipsoid height systems, and geoid models for height transformations. Principles… For more content click the Read More button below.
+Basic concept of geodesy, fundamentals of positioning, Cartesian and geodetic coordinate systems and datums for spatial information applications, including mathematical conversions between geodetic, Cartesian and topocentric coordinate systems, basic ellipsoid geometry, and transformations between national and international datums. Orthometric and ellipsoid height systems, and geoid models for height transformations. Principles and classifications of map projections and the Universal Transverse Mercator (UTM) projection in particular. Emphasis on Australian datums and projections: AGD/AMG, GDA/MGA and AHD. Fundamentals of Global Navigation Satellite Systems and their applications in geopositioning. Introduction to principles of geopositioning using GPS techniques. Geo-referencing of space/airborne and land-based spatial information acquisition systems. Lectures complemented with class dicussions,lab.computations,and field exercises in the use of GPS equipment.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT2700
+GMAT2700 - Foundations of Geodesy & Geospatial Ref Frames
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT9600
+抓取时间: 2025-10-14 09:46:32
+================================================================================
+
+Handbook - Principles of Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Remote Sensing page
+bookmark_border
+Principles of Remote Sensing
+GMAT9600
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts… For more content click the Read More button below.
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts (including film and electro-optical sensors), an introduction to data processing and enhancement (including image interpretation procedures). Satellite missions such as Landsat, SPOT, and ERS will be briefly introduced, as well as future remote sensing satellite constellations. The variety of satellite and airborne platforms, and the greater access to imagery, now make it possible to use remote sensing to address a wide range of applications. The diverse and ever-growing applications will be reviewed.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT3500
+GMAT3500 - Remote Sensing and Photogrammetry
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/GMAT9606
+抓取时间: 2025-10-14 11:57:22
+================================================================================
+
+Handbook - Microwave Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microwave Remote Sensing page
+bookmark_border
+Microwave Remote Sensing
+GMAT9606
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne… For more content click the Read More button below.
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne microwave sensors.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3500
+抓取时间: 2025-10-14 13:30:06
+================================================================================
+
+Handbook - Remote Sensing and Photogrammetry
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Remote Sensing and Photogrammetry page
+bookmark_border
+Remote Sensing and Photogrammetry
+GMAT3500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Introduction to the geometric and spectral properties of remotely sensed (satellite, aerial or terrestrial) images of the Earth's surface or objects. Description of analogue and digital images - photography, electro-optical and microwave systems. The physics of visible, infrared and microwave remotely sensed imagery, including atmospheric effects. Image geometry - central… For more content click the Read More button below.
+Introduction to the geometric and spectral properties of remotely sensed (satellite, aerial or terrestrial) images of the Earth's surface or objects. Description of analogue and digital images - photography, electro-optical and microwave systems. The physics of visible, infrared and microwave remotely sensed imagery, including atmospheric effects. Image geometry - central projection, scan and microwave systems. The principles of stereovision. Inner orientation of central projection, collinearity equations and deviations from collinearity. Exterior orientation of sensor systems. Object geometry from overlapping images, for block photography for aerial and close range applications. Digital photogrammetric workstations and their functions. Photogrammetric project planning. Image interpretation.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT9600
+GMAT9600 - Principles of Remote Sensing
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #23
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT1110
+抓取时间: 2025-10-14 13:34:24
+================================================================================
+
+Handbook - Surveying and Geospatial Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying and Geospatial Engineering page
+bookmark_border
+Surveying and Geospatial Engineering
+GMAT1110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+Surveying and Geospatial Engineering deals with the science of determining relative positions of features above, on or below the surface of the Earth for a range of mapping, engineering and construction operations. The course combines lectures, workshops and outdoor practical exercises using modern electronic surveying equipment. Topics include levelling, orientation,… For more content click the Read More button below.
+Surveying and Geospatial Engineering deals with the science of determining relative positions of features above, on or below the surface of the Earth for a range of mapping, engineering and construction operations. The course combines lectures, workshops and outdoor practical exercises using modern electronic surveying equipment. Topics include levelling, orientation, distance measurement which combine into coordinate reference systems. Also traversing and control surveys, electronic detail surveys, construction setout, GPS/GNSS satellite positioning, geographic information systems (GIS) and sources of geospatial data such as laser scanning, remote sensing, aerial photogrammetry (UAVs and planes) and satellite imagery. Basic land law and cadastral surveying for NSW is introduced. The student will learn some basic surveying computations to critically assess spatial data quality. Students will be expected to have a good background in trigonometry and geometry from high school mathematics.
+Read More
+about Overview
+Course Attributes
+Expand all
+General Education
+keyboard_arrow_down
+This course is available as general education and normally taken outside the study area in which the student’s program is based. Availability of general education courses outside of the owning Faculty may be restricted by the Program Authority, usually because they are closely related to the study area of the student’s program.
+Introductory Course
+keyboard_arrow_down
+This course is usually taken in the early part of a program and may be required as a pre-requisite before taking a more advanced course.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #24
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT9606
+抓取时间: 2025-10-14 13:37:03
+================================================================================
+
+Handbook - Microwave Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microwave Remote Sensing page
+bookmark_border
+Microwave Remote Sensing
+GMAT9606
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne… For more content click the Read More button below.
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne microwave sensors.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #25
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3220
+抓取时间: 2025-10-14 13:37:43
+================================================================================
+
+Handbook - Geospatial Information Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geospatial Information Systems page
+bookmark_border
+Geospatial Information Systems
+GMAT3220
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+An overview of the components of Geographic Information Systems (GIS). Database management in the context of spatial data. Data acquisition techniques including overviews of digitising, scanning, field survey and remote sensing. Data conversion process, visualisation of geospatial data, cartography, colour and 3D views. Concepts and definitions of spatial information systems,… For more content click the Read More button below.
+An overview of the components of Geographic Information Systems (GIS). Database management in the context of spatial data. Data acquisition techniques including overviews of digitising, scanning, field survey and remote sensing. Data conversion process, visualisation of geospatial data, cartography, colour and 3D views. Concepts and definitions of spatial information systems, coordinate systems, mapping and spatial issues, data structures including vector, raster and surface modelling. Inputting both spatial and attribute data to the GIS. Transformation of data between coordinate systems, re-projection of map coordinates. GPS-based image registration. Editing data and creating topologically clean data. Tagging spatial data with attributes, linking spatial data to attribute databases. Use of basic analysis functions: spatial selection, attribute selection, making reports of spatial and attribute data, interfacing to the system using a high level language. Use of the World Wide Web to disseminate information.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: GMAT1110
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #26
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2120
+抓取时间: 2025-10-14 13:44:39
+================================================================================
+
+Handbook - Surveying and Geospatial Technology
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying and Geospatial Technology page
+bookmark_border
+Surveying and Geospatial Technology
+GMAT2120
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course will cover some contemporary terrestrial surveying instruments and their use. The course will commence with precise digital levelling (bar-code level) instruments, covering design, accuracy, error sources, precise levelling techniques, errors and calibration. The theory will be supported with a practical exercise. Electronic total stations will be introduced, including… For more content click the Read More button below.
+This course will cover some contemporary terrestrial surveying instruments and their use. The course will commence with precise digital levelling (bar-code level) instruments, covering design, accuracy, error sources, precise levelling techniques, errors and calibration. The theory will be supported with a practical exercise. Electronic total stations will be introduced, including circle reading, level sensors, centring systems, constrained centring, precise horizontal and zenith angle measurement, observation procedures and elimination of errors. This theory will be exercised with a larger field project and some minor exercises. Robotic total stations and ATR (automatic tracking) technology will be described. Finally, principles and applications of the Electronic Distance Meter (EDM), phase and pulse measurement techniques, wave propagation in atmosphere, measurement of atmospheric parameters, coefficient of refraction, velocity corrections, geometric reductions, reductions of distances to the ellipsoid, and analysis of errors will be dealt within a field practical exercise. An EDM height traversing practical will round out this course. At the conclusion of this course students will have gained an understanding of the impact specific field techniques and instrumentation on the attainable precision when conducting terrestrial surveys.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisite: GMAT2500 AND GMAT2700
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #27
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3700
+抓取时间: 2025-10-14 13:44:43
+================================================================================
+
+Handbook - Geodetic Positioning and Applications
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geodetic Positioning and Applications page
+bookmark_border
+Geodetic Positioning and Applications
+GMAT3700
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Concepts of geodetic positioning using GPS/GNSS. History of geodetic datums in Australia. Introduction to GNSS including GPS, GLONASS, BeiDou, Galileo, QZSS and IRNSS. Satellite orbit representation, analysis of GPS/GNSS carrier phase positioning, differential GNSS, integer ambiguity resolution, static baseline survey, control network design and adjustments, data formats/ protocols, height determination… For more content click the Read More button below.
+Concepts of geodetic positioning using GPS/GNSS. History of geodetic datums in Australia. Introduction to GNSS including GPS, GLONASS, BeiDou, Galileo, QZSS and IRNSS. Satellite orbit representation, analysis of GPS/GNSS carrier phase positioning, differential GNSS, integer ambiguity resolution, static baseline survey, control network design and adjustments, data formats/ protocols, height determination using GPS/GNSS, datum transformations, PPP, online satellite positioning services (govt/commercial), RTK, NRTK and CORS. Rapid Static field project logistics, design, execution, processing, network adjustment and reporting. Discussion of modern geodesy: VLBI, SLR, DORIS & GNSS; gravity field mapping & mass transport; geodetic services and applications; the IAG and the Global Geodetic Observing System. Datum modernisation in Australia plus standards and specifications for geodetic control.
+Read More
+about Overview
+Conditions for Enrolment
+Pre:GMAT2700 AND GMAT2550
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #28
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2500
+抓取时间: 2025-10-14 13:44:47
+================================================================================
+
+Handbook - Surveying Computations A
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Computations A page
+bookmark_border
+Surveying Computations A
+GMAT2500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Principles of survey calculations. Radiation, intersection, resection, and trilateration calculations. Traversing: fieldwork, calculations, error detection and adjustment. Detail surveys with engineering surveying CAD software: data transfer with survey instruments, plan editing, and contouring from a digital terrain model. Cadastral calculations. Land Subdivisions in CAD. Design and computation of horizontal and… For more content click the Read More button below.
+Principles of survey calculations. Radiation, intersection, resection, and trilateration calculations. Traversing: fieldwork, calculations, error detection and adjustment. Detail surveys with engineering surveying CAD software: data transfer with survey instruments, plan editing, and contouring from a digital terrain model. Cadastral calculations. Land Subdivisions in CAD. Design and computation of horizontal and vertical curves for roads, rail and pipelines in CAD.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: GMAT1110
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #29
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4220
+抓取时间: 2025-10-14 13:44:52
+================================================================================
+
+Handbook - Geospatial Information Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geospatial Information Science page
+bookmark_border
+Geospatial Information Science
+GMAT4220
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Analysis of geospatial problems including components of data acquisition and database development, spatial analysis and display, and customising and performing advanced analysis using macro languages and integrating with other software. Management and institutional issues including how the technology and data is used by various organisations and government departments. Database structures… For more content click the Read More button below.
+Analysis of geospatial problems including components of data acquisition and database development, spatial analysis and display, and customising and performing advanced analysis using macro languages and integrating with other software. Management and institutional issues including how the technology and data is used by various organisations and government departments. Database structures and database management. Data organisation in raster data structures. Visualisation of continuous surfaces. Methods for interpolation. Global prediction using classification models. Global interpolation using trend surfaces. Local deterministic methods for interpolation. Inverse distance interpolation. Digital Elevation Models. Basic Operations for spatial analysis with discretized continuous fields. Spatial analysis using square windows. Spatial approaches to error propagation in numerical modelling.
+Read More
+about Overview
+Conditions for Enrolment
+Pre:GMAT3220
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #30
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2550
+抓取时间: 2025-10-14 13:44:56
+================================================================================
+
+Handbook - Surveying Computations B
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Computations B page
+bookmark_border
+Surveying Computations B
+GMAT2550
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Least Squares measurement adjustment principles and concepts, with particular reference to surveying observations of distance, height difference, angular directions, GPS solutions. Determining input into, and analysing output from, typical Least Squares adjustment software. Inside Least Squares: Modelling observations, observation equations, parametric method, condition and combined methods, linearisation of equations, derivation… For more content click the Read More button below.
+Least Squares measurement adjustment principles and concepts, with particular reference to surveying observations of distance, height difference, angular directions, GPS solutions. Determining input into, and analysing output from, typical Least Squares adjustment software. Inside Least Squares: Modelling observations, observation equations, parametric method, condition and combined methods, linearisation of equations, derivation of Least Squares algorithm, methods of forming normal equations. Variance-covariance matrices, measurement uncertainty, and error ellipses, and in particular the application of statistics and error analysis in surveying. Worked examples and case studies from various areas of cadastral and engineering surveys. Calibration of EDM instruments.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH1231 OR DPST1014 OR MATH1241
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #31
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3100
+抓取时间: 2025-10-14 13:45:00
+================================================================================
+
+Handbook - Surveying Applications and Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Applications and Design page
+bookmark_border
+Surveying Applications and Design
+GMAT3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course introduces the student to a wide variety of surveying applications undertaken as part of engineering projects. Selected topics of specialist survey applications will be dealt with using lectures, guest speakers and technology demonstrations. Topics will be selected from the following: mining surveying (including azimuth transfer, north-seeking gyro theodolites,… For more content click the Read More button below.
+This course introduces the student to a wide variety of surveying applications undertaken as part of engineering projects. Selected topics of specialist survey applications will be dealt with using lectures, guest speakers and technology demonstrations. Topics will be selected from the following: mining surveying (including azimuth transfer, north-seeking gyro theodolites, plumbing of shafts and high structures), industrial surveying, tunnel surveying, hydrographic surveying, alignments, monitoring of deformations and settlement of terrain, structures and machines, design of precise engineering networks, project surveying methodology and advanced least squares analysis.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2120 AND GMAT2550
+Exclusion Courses
+open_in_new
+Course
+CVEN4310
+CVEN4310 - Deformation Monitoring Surveys
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #32
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3420
+抓取时间: 2025-10-14 13:45:05
+================================================================================
+
+Handbook - Cadastral Surveying and Land Law
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Cadastral Surveying and Land Law page
+bookmark_border
+Cadastral Surveying and Land Law
+GMAT3420
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Introduction to the legal system in Australia and NSW. The nature of land law, including land tenure, estates in land, and interests in land. Land title systems, and especially land administration in Australia and NSW. Study of appropriate statutes and regulations. Boundary surveying principles and cadastral mapping in NSW. Survey… For more content click the Read More button below.
+Introduction to the legal system in Australia and NSW. The nature of land law, including land tenure, estates in land, and interests in land. Land title systems, and especially land administration in Australia and NSW. Study of appropriate statutes and regulations. Boundary surveying principles and cadastral mapping in NSW. Survey investigation for both artificial and natural boundaries; survey and title searching; field note preparation for cadastral surveying; survey marking and preparation of plans of survey; cadastral survey techniques for urban and rural properties; the status of roads in NSW; strata plan surveys; identification surveys; consents for MHWM, railways, rivers, kerbs in Sydney; and the role of coordinates in cadastral surveying.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #33
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4400
+抓取时间: 2025-10-14 13:45:09
+================================================================================
+
+Handbook - Land Management Project
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Land Management Project page
+bookmark_border
+Land Management Project
+GMAT4400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Design and studio project for a residential neighbourhood development, taking into account a range of issues including: (a) constraint and site analysis: preparation of maps of land use, vegetation, surface and soils, drainage and terrain, slopes, climate and aspect; composite overlay maps; (b) structure plan design: infill subdivisions, residential precincts,… For more content click the Read More button below.
+Design and studio project for a residential neighbourhood development, taking into account a range of issues including: (a) constraint and site analysis: preparation of maps of land use, vegetation, surface and soils, drainage and terrain, slopes, climate and aspect; composite overlay maps; (b) structure plan design: infill subdivisions, residential precincts, schools, commercial areas, industrial areas, active and passive recreation, pedestrian ways and road hierarchy; (c) plan of detailed lot layout: shadow diagrams, consideration of access, grades, drainage reserves, parks and pedestrian ways; (d) engineering design and plans: catchment details, road longitudinal and cross-sections, drainage layout, flow schedule, hydraulic grade line calculations, longitudinal sections of kerb profiles, driveway designs.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #34
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT2700
+抓取时间: 2025-10-14 13:45:14
+================================================================================
+
+Handbook - Foundations of Geodesy & Geospatial Ref Frames
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Foundations of Geodesy & Geospatial Ref Frames page
+bookmark_border
+Foundations of Geodesy & Geospatial Ref Frames
+GMAT2700
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Positioning and timing are critical aspects in surveying, mapping, navigation, and beyond. This course will explore the fundamentals of positioning and timing, including the definitions of modern geospatial reference frames and widely used coordinate systems, such as, International Terrestrial Reference Frames (ITRF), Geocentric Datum of Australia (GDA), Australian Height Datum… For more content click the Read More button below.
+Positioning and timing are critical aspects in surveying, mapping, navigation, and beyond. This course will explore the fundamentals of positioning and timing, including the definitions of modern geospatial reference frames and widely used coordinate systems, such as, International Terrestrial Reference Frames (ITRF), Geocentric Datum of Australia (GDA), Australian Height Datum (AHD). The course offers an in-depth understanding of geodetic theories on the Earth’s shape, gravity field, geoid, reference ellipsoid and map projections. You will use precise GPS/GNSS positioning instruments to define reference frames, as well as to determine coordinates of points in the frame.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: GMAT1110
+Exclusion Courses
+open_in_new
+Course
+GMAT9205
+GMAT9205 - Fundamentals of Geopositioning
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #35
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4150
+抓取时间: 2025-10-14 13:45:22
+================================================================================
+
+Handbook - Field Projects 2
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Field Projects 2 page
+bookmark_border
+Field Projects 2
+GMAT4150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Projects will involve small groups of students working as a team to complete the design and execution of selected tasks in Surveying and Geospatial Engineering. Topics may be cadastral surveys, remote sensing analysis of the environment from satellite images, digital photogrammetric mapping tasks, setting up a precise geodetic control network,… For more content click the Read More button below.
+Projects will involve small groups of students working as a team to complete the design and execution of selected tasks in Surveying and Geospatial Engineering. Topics may be cadastral surveys, remote sensing analysis of the environment from satellite images, digital photogrammetric mapping tasks, setting up a precise geodetic control network, the use of precise GNSS techniques, collection of data for and design of a GIS system, a precise engineering survey or the development and analysis of a geospatial database of a region. Students will usually be required to attend a one week off campus field work (survey camp) or regular day trips to an off campus field site and present the results of their group project in a well written technical report and individual presentations to the group.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: GMAT3150
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #36
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT3150
+抓取时间: 2025-10-14 13:45:27
+================================================================================
+
+Handbook - Surveying Field Projects
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Surveying Field Projects page
+bookmark_border
+Surveying Field Projects
+GMAT3150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+An off-campus survey camp, where survey projects of substantial extent are carried out involving control survey design and implementation, detail surveys, contour surveys, the design and setting-out of a rural road, and other selected projects. The processing of the field data and the preparation of plans and reports is done… For more content click the Read More button below.
+An off-campus survey camp, where survey projects of substantial extent are carried out involving control survey design and implementation, detail surveys, contour surveys, the design and setting-out of a rural road, and other selected projects. The processing of the field data and the preparation of plans and reports is done during session. Students are required to attend a four-day off-campus survey camp during Term 1 equivalent to three contact hours per week, followed by three hours per week project data processing during session.
+Read More
+about Overview
+Conditions for Enrolment
+Pre: GMAT2500 AND GMAT2550
+Delivery
+Expand all
+In-person - Intensive
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Intensive
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #37
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/GMAT9600
+抓取时间: 2025-10-14 14:22:26
+================================================================================
+
+Handbook - Principles of Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Remote Sensing page
+bookmark_border
+Principles of Remote Sensing
+GMAT9600
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts… For more content click the Read More button below.
+Remote sensing techniques are powerful tools for spatial data acquisition and this course will describe the history, challenges and developments in remote sensing. Topics covered include definition and physics of basic electromagnetic radiation propertises, energy-matter relationships, spectral signatures of surfaces and the atmosphere, the reduction of atmospheric effects, sensor concepts (including film and electro-optical sensors), an introduction to data processing and enhancement (including image interpretation procedures). Satellite missions such as Landsat, SPOT, and ERS will be briefly introduced, as well as future remote sensing satellite constellations. The variety of satellite and airborne platforms, and the greater access to imagery, now make it possible to use remote sensing to address a wide range of applications. The diverse and ever-growing applications will be reviewed.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT3500
+GMAT3500 - Remote Sensing and Photogrammetry
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #38
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/GMAT4060
+抓取时间: 2025-10-14 17:43:38
+================================================================================
+
+Handbook - Thesis A
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Thesis A page
+bookmark_border
+Thesis A
+GMAT4060
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Overview
+This course is the first of two parts and is undertaken before GMAT4061 Thesis B, which should be taken in the following term. The Thesis involves formulating the designs for and solution to open-ended surveying and geospatial engineering problems, as well as challenging applications. The thesis project topics will be… For more content click the Read More button below.
+This course is the first of two parts and is undertaken before GMAT4061 Thesis B, which should be taken in the following term. The Thesis involves formulating the designs for and solution to open-ended surveying and geospatial engineering problems, as well as challenging applications. The thesis project topics will be drawn from industry and emerging areas of research. The thesis projects will involve applications of material and skills learnt throughout the undergraduate program and will require creative thought. GMAT4060 Thesis A involves the formulation of a research project plan, research case study, project brief and documents and involves review of various literature.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: GMAT3100, GMAT3500, GMAT3700
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031101 Surveying
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #39
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/GMAT9205
+抓取时间: 2025-10-14 17:47:42
+================================================================================
+
+Handbook - Fundamentals of Geopositioning
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Geopositioning page
+bookmark_border
+Fundamentals of Geopositioning
+GMAT9205
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Basic concept of geodesy, fundamentals of positioning, Cartesian and geodetic coordinate systems and datums for spatial information applications, including mathematical conversions between geodetic, Cartesian and topocentric coordinate systems, basic ellipsoid geometry, and transformations between national and international datums. Orthometric and ellipsoid height systems, and geoid models for height transformations. Principles… For more content click the Read More button below.
+Basic concept of geodesy, fundamentals of positioning, Cartesian and geodetic coordinate systems and datums for spatial information applications, including mathematical conversions between geodetic, Cartesian and topocentric coordinate systems, basic ellipsoid geometry, and transformations between national and international datums. Orthometric and ellipsoid height systems, and geoid models for height transformations. Principles and classifications of map projections and the Universal Transverse Mercator (UTM) projection in particular. Emphasis on Australian datums and projections: AGD/AMG, GDA/MGA and AHD. Fundamentals of Global Navigation Satellite Systems and their applications in geopositioning. Introduction to principles of geopositioning using GPS techniques. Geo-referencing of space/airborne and land-based spatial information acquisition systems. Lectures complemented with class dicussions,lab.computations,and field exercises in the use of GPS equipment.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+GMAT2700
+GMAT2700 - Foundations of Geodesy & Geospatial Ref Frames
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #40
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/GMAT9606
+抓取时间: 2025-10-14 20:42:50
+================================================================================
+
+Handbook - Microwave Remote Sensing
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microwave Remote Sensing page
+bookmark_border
+Microwave Remote Sensing
+GMAT9606
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne… For more content click the Read More button below.
+Use of passive and active (radar) microwave techniques in remote sensing of earth resources. Topics include: real and synthetic aperture radar systems; passive microwave radiometry; energy-surface interactions; interpretation of microwave image data: applications in agriculture, geology, oceanography and hydrology; issues in signal and image processing; characteristics of airborne and spaceborne microwave sensors.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Civil and Environmental Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031199 Geomatic Engineering not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

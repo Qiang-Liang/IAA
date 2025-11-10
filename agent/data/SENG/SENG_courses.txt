@@ -1,0 +1,1061 @@
+SENG - SENG (SENG)
+================================================================================
+总课程数: 22
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2021
+抓取时间: 2025-10-14 05:34:04
+================================================================================
+
+Handbook - Requirements and Design Workshop
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Requirements and Design Workshop page
+bookmark_border
+Requirements and Design Workshop
+SENG2021
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course is the first of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams (or groups) using agile methods and apply their theoretical knowledge to solve real-life problems. Building on foundational Software Engineering principles… For more content click the Read More button below.
+This course is the first of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams (or groups) using agile methods and apply their theoretical knowledge to solve real-life problems. Building on foundational Software Engineering principles of first year core course COMP1531, this workshop focuses on the processes of designing and building components (APIs) of a large software application.
+This workshop will offer students the opportunity to get practical experience on the activities of analysing software requirements and producing design artifacts as well as use collaborative techniques and tools to support these processes. In addition, it aims to provide students with teamwork skills and software design techniques that an engineer would use in the development process. The students will also be getting experience on different aspects of designing and developing an API microservice and a web-based application. The requirements for this course have been determined in collaboration with industry partners and will relate to developing a realistic application. The course has a number of industry sponsors that include Nine and Macquarie Bank.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite:  SENG1031 or COMP1531, and enrolment in a BE or BE(Hons) Software Engineering major.
+Exclusion Courses
+open_in_new
+Course
+SENG2020
+SENG2020 - Software Engineering Workshop 2B
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020103 Programming
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2011
+抓取时间: 2025-10-14 05:34:55
+================================================================================
+
+Handbook - Workshop on Reasoning about Programs
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Workshop on Reasoning about Programs page
+bookmark_border
+Workshop on Reasoning about Programs
+SENG2011
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Reasoning involves taking what facts you know (or assume) to be true, and calculating what the consequences will be. Reasoning is what everyone does every day in real life: for example, *!#!* the traffic is bad this morning! I'm going to be late for work. My work says if employees… For more content click the Read More button below.
+Reasoning
+involves taking what facts you know (or assume) to be true, and calculating what the consequences will be. Reasoning is what everyone does every day in real life: for example,
+*!#!* the traffic is bad this morning! I'm going to be late for work. My work says if employees arrive late, they must work overtime. I'll be working overtime tonight.
+This course applies reasoning to computer programming. It involves analysing the behaviour of the program using mathematical logic and creating a specification. This specification allows you to prove exactly what the program does. It means it is impossible for the program to contain any kind of programming error. This has important consequences for software development. It means, for example, a great deal less testing is required because you, the programmer, will be able to proudly promise that the program that you have produced is "perfect".
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH1081
+Exclusion Courses
+open_in_new
+Course
+SENG2010
+SENG2010 - Software Engineering Workshop 2A
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020103 Programming
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG3011
+抓取时间: 2025-10-14 05:35:03
+================================================================================
+
+Handbook - Software Engineering Workshop 3
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Software Engineering Workshop 3 page
+bookmark_border
+Software Engineering Workshop 3
+SENG3011
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course is the last of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams using agile methods and apply their theoretical knowledge to solve real-life problems. This workshop builds on foundational Software Engineering principles… For more content click the Read More button below.
+This course is the last of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams using agile methods and apply their theoretical knowledge to solve real-life problems. This workshop builds on foundational Software Engineering principles of first year core course COMP1531, as well as the second-year workshop SENG2021. Students in this course are required to use modern technologies and tools that are used in industry to build robust, performant and scalable software services in the context of an enterprise DevOps environment. Alongside a development of technical maturity, students explore ideas surrounding leadership in a Software Engineering context through working in a team and individual reflection. The course has a number of industry sponsors that include Atlassian, GitHub, AWS, Optiver and New Relic.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: SENG2021
+Exclusion Courses
+open_in_new
+Course
+SENG3010
+SENG3010 - Software Engineering Workshop 3A
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020103 Programming
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG1031
+抓取时间: 2025-10-14 07:31:13
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG1010
+抓取时间: 2025-10-14 07:31:21
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG1020
+抓取时间: 2025-10-14 07:31:25
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG4920
+抓取时间: 2025-10-14 08:44:14
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG4921
+抓取时间: 2025-10-14 08:44:18
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2020
+抓取时间: 2025-10-14 08:44:52
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2010
+抓取时间: 2025-10-14 08:45:14
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG3010
+抓取时间: 2025-10-14 08:45:18
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2021
+抓取时间: 2025-10-14 13:57:04
+================================================================================
+
+Handbook - Requirements and Design Workshop
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Requirements and Design Workshop page
+bookmark_border
+Requirements and Design Workshop
+SENG2021
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course is the first of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams (or groups) using agile methods and apply their theoretical knowledge to solve real-life problems. Building on foundational Software Engineering principles… For more content click the Read More button below.
+This course is the first of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams (or groups) using agile methods and apply their theoretical knowledge to solve real-life problems. Building on foundational Software Engineering principles of first year core course COMP1531, this workshop focuses on the processes of designing and building components (APIs) of a large software application.
+This workshop will offer students the opportunity to get practical experience on the activities of analysing software requirements and producing design artifacts as well as use collaborative techniques and tools to support these processes. In addition, it aims to provide students with teamwork skills and software design techniques that an engineer would use in the development process. The students will also be getting experience on different aspects of designing and developing an API microservice and a web-based application. The requirements for this course have been determined in collaboration with industry partners and will relate to developing a realistic application. The course has a number of industry sponsors that include Nine and Macquarie Bank.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite:  SENG1031 or COMP1531, and enrolment in a BE or BE(Hons) Software Engineering major.
+Exclusion Courses
+open_in_new
+Course
+SENG2020
+SENG2020 - Software Engineering Workshop 2B
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020103 Programming
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG3011
+抓取时间: 2025-10-14 13:57:09
+================================================================================
+
+Handbook - Software Engineering Workshop 3
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Software Engineering Workshop 3 page
+bookmark_border
+Software Engineering Workshop 3
+SENG3011
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course is the last of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams using agile methods and apply their theoretical knowledge to solve real-life problems. This workshop builds on foundational Software Engineering principles… For more content click the Read More button below.
+This course is the last of the workshops series that are a key feature of the Software Engineering degree. These workshops are designed to teach students to work in teams using agile methods and apply their theoretical knowledge to solve real-life problems. This workshop builds on foundational Software Engineering principles of first year core course COMP1531, as well as the second-year workshop SENG2021. Students in this course are required to use modern technologies and tools that are used in industry to build robust, performant and scalable software services in the context of an enterprise DevOps environment. Alongside a development of technical maturity, students explore ideas surrounding leadership in a Software Engineering context through working in a team and individual reflection. The course has a number of industry sponsors that include Atlassian, GitHub, AWS, Optiver and New Relic.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: SENG2021
+Exclusion Courses
+open_in_new
+Course
+SENG3010
+SENG3010 - Software Engineering Workshop 3A
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020103 Programming
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2011
+抓取时间: 2025-10-14 13:57:30
+================================================================================
+
+Handbook - Workshop on Reasoning about Programs
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Workshop on Reasoning about Programs page
+bookmark_border
+Workshop on Reasoning about Programs
+SENG2011
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Reasoning involves taking what facts you know (or assume) to be true, and calculating what the consequences will be. Reasoning is what everyone does every day in real life: for example, *!#!* the traffic is bad this morning! I'm going to be late for work. My work says if employees… For more content click the Read More button below.
+Reasoning
+involves taking what facts you know (or assume) to be true, and calculating what the consequences will be. Reasoning is what everyone does every day in real life: for example,
+*!#!* the traffic is bad this morning! I'm going to be late for work. My work says if employees arrive late, they must work overtime. I'll be working overtime tonight.
+This course applies reasoning to computer programming. It involves analysing the behaviour of the program using mathematical logic and creating a specification. This specification allows you to prove exactly what the program does. It means it is impossible for the program to contain any kind of programming error. This has important consequences for software development. It means, for example, a great deal less testing is required because you, the programmer, will be able to proudly promise that the program that you have produced is "perfect".
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH1081
+Exclusion Courses
+open_in_new
+Course
+SENG2010
+SENG2010 - Software Engineering Workshop 2A
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020103 Programming
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG1010
+抓取时间: 2025-10-14 15:14:46
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG1031
+抓取时间: 2025-10-14 15:14:51
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG1020
+抓取时间: 2025-10-14 15:14:55
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG4920
+抓取时间: 2025-10-14 17:32:23
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG4921
+抓取时间: 2025-10-14 17:32:36
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2020
+抓取时间: 2025-10-14 17:57:40
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG3010
+抓取时间: 2025-10-14 17:57:44
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/SENG2010
+抓取时间: 2025-10-14 17:57:48
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+

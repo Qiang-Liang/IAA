@@ -1,0 +1,1243 @@
+CHEN - CHEN (CHEN)
+================================================================================
+总课程数: 12
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CHEN6703
+抓取时间: 2025-10-14 05:24:39
+================================================================================
+
+Handbook - Advanced Particle Systems Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Particle Systems Engineering page
+bookmark_border
+Advanced Particle Systems Engineering
+CHEN6703
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and… For more content click the Read More button below.
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and manufacturing. Everything from basic goods like flour and cement, to the most advanced technologies like electric cars, computers and solar panels contain particles or are produced from particulate products. In fact, 80% of all products synthesized or chemically produced go through a particle phase. Therefore, an understanding of this field will be incredibly helpful in preparing for the future of chemical and chemical product engineering.
+In this advanced course you will further learn about the fascinating nature of particles, colloid and interface science, and its applications, techniques, and processes, with a particular focus on:
+Biotechnology and Pharmaceutical
+Food
+Environmental
+Energy
+Building on your existing knowledge of particle and fluid mechanics, you will be introduced to the theory and principles of colloid and interface science, and then explore advanced particle size and surface characterization techniques, as well as nanotechnology and advanced particle synthesis. You will deepen and extend your knowledge of some areas through case studies and group activities.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Completion of 120 UOC
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CHEN6701
+抓取时间: 2025-10-14 05:24:43
+================================================================================
+
+Handbook - Advanced Reaction Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Reaction Engineering page
+bookmark_border
+Advanced Reaction Engineering
+CHEN6701
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries. Topics covered include the analysis of complex industrial reaction kinetics, effect of… For more content click the Read More button below.
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries.
+Topics covered include the analysis of complex industrial reaction kinetics, effect of micromixing on reactive systems, non-isothermal reactor design, nonlinear analysis in reaction systems, catalytic processes, multiphase (gas-liquid-solid) reactors for single and multiple reactions, strategies for reactor optimisation and case studies in industrial process reactor design and operation.
+This elective course is geared towards senior undergraduate students with interests in the design and optimisation of reaction vessels and the underlying theoretical concepts. The course is also suitable for Master and PhD research students with interests in chemical, environmental and biological reaction engineering.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CEIC2005 AND (CEIC3004 OR CHEM2021)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/CHEN6706
+抓取时间: 2025-10-14 05:42:57
+================================================================================
+
+Handbook - Advanced Transport Phenomena
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Transport Phenomena page
+bookmark_border
+Advanced Transport Phenomena
+CHEN6706
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow,… For more content click the Read More button below.
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow, heat conduction, diffusivity, and finally the general case of simultaneous transport; dimensional analysis of the equations of transport and its use in scale up.
+Applications of the basic equations to the study of forced and free convection, laminar flow, turbulent flow, heat conduction, diffusion and multi-component systems will be presented. Case studies will include: viscometers, transpiration cooling, free convection heat transfer, simultaneous heat and mass transfer, evaporative cooling, drying, mass transfer with chemical reaction, etc. Multidimensional and transient problems will be covered, as will those involving compressible flows, non-newtonian flows and turbulence modelling.
+Most analysis nowadays involves the use of numerical software. Therefore, an introduction to the numerical solution of partial differential equations will be given, followed by the use of commercial numerical software such as COMSOL to solve practical problems.
+Textbooks:
+Bird, Stewart and Lightfoot, Transport Phenomena, 2nd Edition. John Wiley & Sons, New York 2002
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisites: CEIC2001, CEIC2002, MATH2019, CEIC3000
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CHEN6706
+抓取时间: 2025-10-14 11:55:46
+================================================================================
+
+Handbook - Advanced Transport Phenomena
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Transport Phenomena page
+bookmark_border
+Advanced Transport Phenomena
+CHEN6706
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow,… For more content click the Read More button below.
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow, heat conduction, diffusivity, and finally the general case of simultaneous transport; dimensional analysis of the equations of transport and its use in scale up.
+Applications of the basic equations to the study of forced and free convection, laminar flow, turbulent flow, heat conduction, diffusion and multi-component systems will be presented. Case studies will include: viscometers, transpiration cooling, free convection heat transfer, simultaneous heat and mass transfer, evaporative cooling, drying, mass transfer with chemical reaction, etc. Multidimensional and transient problems will be covered, as will those involving compressible flows, non-newtonian flows and turbulence modelling.
+Most analysis nowadays involves the use of numerical software. Therefore, an introduction to the numerical solution of partial differential equations will be given, followed by the use of commercial numerical software such as COMSOL to solve practical problems.
+Textbooks:
+Bird, Stewart and Lightfoot, Transport Phenomena, 2nd Edition. John Wiley & Sons, New York 2002
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CHEN6701
+抓取时间: 2025-10-14 11:55:51
+================================================================================
+
+Handbook - Advanced Reaction Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Reaction Engineering page
+bookmark_border
+Advanced Reaction Engineering
+CHEN6701
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries. Topics covered include the analysis of complex industrial reaction kinetics, effect of… For more content click the Read More button below.
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries.
+Topics covered include the analysis of complex industrial reaction kinetics, effect of micromixing on reactive systems, non-isothermal reactor design, nonlinear analysis in reaction systems, catalytic processes, multiphase (gas-liquid-solid) reactors for single and multiple reactions, strategies for reactor optimisation and case studies in industrial process reactor design and operation.
+This elective course is geared towards senior undergraduate students with interests in the design and optimisation of reaction vessels and the underlying theoretical concepts. The course is also suitable for Master and PhD research students with interests in chemical, environmental and biological reaction engineering.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CHEN6703
+抓取时间: 2025-10-14 11:56:04
+================================================================================
+
+Handbook - Advanced Particle Systems Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Particle Systems Engineering page
+bookmark_border
+Advanced Particle Systems Engineering
+CHEN6703
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and… For more content click the Read More button below.
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and manufacturing. Everything from basic goods like flour and cement, to the most advanced technologies like electric cars, computers and solar panels contain particles or are produced from particulate products. In fact, 80% of all products synthesized or chemically produced go through a particle phase. Therefore, an understanding of this field will be incredibly helpful in preparing for the future of chemical and chemical product engineering.
+In this advanced course you will further learn about the fascinating nature of particles, colloid and interface science, and its applications, techniques, and processes, with a particular focus on:
+Biotechnology and Pharmaceutical
+Food
+Environmental
+Energy
+Building on your existing knowledge of particle and fluid mechanics, you will be introduced to the theory and principles of colloid and interface science, and then explore advanced particle size and surface characterization techniques, as well as nanotechnology and advanced particle synthesis. You will deepen and extend your knowledge of some areas through case studies and group activities.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CHEN6701
+抓取时间: 2025-10-14 13:51:52
+================================================================================
+
+Handbook - Advanced Reaction Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Reaction Engineering page
+bookmark_border
+Advanced Reaction Engineering
+CHEN6701
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries. Topics covered include the analysis of complex industrial reaction kinetics, effect of… For more content click the Read More button below.
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries.
+Topics covered include the analysis of complex industrial reaction kinetics, effect of micromixing on reactive systems, non-isothermal reactor design, nonlinear analysis in reaction systems, catalytic processes, multiphase (gas-liquid-solid) reactors for single and multiple reactions, strategies for reactor optimisation and case studies in industrial process reactor design and operation.
+This elective course is geared towards senior undergraduate students with interests in the design and optimisation of reaction vessels and the underlying theoretical concepts. The course is also suitable for Master and PhD research students with interests in chemical, environmental and biological reaction engineering.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: CEIC2005 AND (CEIC3004 OR CHEM2021)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CHEN6703
+抓取时间: 2025-10-14 13:52:45
+================================================================================
+
+Handbook - Advanced Particle Systems Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Particle Systems Engineering page
+bookmark_border
+Advanced Particle Systems Engineering
+CHEN6703
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and… For more content click the Read More button below.
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and manufacturing. Everything from basic goods like flour and cement, to the most advanced technologies like electric cars, computers and solar panels contain particles or are produced from particulate products. In fact, 80% of all products synthesized or chemically produced go through a particle phase. Therefore, an understanding of this field will be incredibly helpful in preparing for the future of chemical and chemical product engineering.
+In this advanced course you will further learn about the fascinating nature of particles, colloid and interface science, and its applications, techniques, and processes, with a particular focus on:
+Biotechnology and Pharmaceutical
+Food
+Environmental
+Energy
+Building on your existing knowledge of particle and fluid mechanics, you will be introduced to the theory and principles of colloid and interface science, and then explore advanced particle size and surface characterization techniques, as well as nanotechnology and advanced particle synthesis. You will deepen and extend your knowledge of some areas through case studies and group activities.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Completion of 120 UOC
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/CHEN6706
+抓取时间: 2025-10-14 13:53:20
+================================================================================
+
+Handbook - Advanced Transport Phenomena
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Transport Phenomena page
+bookmark_border
+Advanced Transport Phenomena
+CHEN6706
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow,… For more content click the Read More button below.
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow, heat conduction, diffusivity, and finally the general case of simultaneous transport; dimensional analysis of the equations of transport and its use in scale up.
+Applications of the basic equations to the study of forced and free convection, laminar flow, turbulent flow, heat conduction, diffusion and multi-component systems will be presented. Case studies will include: viscometers, transpiration cooling, free convection heat transfer, simultaneous heat and mass transfer, evaporative cooling, drying, mass transfer with chemical reaction, etc. Multidimensional and transient problems will be covered, as will those involving compressible flows, non-newtonian flows and turbulence modelling.
+Most analysis nowadays involves the use of numerical software. Therefore, an introduction to the numerical solution of partial differential equations will be given, followed by the use of commercial numerical software such as COMSOL to solve practical problems.
+Textbooks:
+Bird, Stewart and Lightfoot, Transport Phenomena, 2nd Edition. John Wiley & Sons, New York 2002
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisites: CEIC2001, CEIC2002, MATH2019, CEIC3000
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CHEN6703
+抓取时间: 2025-10-14 20:48:52
+================================================================================
+
+Handbook - Advanced Particle Systems Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Particle Systems Engineering page
+bookmark_border
+Advanced Particle Systems Engineering
+CHEN6703
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and… For more content click the Read More button below.
+The ability to create and control the properties and functions of particles has transformed our world and continues to disrupt industry with new innovations and advances. Particles occur in many processes and products, across a wide range of industries, from food and pharmaceuticals to energy and water to mining and manufacturing. Everything from basic goods like flour and cement, to the most advanced technologies like electric cars, computers and solar panels contain particles or are produced from particulate products. In fact, 80% of all products synthesized or chemically produced go through a particle phase. Therefore, an understanding of this field will be incredibly helpful in preparing for the future of chemical and chemical product engineering.
+In this advanced course you will further learn about the fascinating nature of particles, colloid and interface science, and its applications, techniques, and processes, with a particular focus on:
+Biotechnology and Pharmaceutical
+Food
+Environmental
+Energy
+Building on your existing knowledge of particle and fluid mechanics, you will be introduced to the theory and principles of colloid and interface science, and then explore advanced particle size and surface characterization techniques, as well as nanotechnology and advanced particle synthesis. You will deepen and extend your knowledge of some areas through case studies and group activities.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CHEN6706
+抓取时间: 2025-10-14 20:58:46
+================================================================================
+
+Handbook - Advanced Transport Phenomena
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Transport Phenomena page
+bookmark_border
+Advanced Transport Phenomena
+CHEN6706
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow,… For more content click the Read More button below.
+This course presents a unified and advanced approach to the study of transport phenomena, which unifies the topics of mass, momentum and heat transport. Fundamental concepts and methods will include: methods for prediction of transport properties (viscosity, thermal conductivity and diffusivities); equations of change in 3-D for isothermal fluid flow, heat conduction, diffusivity, and finally the general case of simultaneous transport; dimensional analysis of the equations of transport and its use in scale up.
+Applications of the basic equations to the study of forced and free convection, laminar flow, turbulent flow, heat conduction, diffusion and multi-component systems will be presented. Case studies will include: viscometers, transpiration cooling, free convection heat transfer, simultaneous heat and mass transfer, evaporative cooling, drying, mass transfer with chemical reaction, etc. Multidimensional and transient problems will be covered, as will those involving compressible flows, non-newtonian flows and turbulence modelling.
+Most analysis nowadays involves the use of numerical software. Therefore, an introduction to the numerical solution of partial differential equations will be given, followed by the use of commercial numerical software such as COMSOL to solve practical problems.
+Textbooks:
+Bird, Stewart and Lightfoot, Transport Phenomena, 2nd Edition. John Wiley & Sons, New York 2002
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CHEN6701
+抓取时间: 2025-10-14 20:58:51
+================================================================================
+
+Handbook - Advanced Reaction Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Reaction Engineering page
+bookmark_border
+Advanced Reaction Engineering
+CHEN6701
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries. Topics covered include the analysis of complex industrial reaction kinetics, effect of… For more content click the Read More button below.
+This elective course builds on students' core knowledge of reaction engineering and is designed to give an advanced insight into the design, optimisation and operation of reaction vessels used in chemical, biological, as well as material processing industries.
+Topics covered include the analysis of complex industrial reaction kinetics, effect of micromixing on reactive systems, non-isothermal reactor design, nonlinear analysis in reaction systems, catalytic processes, multiphase (gas-liquid-solid) reactors for single and multiple reactions, strategies for reactor optimisation and case studies in industrial process reactor design and operation.
+This elective course is geared towards senior undergraduate students with interests in the design and optimisation of reaction vessels and the underlying theoretical concepts. The course is also suitable for Master and PhD research students with interests in chemical, environmental and biological reaction engineering.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Chemical Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030301 Chemical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

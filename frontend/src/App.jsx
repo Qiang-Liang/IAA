@@ -11,6 +11,8 @@ import ProgressCheckPage from './pages/ProgressCheckPage';
 import ManageUserPage from './pages/ManageUserPage';
 import UploadProgramPage from './pages/UploadProgramPage';
 import UploadCoursePage from './pages/UploadCoursePage';
+import UploadCoursePDFPage from './pages/UploadCoursePDFPage';
+import UploadCenterPage from './pages/UploadCenterPage';
 import ProtectedRoute from './components/ProtectedRoute';
 
 const App = () => {
@@ -28,6 +30,12 @@ const App = () => {
         path="/sadmin/manage-user"
         element={<ProtectedRoute element={<ManageUserPage />} requiredType="sadmin" />}
       />
+      {/* Unified Upload Center */}
+      <Route
+        path="/cadmin/upload-center"
+        element={<ProtectedRoute element={<UploadCenterPage />} requiredType="cadmin" />}
+      />
+      {/* Legacy routes - keep for backward compatibility */}
       <Route
         path="/cadmin/upload-program"
         element={<ProtectedRoute element={<UploadProgramPage />} requiredType="cadmin" />}
@@ -35,6 +43,10 @@ const App = () => {
       <Route
         path="/cadmin/upload-course"
         element={<ProtectedRoute element={<UploadCoursePage />} requiredType="cadmin" />}
+      />
+      <Route
+        path="/cadmin/upload-pdf"
+        element={<ProtectedRoute element={<UploadCoursePDFPage />} requiredType="cadmin" />}
       />
     </Routes>
   );

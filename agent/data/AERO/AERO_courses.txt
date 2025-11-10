@@ -1,0 +1,2647 @@
+AERO - AERO (AERO)
+================================================================================
+总课程数: 28
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO9610
+抓取时间: 2025-10-14 05:36:34
+================================================================================
+
+Handbook - The Space Segment
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print The Space Segment page
+bookmark_border
+The Space Segment
+AERO9610
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Additional Enrolment Constraints
+Delivery
+Overview
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission. This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment;… For more content click the Read More button below.
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission.  This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment; 3. Hardware/devices/components introduction of the space segment, incorporating the payload types and satellite supporting subsystems. Examples of current and past space missions are used to illustrate the design process and design implementation associated with the space segment of the mission. Where appropriate, theory associated with the preliminary analysis of the operation and performance of the space segment is also presented. This course delivers to the student a broad overview of the engineering principles involved with the design, development, testing and implementation of the space segment of a space mission.
+Read More
+about Overview
+Additional Enrolment Constraints
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+40
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO9500
+抓取时间: 2025-10-14 05:37:36
+================================================================================
+
+Handbook - Space Systems Architectures and Orbits
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Space Systems Architectures and Orbits page
+bookmark_border
+Space Systems Architectures and Orbits
+AERO9500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO9660
+抓取时间: 2025-10-14 05:38:28
+================================================================================
+
+Handbook - Advanced Aerospace Propulsion
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Aerospace Propulsion page
+bookmark_border
+Advanced Aerospace Propulsion
+AERO9660
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics. We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed… For more content click the Read More button below.
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics.
+We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed heat exchanger analysis than what was done in MMAN2700 Thermodynamics and we consider the Meredith effect.
+We take the basic analysis of the turbojet engine and extend it to analyse the two-spool turbofan gas turbine engine. We also analyse propelling nozzles suitable for commercial and military aircraft. We also have a detailed look at Ramjets and Scramjets.
+The work on rocketry is new. You will be introduced to rocket engines and rocket nozzle performance. To aid in our understanding we consider high temperature gas analysis, van der Waals equation of state and other more advanced equations of state.We pay a lot of attention to liquid rocket combustion, the prediction of adiabatic flame temperature of high-temperature reacting systems, the effects of chemical equilibrium on the adiabatic flame temperature. We also consider the burning regimes of solid rocket boosters.
+To complete the work on rocketry, we consider electrothermal thrusters, , nuclear rockets, ion thrusters and their optimization.
+Today, electrification and partial electrification of aircraft is gaining in importance. We consider hybrid powertrains, batteries, proton exchange membrane (PEM) fuel cell system analysis, electric machines (motors), boost converters for aircraft. We also take into account energy harvesting, the Betz limit, the Peukert effect, Paschen's law.
+To finish up, we consider exergy analysis, internal combustion engines, and turbulent jet ignition.
+Read More
+about Overview
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO4110
+抓取时间: 2025-10-14 05:42:27
+================================================================================
+
+Handbook - Aerospace Design 2
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerospace Design 2 page
+bookmark_border
+Aerospace Design 2
+AERO4110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course is a capstone aerospace design project. In design teams, students develop a preliminary design of an aircraft to meet a given request for proposal. The course aims to give a holistic approach to the aerospace design process. Students are required to consider the requirements of several disciplines including… For more content click the Read More button below.
+This course is a capstone aerospace design project. In design teams, students develop a preliminary design of an aircraft to meet a given request for proposal. The course aims to give a holistic approach to the aerospace design process. Students are required to consider the requirements of several disciplines including conceptual design, configuration, weights, sizing, payload, aerodynamics, propulsion, structures, systems, stability and control, performance, and cost. The course will give students the opportunity to integrate these elements into a single congruous design of an aircraft. Teamwork, report writing, and presentation skills are a focus to develop important professional skills for industry.
+Students are expected to have a sound understanding of aerospace regulations, aerodynamics, flight performance, propulsion, structural design and analysis, materials, computer aided design, flight dynamics, and aerospace systems prior to attempting this course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: AERO3110 AND AERO3410 AND AERO3630 AND AERO3660 AND MMAN3200
+Prerequisite: At least 144 Units completed in AEROAH stream
+Exclusion Courses
+open_in_new
+Course
+AERO4101
+AERO4101 - Aerospace Design 2A
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3410
+抓取时间: 2025-10-14 05:42:31
+================================================================================
+
+Handbook - Aerospace Structures
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerospace Structures page
+bookmark_border
+Aerospace Structures
+AERO3410
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course covers introductory and intermediate topics related to analysis and design of airframes: Basics Basic flight mechanics and simple manoeuvres (to understand airframe loads) for both terrestrial and launch aerospace vehiclesWeights and balancesIntroduction to aerostructure design and functionAeroelasticity (optional flex week topic) Thin Walled Structures Thin-walled beam approximationSolid mechanics… For more content click the Read More button below.
+This course covers introductory and intermediate topics related to analysis and design of airframes:
+Basics
+Basic flight mechanics and simple manoeuvres (to understand airframe loads) for both terrestrial and launch aerospace vehicles
+Weights and balances
+Introduction to aerostructure design and function
+Aeroelasticity (optional flex week topic)
+Thin Walled Structures
+Thin-walled beam approximation
+Solid mechanics - Stress, strain, invariants
+Structural idealisation
+Bending, shear and torsion of complex beams
+Aerospace Materials
+Lightweight materials - Alloys and composites
+Failure prediction
+Material degradation through fatigue
+Analysis of composite materials
+Buckling
+Buckling of columns and plates
+Stiffened panel analysis and design
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: ENGG2400 OR MMAN2400 OR CVEN2301
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3110
+抓取时间: 2025-10-14 05:42:35
+================================================================================
+
+Handbook - Aerospace Design 1
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerospace Design 1 page
+bookmark_border
+Aerospace Design 1
+AERO3110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Aerospace Design 1 provides students with a grounding in aerospace design, in terms of both structural design and aerospace systems. In this course, you will consider the safe design of aerospace structures, through learning to access and use approved material data, understanding critical regulations, applying appropriate safety factors, and combining… For more content click the Read More button below.
+Aerospace Design 1 provides students with a grounding in aerospace design, in terms of both structural design and aerospace systems. In this course, you will consider the safe design of aerospace structures, through learning to access and use approved material data, understanding critical regulations, applying appropriate safety factors, and combining this with detailed structural analysis to produce technical design reports. You will also be introduced to a range of aerospace systems, and delve into the design drivers and redundancy requirements for flight safety, as well as exploring different systems implementations for mission requirements. To consolidate learning, the final experiential project requires you to work in small teams to design, manufacture, and test to failure a representative aerospace part, demonstrating structural strength requirements.
+Students are expected to have a sound understanding of engineering design and drawing, statics and free body diagrams, manufacturing, aerospace structural analysis, and flight performance prior to attempting this course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (DESN2000 or MMAN2100) AND (ENGG2400 OR MMAN2400)
+Exclusion Courses
+open_in_new
+Course
+AERO3102
+AERO3102 - Aerospace Design 1B
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3660
+抓取时间: 2025-10-14 05:42:40
+================================================================================
+
+Handbook - Flight Performance and Propulsion
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Flight Performance and Propulsion page
+bookmark_border
+Flight Performance and Propulsion
+AERO3660
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course starts with an introduction to the atmosphere, especially the troposphere and lower stratosphere where aircraft spend most of their time. We discuss the difference between true and equivalent airspeeds. Then we introduce the basic equations that describe straight & level flight. You are introduced to the propeller as… For more content click the Read More button below.
+The course starts with an introduction to the atmosphere, especially the troposphere and lower stratosphere where aircraft spend most of their time. We discuss the difference between true and equivalent airspeeds. Then we introduce the basic equations that describe straight & level flight.
+You are introduced to the propeller as a means of propulsion. Propellers are often driven by reciprocating piston engines and so we discuss their behavior as well as the basics of chemical reactions and the behavior of gas mixtures.
+Then we get back to flight mechanics introducing the basic equations that describe of climbing, gliding, and turning flight.
+We introduce the fundamental equations associated with compressible flows, normal shocks, oblique shocks prior to looking at gas turbine engines.
+Then we discuss the basic operation of helicopters and quad rotor drones. We give a very basic introduction to electric motors.
+Finally, we return to flight mechanics again introducing the Breguet range equations, take-off, landing, and energy methods.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (MMAN1300 or ENGG1300 or DPST1072 or CVEN1300 ) AND (MMAN2600 or ENGG2500) AND MMAN2700
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO4620
+抓取时间: 2025-10-14 05:42:44
+================================================================================
+
+Handbook - Dynamics of Aerospace Vehicles, Systems and Avionics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Dynamics of Aerospace Vehicles, Systems and Avionics page
+bookmark_border
+Dynamics of Aerospace Vehicles, Systems and Avionics
+AERO4620
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+AERO4620 is one of the core courses in the Aerospace Engineering degree. it consists of three distinct modules: Module A deals with all systems onboard flying vehicles that are necessary for their proper functioning. Module B covers avionics, as well as all other non-electronic systems that are integrated with the… For more content click the Read More button below.
+AERO4620 is one of the core courses in the Aerospace Engineering degree. it consists of three distinct modules:
+Module A deals with all systems onboard flying vehicles that are necessary for their proper functioning.
+Module B covers avionics, as well as all other non-electronic systems that are integrated with the avionic ones.
+Module C is about dynamics of aerospace vehicles.
+Topics include: Fluidic, mechanical and electrical systems in aerospace vehicles; environment control; avionics and advanced aircraft systems; computer-aided vehicle management; avionics requirements; avionics integration; airborne sensors; navigation; stability and control systems; cockpit environment; static and dynamic stability of atmospheric vehicles; flight control; handling and flying qualities
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: AERO3660 and (MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3630
+抓取时间: 2025-10-14 05:42:48
+================================================================================
+
+Handbook - Aerodynamics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerodynamics page
+bookmark_border
+Aerodynamics
+AERO3630
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The overall aim of this course is to introduce students to the art and science of aerodynamics: how fluid motion generates the forces and moments on air vehicles required for flight. In this course you will learn how air creates the forces - lift and drag - on aerospace vehicles.… For more content click the Read More button below.
+The overall aim of this course is to introduce students to the art and science of aerodynamics: how fluid motion generates the forces and moments on air vehicles required for flight. In this course you will learn how air creates the forces - lift and drag - on aerospace vehicles. You will learn how to measure these forces in the ab and calculate them using theory. You will also learn how to design a wing for subsonic and supersonic aircraft. Additionally, you will have a brief introduction to the science of aeroacoustics.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (MMAN2600 or ENGG2500) and MMAN2700
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO4101
+抓取时间: 2025-10-14 08:47:50
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3102
+抓取时间: 2025-10-14 08:47:54
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/AERO9500
+抓取时间: 2025-10-14 11:24:32
+================================================================================
+
+Handbook - Space Systems Architectures and Orbits
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Space Systems Architectures and Orbits page
+bookmark_border
+Space Systems Architectures and Orbits
+AERO9500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+Conditions for Enrolment
+Exclusion: AERO4500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/AERO9610
+抓取时间: 2025-10-14 11:24:41
+================================================================================
+
+Handbook - The Space Segment
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print The Space Segment page
+bookmark_border
+The Space Segment
+AERO9610
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Additional Enrolment Constraints
+Delivery
+Overview
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission. This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment;… For more content click the Read More button below.
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission.  This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment; 3. Hardware/devices/components introduction of the space segment, incorporating the payload types and satellite supporting subsystems. Examples of current and past space missions are used to illustrate the design process and design implementation associated with the space segment of the mission. Where appropriate, theory associated with the preliminary analysis of the operation and performance of the space segment is also presented. This course delivers to the student a broad overview of the engineering principles involved with the design, development, testing and implementation of the space segment of a space mission.
+Read More
+about Overview
+Additional Enrolment Constraints
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+40
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/AERO9660
+抓取时间: 2025-10-14 11:24:50
+================================================================================
+
+Handbook - Advanced Aerospace Propulsion
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Aerospace Propulsion page
+bookmark_border
+Advanced Aerospace Propulsion
+AERO9660
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics. We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed… For more content click the Read More button below.
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics.
+We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed heat exchanger analysis than what was done in MMAN2700 Thermodynamics and we consider the Meredith effect.
+We take the basic analysis of the turbojet engine and extend it to analyse the two-spool turbofan gas turbine engine. We also analyse propelling nozzles suitable for commercial and military aircraft. We also have a detailed look at Ramjets and Scramjets.
+The work on rocketry is new. You will be introduced to rocket engines and rocket nozzle performance. To aid in our understanding we consider high temperature gas analysis, van der Waals equation of state and other more advanced equations of state.We pay a lot of attention to liquid rocket combustion, the prediction of adiabatic flame temperature of high-temperature reacting systems, the effects of chemical equilibrium on the adiabatic flame temperature. We also consider the burning regimes of solid rocket boosters.
+To complete the work on rocketry, we consider electrothermal thrusters, , nuclear rockets, ion thrusters and their optimization.
+Today, electrification and partial electrification of aircraft is gaining in importance. We consider hybrid powertrains, batteries, proton exchange membrane (PEM) fuel cell system analysis, electric machines (motors), boost converters for aircraft. We also take into account energy harvesting, the Betz limit, the Peukert effect, Paschen's law.
+To finish up, we consider exergy analysis, internal combustion engines, and turbulent jet ignition.
+Read More
+about Overview
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO9610
+抓取时间: 2025-10-14 13:42:06
+================================================================================
+
+Handbook - The Space Segment
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print The Space Segment page
+bookmark_border
+The Space Segment
+AERO9610
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Additional Enrolment Constraints
+Delivery
+Overview
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission. This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment;… For more content click the Read More button below.
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission.  This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment; 3. Hardware/devices/components introduction of the space segment, incorporating the payload types and satellite supporting subsystems. Examples of current and past space missions are used to illustrate the design process and design implementation associated with the space segment of the mission. Where appropriate, theory associated with the preliminary analysis of the operation and performance of the space segment is also presented. This course delivers to the student a broad overview of the engineering principles involved with the design, development, testing and implementation of the space segment of a space mission.
+Read More
+about Overview
+Additional Enrolment Constraints
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+40
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO9500
+抓取时间: 2025-10-14 13:42:45
+================================================================================
+
+Handbook - Space Systems Architectures and Orbits
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Space Systems Architectures and Orbits page
+bookmark_border
+Space Systems Architectures and Orbits
+AERO9500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO9660
+抓取时间: 2025-10-14 13:44:08
+================================================================================
+
+Handbook - Advanced Aerospace Propulsion
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Aerospace Propulsion page
+bookmark_border
+Advanced Aerospace Propulsion
+AERO9660
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics. We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed… For more content click the Read More button below.
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics.
+We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed heat exchanger analysis than what was done in MMAN2700 Thermodynamics and we consider the Meredith effect.
+We take the basic analysis of the turbojet engine and extend it to analyse the two-spool turbofan gas turbine engine. We also analyse propelling nozzles suitable for commercial and military aircraft. We also have a detailed look at Ramjets and Scramjets.
+The work on rocketry is new. You will be introduced to rocket engines and rocket nozzle performance. To aid in our understanding we consider high temperature gas analysis, van der Waals equation of state and other more advanced equations of state.We pay a lot of attention to liquid rocket combustion, the prediction of adiabatic flame temperature of high-temperature reacting systems, the effects of chemical equilibrium on the adiabatic flame temperature. We also consider the burning regimes of solid rocket boosters.
+To complete the work on rocketry, we consider electrothermal thrusters, , nuclear rockets, ion thrusters and their optimization.
+Today, electrification and partial electrification of aircraft is gaining in importance. We consider hybrid powertrains, batteries, proton exchange membrane (PEM) fuel cell system analysis, electric machines (motors), boost converters for aircraft. We also take into account energy harvesting, the Betz limit, the Peukert effect, Paschen's law.
+To finish up, we consider exergy analysis, internal combustion engines, and turbulent jet ignition.
+Read More
+about Overview
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3630
+抓取时间: 2025-10-14 13:45:31
+================================================================================
+
+Handbook - Aerodynamics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerodynamics page
+bookmark_border
+Aerodynamics
+AERO3630
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The overall aim of this course is to introduce students to the art and science of aerodynamics: how fluid motion generates the forces and moments on air vehicles required for flight. In this course you will learn how air creates the forces - lift and drag - on aerospace vehicles.… For more content click the Read More button below.
+The overall aim of this course is to introduce students to the art and science of aerodynamics: how fluid motion generates the forces and moments on air vehicles required for flight. In this course you will learn how air creates the forces - lift and drag - on aerospace vehicles. You will learn how to measure these forces in the ab and calculate them using theory. You will also learn how to design a wing for subsonic and supersonic aircraft. Additionally, you will have a brief introduction to the science of aeroacoustics.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (MMAN2600 or ENGG2500) and MMAN2700
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3110
+抓取时间: 2025-10-14 13:45:35
+================================================================================
+
+Handbook - Aerospace Design 1
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerospace Design 1 page
+bookmark_border
+Aerospace Design 1
+AERO3110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Aerospace Design 1 provides students with a grounding in aerospace design, in terms of both structural design and aerospace systems. In this course, you will consider the safe design of aerospace structures, through learning to access and use approved material data, understanding critical regulations, applying appropriate safety factors, and combining… For more content click the Read More button below.
+Aerospace Design 1 provides students with a grounding in aerospace design, in terms of both structural design and aerospace systems. In this course, you will consider the safe design of aerospace structures, through learning to access and use approved material data, understanding critical regulations, applying appropriate safety factors, and combining this with detailed structural analysis to produce technical design reports. You will also be introduced to a range of aerospace systems, and delve into the design drivers and redundancy requirements for flight safety, as well as exploring different systems implementations for mission requirements. To consolidate learning, the final experiential project requires you to work in small teams to design, manufacture, and test to failure a representative aerospace part, demonstrating structural strength requirements.
+Students are expected to have a sound understanding of engineering design and drawing, statics and free body diagrams, manufacturing, aerospace structural analysis, and flight performance prior to attempting this course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (DESN2000 or MMAN2100) AND (ENGG2400 OR MMAN2400)
+Exclusion Courses
+open_in_new
+Course
+AERO3102
+AERO3102 - Aerospace Design 1B
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3410
+抓取时间: 2025-10-14 13:45:40
+================================================================================
+
+Handbook - Aerospace Structures
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerospace Structures page
+bookmark_border
+Aerospace Structures
+AERO3410
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course covers introductory and intermediate topics related to analysis and design of airframes: Basics Basic flight mechanics and simple manoeuvres (to understand airframe loads) for both terrestrial and launch aerospace vehiclesWeights and balancesIntroduction to aerostructure design and functionAeroelasticity (optional flex week topic) Thin Walled Structures Thin-walled beam approximationSolid mechanics… For more content click the Read More button below.
+This course covers introductory and intermediate topics related to analysis and design of airframes:
+Basics
+Basic flight mechanics and simple manoeuvres (to understand airframe loads) for both terrestrial and launch aerospace vehicles
+Weights and balances
+Introduction to aerostructure design and function
+Aeroelasticity (optional flex week topic)
+Thin Walled Structures
+Thin-walled beam approximation
+Solid mechanics - Stress, strain, invariants
+Structural idealisation
+Bending, shear and torsion of complex beams
+Aerospace Materials
+Lightweight materials - Alloys and composites
+Failure prediction
+Material degradation through fatigue
+Analysis of composite materials
+Buckling
+Buckling of columns and plates
+Stiffened panel analysis and design
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: ENGG2400 OR MMAN2400 OR CVEN2301
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3660
+抓取时间: 2025-10-14 13:45:44
+================================================================================
+
+Handbook - Flight Performance and Propulsion
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Flight Performance and Propulsion page
+bookmark_border
+Flight Performance and Propulsion
+AERO3660
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course starts with an introduction to the atmosphere, especially the troposphere and lower stratosphere where aircraft spend most of their time. We discuss the difference between true and equivalent airspeeds. Then we introduce the basic equations that describe straight & level flight. You are introduced to the propeller as… For more content click the Read More button below.
+The course starts with an introduction to the atmosphere, especially the troposphere and lower stratosphere where aircraft spend most of their time. We discuss the difference between true and equivalent airspeeds. Then we introduce the basic equations that describe straight & level flight.
+You are introduced to the propeller as a means of propulsion. Propellers are often driven by reciprocating piston engines and so we discuss their behavior as well as the basics of chemical reactions and the behavior of gas mixtures.
+Then we get back to flight mechanics introducing the basic equations that describe of climbing, gliding, and turning flight.
+We introduce the fundamental equations associated with compressible flows, normal shocks, oblique shocks prior to looking at gas turbine engines.
+Then we discuss the basic operation of helicopters and quad rotor drones. We give a very basic introduction to electric motors.
+Finally, we return to flight mechanics again introducing the Breguet range equations, take-off, landing, and energy methods.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (MMAN1300 or ENGG1300 or DPST1072 or CVEN1300 ) AND (MMAN2600 or ENGG2500) AND MMAN2700
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO4110
+抓取时间: 2025-10-14 13:45:49
+================================================================================
+
+Handbook - Aerospace Design 2
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Aerospace Design 2 page
+bookmark_border
+Aerospace Design 2
+AERO4110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course is a capstone aerospace design project. In design teams, students develop a preliminary design of an aircraft to meet a given request for proposal. The course aims to give a holistic approach to the aerospace design process. Students are required to consider the requirements of several disciplines including… For more content click the Read More button below.
+This course is a capstone aerospace design project. In design teams, students develop a preliminary design of an aircraft to meet a given request for proposal. The course aims to give a holistic approach to the aerospace design process. Students are required to consider the requirements of several disciplines including conceptual design, configuration, weights, sizing, payload, aerodynamics, propulsion, structures, systems, stability and control, performance, and cost. The course will give students the opportunity to integrate these elements into a single congruous design of an aircraft. Teamwork, report writing, and presentation skills are a focus to develop important professional skills for industry.
+Students are expected to have a sound understanding of aerospace regulations, aerodynamics, flight performance, propulsion, structural design and analysis, materials, computer aided design, flight dynamics, and aerospace systems prior to attempting this course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: AERO3110 AND AERO3410 AND AERO3630 AND AERO3660 AND MMAN3200
+Prerequisite: At least 144 Units completed in AEROAH stream
+Exclusion Courses
+open_in_new
+Course
+AERO4101
+AERO4101 - Aerospace Design 2A
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #23
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO4620
+抓取时间: 2025-10-14 13:45:53
+================================================================================
+
+Handbook - Dynamics of Aerospace Vehicles, Systems and Avionics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Dynamics of Aerospace Vehicles, Systems and Avionics page
+bookmark_border
+Dynamics of Aerospace Vehicles, Systems and Avionics
+AERO4620
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+AERO4620 is one of the core courses in the Aerospace Engineering degree. it consists of three distinct modules: Module A deals with all systems onboard flying vehicles that are necessary for their proper functioning. Module B covers avionics, as well as all other non-electronic systems that are integrated with the… For more content click the Read More button below.
+AERO4620 is one of the core courses in the Aerospace Engineering degree. it consists of three distinct modules:
+Module A deals with all systems onboard flying vehicles that are necessary for their proper functioning.
+Module B covers avionics, as well as all other non-electronic systems that are integrated with the avionic ones.
+Module C is about dynamics of aerospace vehicles.
+Topics include: Fluidic, mechanical and electrical systems in aerospace vehicles; environment control; avionics and advanced aircraft systems; computer-aided vehicle management; avionics requirements; avionics integration; airborne sensors; navigation; stability and control systems; cockpit environment; static and dynamic stability of atmospheric vehicles; flight control; handling and flying qualities
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: AERO3660 and (MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #24
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO3102
+抓取时间: 2025-10-14 17:47:47
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #25
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/AERO4101
+抓取时间: 2025-10-14 17:47:51
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #26
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/AERO9660
+抓取时间: 2025-10-14 20:07:03
+================================================================================
+
+Handbook - Advanced Aerospace Propulsion
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Aerospace Propulsion page
+bookmark_border
+Advanced Aerospace Propulsion
+AERO9660
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics. We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed… For more content click the Read More button below.
+This is a continuation of AERO3660 Flight Performance and Propulsion looking at advanced aspects of propulsion. It further builds on MMAN2700 Thermodynamics.
+We start by conduction, convection, and radiation modes of heat transfer as our more advanced propulsion systems will require cooling. In detail, we look into a more detailed heat exchanger analysis than what was done in MMAN2700 Thermodynamics and we consider the Meredith effect.
+We take the basic analysis of the turbojet engine and extend it to analyse the two-spool turbofan gas turbine engine. We also analyse propelling nozzles suitable for commercial and military aircraft. We also have a detailed look at Ramjets and Scramjets.
+The work on rocketry is new. You will be introduced to rocket engines and rocket nozzle performance. To aid in our understanding we consider high temperature gas analysis, van der Waals equation of state and other more advanced equations of state.We pay a lot of attention to liquid rocket combustion, the prediction of adiabatic flame temperature of high-temperature reacting systems, the effects of chemical equilibrium on the adiabatic flame temperature. We also consider the burning regimes of solid rocket boosters.
+To complete the work on rocketry, we consider electrothermal thrusters, , nuclear rockets, ion thrusters and their optimization.
+Today, electrification and partial electrification of aircraft is gaining in importance. We consider hybrid powertrains, batteries, proton exchange membrane (PEM) fuel cell system analysis, electric machines (motors), boost converters for aircraft. We also take into account energy harvesting, the Betz limit, the Peukert effect, Paschen's law.
+To finish up, we consider exergy analysis, internal combustion engines, and turbulent jet ignition.
+Read More
+about Overview
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #27
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/AERO9610
+抓取时间: 2025-10-14 20:07:22
+================================================================================
+
+Handbook - The Space Segment
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print The Space Segment page
+bookmark_border
+The Space Segment
+AERO9610
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Additional Enrolment Constraints
+Delivery
+Overview
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission. This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment;… For more content click the Read More button below.
+This course gives the students a basis in the design issues involved in the engineering of the space segment in order to enable to fulfil the mission.  This course covers three areas of the space segment design: 1. Design methodology for satellites; 2. Operational environment, including thermal, structural, electromagnetic environment; 3. Hardware/devices/components introduction of the space segment, incorporating the payload types and satellite supporting subsystems. Examples of current and past space missions are used to illustrate the design process and design implementation associated with the space segment of the mission. Where appropriate, theory associated with the preliminary analysis of the operation and performance of the space segment is also presented. This course delivers to the student a broad overview of the engineering principles involved with the design, development, testing and implementation of the space segment of a space mission.
+Read More
+about Overview
+Additional Enrolment Constraints
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Students are expected to use the PSS SCT toolbox in Matlab to generate results for their assignment reports, which account for a large component of the total course mark. For students to succeed in this course it is highly recommended they have prior Matlab skills.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+40
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #28
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/AERO9500
+抓取时间: 2025-10-14 20:07:52
+================================================================================
+
+Handbook - Space Systems Architectures and Orbits
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Space Systems Architectures and Orbits page
+bookmark_border
+Space Systems Architectures and Orbits
+AERO9500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+This course gives an overview of satellite systems, describing their main applications and providing a detailed introduction into the principles of orbital mechanics. The course focuses on orbital mechanics, covering orbit description and analysis, perturbations, orbital manoeuvres, interplanetary transfers and launch systems.
+Conditions for Enrolment
+Exclusion: AERO4500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+031501 Aerospace Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

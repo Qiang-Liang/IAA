@@ -1,0 +1,1725 @@
+CONS - CONS (CONS)
+================================================================================
+总课程数: 18
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0013
+抓取时间: 2025-10-14 15:55:21
+================================================================================
+
+Handbook - Construction Management Theory and Practice
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Management Theory and Practice page
+bookmark_border
+Construction Management Theory and Practice
+CONS0013
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+In this course, you will create a Construction Project Management Plan (CPMP) for a large-scale construction project. In the process you will refine your practical skills in planning, executing, monitoring, and controlling complex projects. You will learn how to incorporate various sub-plans, including scope, schedule, cost, risk, quality, health, safety,… For more content click the Read More button below.
+In this course, you will create a Construction Project Management Plan (CPMP) for a large-scale construction project. In the process you will refine your practical skills in planning, executing, monitoring, and controlling complex projects. You will learn how to incorporate various sub-plans, including scope, schedule, cost, risk, quality, health, safety, security, environmental, sustainability, procurement, stakeholder, communication, and change management plans into the larger CPMP.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0005
+抓取时间: 2025-10-14 15:56:02
+================================================================================
+
+Handbook - Construction Informatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Informatics page
+bookmark_border
+Construction Informatics
+CONS0005
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Informatics introduces and applies Information Communication Technologies (ICT), Building Information Modelling (BIM) and Geographic Information Systems (GIS) in the construction management discipline. You will gain knowledge and skills essential for successful adoption of ICT, BIM and GIS in construction planning, construction cost management, design coordination and modelling as well… For more content click the Read More button below.
+Construction Informatics introduces and applies Information Communication Technologies (ICT), Building Information Modelling (BIM) and Geographic Information Systems (GIS) in the construction management discipline. You will gain knowledge and skills essential for successful adoption of ICT, BIM and GIS in construction planning, construction cost management, design coordination and modelling as well as infrastructure project planning and management.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020199 Computer Science not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0009
+抓取时间: 2025-10-14 18:31:24
+================================================================================
+
+Handbook - Construction Planning and Control
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Planning and Control page
+bookmark_border
+Construction Planning and Control
+CONS0009
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Planning and Control covers the time aspects of project management in the context of available resources and budget. Building upon basic project planning tools, including Bar Chart and Critical Path Method, this course teaches you a range of high-level construction planning and control techniques, as well as project control… For more content click the Read More button below.
+Construction Planning and Control covers the time aspects of project management in the context of available resources and budget. Building upon basic project planning tools, including Bar Chart and Critical Path Method, this course teaches you a range of high-level construction planning and control techniques, as well as project control and risk estimation. The course requires you to create construction schedule plans for a complex construction project and produce a set of comprehensive planning documents using a similar approach used in industry practice.
+Read More
+about Overview
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0002
+抓取时间: 2025-10-14 18:31:29
+================================================================================
+
+Handbook - Management of Construction Organisations
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Management of Construction Organisations page
+bookmark_border
+Management of Construction Organisations
+CONS0002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Management of Construction Organisations covers a framework for studying the principles of management in organisations and their application in practice, particularly in the context of construction organisations. Management is the process of planning, organising, leading, and controlling the work of organisational members and the use of available resources to achieve… For more content click the Read More button below.
+Management of Construction Organisations covers a framework for studying the principles of management in organisations and their application in practice, particularly in the context of construction organisations. Management is the process of planning, organising, leading, and controlling the work of organisational members and the use of available resources to achieve specific goals effectively and efficiently. In this course, you will explore how organisations are structured appropriately to the needs of the market, how leadership provides organisational vision and overall direction and how managers play a role in utilising an organisation’s resources (people, processes, systems, and tools) for success. In addition, you will learn about contemporary issues relating to the management of the construction industry, such as sustainability, construction defects, professional ethics, and Construction 4.0.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+CONS0007
+CONS0007 - Principles and Practice of Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080303 Human Resource Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0016
+抓取时间: 2025-10-14 18:31:34
+================================================================================
+
+Handbook - Construction Risk Management and Business Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Risk Management and Business Analytics page
+bookmark_border
+Construction Risk Management and Business Analytics
+CONS0016
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Risk Management and Business Analytics explores concepts, key elements and applications of risk management and data-driven risk assessment. The course investigates standards, best industry practices and business analytics and their application to risk management in real-world situations in engineering and construction projects. Project risk management is an iterative… For more content click the Read More button below.
+Construction Risk Management and Business Analytics explores concepts, key elements and applications of risk management and data-driven risk assessment. The course investigates standards, best industry practices and business analytics and their application to risk management in real-world situations in engineering and construction projects.
+Project risk management is an iterative process and assists organisations in setting strategy, achieving objectives and informing decision-making during the project lifecycle. The course focuses on commercial risks in delivering complex construction projects. You will learn about key risk categories such as work health and safety, environment, quality and other common risks which occur throughout the project lifecycle. You will also learn how to use industry risk assessment tools and business analytics to achieve smarter engineering and construction risk reduction decisions.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040307 Building Construction Economics
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0010
+抓取时间: 2025-10-14 18:31:41
+================================================================================
+
+Handbook - Construction Contract Administration
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Contract Administration page
+bookmark_border
+Construction Contract Administration
+CONS0010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course introduces you to procurement methods and the practice of construction contract management. You will learn about: (a) different options for project delivery and the options for contract price; (b) the common matters covered in the general conditions of a major construction contract, including (but not limited to) practical… For more content click the Read More button below.
+The course introduces you to procurement methods and the practice of construction contract management. You will learn about: (a) different options for project delivery and the options for contract price; (b) the common matters covered in the general conditions of a major construction contract, including (but not limited to) practical completion, extension of time, liquidated damages, latent conditions, delay costs, bonus and variation clauses, insurances; (c) the relevance of legal concepts, including unjust enrichment, frustration, waiver, estoppel, frustration and repudiation to contract administration; (d) alternative dispute resolution methods; (e) the purpose and application of the Security of Payments legislation for construction; and (f) the relevance of the Australian Consumer law.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0023
+抓取时间: 2025-10-14 18:31:46
+================================================================================
+
+Handbook - Construction Cost and Value Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Cost and Value Management page
+bookmark_border
+Construction Cost and Value Management
+CONS0023
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Cost and Value Management covers the forecasting, analysing, planning control and accounting of construction costs and the practice of value management in the construction industry. You will be introduced to construction cost information, databases practices, including total cost control and value management for construction projects.
+Construction Cost and Value Management covers the forecasting, analysing, planning control and accounting of construction costs and the practice of value management in the construction industry. You will be introduced to construction cost information, databases practices, including total cost control and value management for construction projects.
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0025
+抓取时间: 2025-10-14 18:34:51
+================================================================================
+
+Handbook - Infrastructure Planning, Procurement and Finance
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Infrastructure Planning, Procurement and Finance page
+bookmark_border
+Infrastructure Planning, Procurement and Finance
+CONS0025
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Infrastructure Planning, Procurement and Finance covers domestic and international infrastructure markets and challenges; understanding the transformative role of new infrastructure design and delivery to growth, urban consolidation and renewal; the role of government in infrastructure planning and provision; project service definition; business case/ feasibility; financing structures; procurement options and processes;… For more content click the Read More button below.
+Infrastructure Planning, Procurement and Finance covers domestic and international infrastructure markets and challenges; understanding the transformative role of new infrastructure design and delivery to growth, urban consolidation and renewal; the role of government in infrastructure planning and provision; project service definition; business case/ feasibility; financing structures; procurement options and processes; tendering processes; public sector comparator and other ways of assessing value; delivery; commercial principles; risk management and; contract management. Increasing Australia's global competitiveness will depend critically on the efficient procurement, finance, delivery and management of effective and high quality social and economic infrastructure. Experts from industry, government and academia will work with you to critically explore best practice from around the world in social and economic infrastructure planning, procurement and finance.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0007
+抓取时间: 2025-10-14 21:24:34
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0013
+抓取时间: 2025-10-14 22:49:34
+================================================================================
+
+Handbook - Construction Management Theory and Practice
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Management Theory and Practice page
+bookmark_border
+Construction Management Theory and Practice
+CONS0013
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+In this course, you will create a Construction Project Management Plan (CPMP) for a large-scale construction project. In the process you will refine your practical skills in planning, executing, monitoring, and controlling complex projects. You will learn how to incorporate various sub-plans, including scope, schedule, cost, risk, quality, health, safety,… For more content click the Read More button below.
+In this course, you will create a Construction Project Management Plan (CPMP) for a large-scale construction project. In the process you will refine your practical skills in planning, executing, monitoring, and controlling complex projects. You will learn how to incorporate various sub-plans, including scope, schedule, cost, risk, quality, health, safety, security, environmental, sustainability, procurement, stakeholder, communication, and change management plans into the larger CPMP.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0005
+抓取时间: 2025-10-14 22:50:48
+================================================================================
+
+Handbook - Construction Informatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Informatics page
+bookmark_border
+Construction Informatics
+CONS0005
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Informatics introduces and applies Information Communication Technologies (ICT), Building Information Modelling (BIM) and Geographic Information Systems (GIS) in the construction management discipline. You will gain knowledge and skills essential for successful adoption of ICT, BIM and GIS in construction planning, construction cost management, design coordination and modelling as well… For more content click the Read More button below.
+Construction Informatics introduces and applies Information Communication Technologies (ICT), Building Information Modelling (BIM) and Geographic Information Systems (GIS) in the construction management discipline. You will gain knowledge and skills essential for successful adoption of ICT, BIM and GIS in construction planning, construction cost management, design coordination and modelling as well as infrastructure project planning and management.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+020199 Computer Science not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0002
+抓取时间: 2025-10-14 23:32:37
+================================================================================
+
+Handbook - Management of Construction Organisations
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Management of Construction Organisations page
+bookmark_border
+Management of Construction Organisations
+CONS0002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+Management of Construction Organisations covers a framework for studying the principles of management in organisations and their application in practice, particularly in the context of construction organisations. Management is the process of planning, organising, leading, and controlling the work of organisational members and the use of available resources to achieve… For more content click the Read More button below.
+Management of Construction Organisations covers a framework for studying the principles of management in organisations and their application in practice, particularly in the context of construction organisations. Management is the process of planning, organising, leading, and controlling the work of organisational members and the use of available resources to achieve specific goals effectively and efficiently. In this course, you will explore how organisations are structured appropriately to the needs of the market, how leadership provides organisational vision and overall direction and how managers play a role in utilising an organisation’s resources (people, processes, systems, and tools) for success. In addition, you will learn about contemporary issues relating to the management of the construction industry, such as sustainability, construction defects, professional ethics, and Construction 4.0.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+CONS0007
+CONS0007 - Principles and Practice of Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080303 Human Resource Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0016
+抓取时间: 2025-10-14 23:32:41
+================================================================================
+
+Handbook - Construction Risk Management and Business Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Risk Management and Business Analytics page
+bookmark_border
+Construction Risk Management and Business Analytics
+CONS0016
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Risk Management and Business Analytics explores concepts, key elements and applications of risk management and data-driven risk assessment. The course investigates standards, best industry practices and business analytics and their application to risk management in real-world situations in engineering and construction projects. Project risk management is an iterative… For more content click the Read More button below.
+Construction Risk Management and Business Analytics explores concepts, key elements and applications of risk management and data-driven risk assessment. The course investigates standards, best industry practices and business analytics and their application to risk management in real-world situations in engineering and construction projects.
+Project risk management is an iterative process and assists organisations in setting strategy, achieving objectives and informing decision-making during the project lifecycle. The course focuses on commercial risks in delivering complex construction projects. You will learn about key risk categories such as work health and safety, environment, quality and other common risks which occur throughout the project lifecycle. You will also learn how to use industry risk assessment tools and business analytics to achieve smarter engineering and construction risk reduction decisions.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040307 Building Construction Economics
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0009
+抓取时间: 2025-10-14 23:32:46
+================================================================================
+
+Handbook - Construction Planning and Control
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Planning and Control page
+bookmark_border
+Construction Planning and Control
+CONS0009
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Planning and Control covers the time aspects of project management in the context of available resources and budget. Building upon basic project planning tools, including Bar Chart and Critical Path Method, this course teaches you a range of high-level construction planning and control techniques, as well as project control… For more content click the Read More button below.
+Construction Planning and Control covers the time aspects of project management in the context of available resources and budget. Building upon basic project planning tools, including Bar Chart and Critical Path Method, this course teaches you a range of high-level construction planning and control techniques, as well as project control and risk estimation. The course requires you to create construction schedule plans for a complex construction project and produce a set of comprehensive planning documents using a similar approach used in industry practice.
+Read More
+about Overview
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0010
+抓取时间: 2025-10-14 23:32:51
+================================================================================
+
+Handbook - Construction Contract Administration
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Contract Administration page
+bookmark_border
+Construction Contract Administration
+CONS0010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course introduces you to procurement methods and the practice of construction contract management. You will learn about: (a) different options for project delivery and the options for contract price; (b) the common matters covered in the general conditions of a major construction contract, including (but not limited to) practical… For more content click the Read More button below.
+The course introduces you to procurement methods and the practice of construction contract management. You will learn about: (a) different options for project delivery and the options for contract price; (b) the common matters covered in the general conditions of a major construction contract, including (but not limited to) practical completion, extension of time, liquidated damages, latent conditions, delay costs, bonus and variation clauses, insurances; (c) the relevance of legal concepts, including unjust enrichment, frustration, waiver, estoppel, frustration and repudiation to contract administration; (d) alternative dispute resolution methods; (e) the purpose and application of the Security of Payments legislation for construction; and (f) the relevance of the Australian Consumer law.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0023
+抓取时间: 2025-10-14 23:32:55
+================================================================================
+
+Handbook - Construction Cost and Value Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Construction Cost and Value Management page
+bookmark_border
+Construction Cost and Value Management
+CONS0023
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Construction Cost and Value Management covers the forecasting, analysing, planning control and accounting of construction costs and the practice of value management in the construction industry. You will be introduced to construction cost information, databases practices, including total cost control and value management for construction projects.
+Construction Cost and Value Management covers the forecasting, analysing, planning control and accounting of construction costs and the practice of value management in the construction industry. You will be introduced to construction cost information, databases practices, including total cost control and value management for construction projects.
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0025
+抓取时间: 2025-10-14 23:33:43
+================================================================================
+
+Handbook - Infrastructure Planning, Procurement and Finance
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Infrastructure Planning, Procurement and Finance page
+bookmark_border
+Infrastructure Planning, Procurement and Finance
+CONS0025
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Infrastructure Planning, Procurement and Finance covers domestic and international infrastructure markets and challenges; understanding the transformative role of new infrastructure design and delivery to growth, urban consolidation and renewal; the role of government in infrastructure planning and provision; project service definition; business case/ feasibility; financing structures; procurement options and processes;… For more content click the Read More button below.
+Infrastructure Planning, Procurement and Finance covers domestic and international infrastructure markets and challenges; understanding the transformative role of new infrastructure design and delivery to growth, urban consolidation and renewal; the role of government in infrastructure planning and provision; project service definition; business case/ feasibility; financing structures; procurement options and processes; tendering processes; public sector comparator and other ways of assessing value; delivery; commercial principles; risk management and; contract management. Increasing Australia's global competitiveness will depend critically on the efficient procurement, finance, delivery and management of effective and high quality social and economic infrastructure. Experts from industry, government and academia will work with you to critically explore best practice from around the world in social and economic infrastructure planning, procurement and finance.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Arts, Design and Architecture
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Built Environment
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+040303 Building Construction Management
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/CONS0007
+抓取时间: 2025-10-14 23:52:12
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+

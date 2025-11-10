@@ -1,0 +1,3255 @@
+MANF - MANF (MANF)
+================================================================================
+总课程数: 40
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF6860
+抓取时间: 2025-10-14 05:36:08
+================================================================================
+
+Handbook - Strategic Manufacturing Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Strategic Manufacturing Management page
+bookmark_border
+Strategic Manufacturing Management
+MANF6860
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by… For more content click the Read More button below.
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by introducing students to the key concepts of global supply chain and logistics management. Accordingly, the course introduces and utilizes key issues such as risk pooling and inventory placement, international capacity planning, global manufacturing, integrated planning and collaboration, lean production systems, managerial accounting system in manufacturing applications, financial strategy and information sharing in a network consisting of multi- suppliers, manufacturers, distributors, and customers. Several of these factors are evaluated so that the overall performance of the chain is optimised.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF3510
+抓取时间: 2025-10-14 05:36:17
+================================================================================
+
+Handbook - Process Technology and Automation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Process Technology and Automation page
+bookmark_border
+Process Technology and Automation
+MANF3510
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Key factors for success in modern manufacturing include quality, productivity, efficiency, flexibility, agility, and customer satisfaction all while maintaining control over cost. Depending on the characteristics of the product and its market, an appropriate manufacturing process needs to be designed. This course is closely aligned with the characteristics and requirements… For more content click the Read More button below.
+Key factors for success in modern manufacturing include quality, productivity, efficiency, flexibility, agility, and customer satisfaction all while maintaining control over cost. Depending on the characteristics of the product and its market, an appropriate manufacturing process needs to be designed. This course is closely aligned with the characteristics and requirements of small to medium scale manufacturing, entrepreneurial start-ups and prototyping.
+MANF3510 builds on knowledge gained in MMAN1130(2130) Design and Manufacturing and DESN2000 Engineering Design, where the aim is to develop a design or prototype into a product that can be successfully manufactured. MANF3510 takes this concept to the next stage through teaching you how to design a manufacturing process by specifying, selecting and integrating the basic building blocks of process technology and automation into a successful manufacturing process or machine. The course contains appropriate theory and also focuses on the required practical knowledge to be able to put this theory into practice.
+This course focuses on manufacturing technology as well as the main building blocks of industrial automation including materials handling technologies and actuation technologies such as pneumatics, electric motors, solenoids, switches, programmable logic controllers, CNC technology and industrial robotics. The aim of the course is to build understanding of the behaviour and specify the appropriate level of process technology and automation aligned with a specific product design.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN1130 or MMAN2130
+Exclusion Courses
+open_in_new
+Course
+MANF4500
+MANF4500 - Computers in Manufacturing 2
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5 hrs
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4430
+抓取时间: 2025-10-14 05:36:39
+================================================================================
+
+Handbook - Reliability and Maintenance Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reliability and Maintenance Engineering page
+bookmark_border
+Reliability and Maintenance Engineering
+MANF4430
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test… For more content click the Read More button below.
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test the performance of the processes in a manufacturing industry. It lays the foundations for testing products, components, machinery and processes. This is necessary for the development of quality products. This leads to the development of quality assurance methods for products as well as the development and understanding of the reliability of the processes on the shop-floor. This is necessary to maintain maximum up-time and return-on-assets for a manufacturing facility.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite MATH2089
+Equivalent Courses
+open_in_new
+Course
+GSOE9840
+GSOE9840 - Process Improvement and Maintenance Engineering
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9400
+抓取时间: 2025-10-14 05:37:09
+================================================================================
+
+Handbook - Industrial Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Industrial Management page
+bookmark_border
+Industrial Management
+MANF9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The purpose of this course is to provide an understanding of the theories and principles of modern management and encourage the course participants to have an appreciation of these principles in relation to their own experiences and selected managerial case studies. Issues involving ethics, sustainability, innovation and change, globalization and… For more content click the Read More button below.
+The purpose of this course is to provide an understanding of the theories and principles of modern management and encourage the course participants to have an appreciation of these principles in relation to their own experiences and selected managerial case studies. Issues involving ethics, sustainability, innovation and change, globalization and workforce diversity will be extensively dealt with in the course to enable the students to understand these principles.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4150
+抓取时间: 2025-10-14 05:37:18
+================================================================================
+
+Handbook - Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0 page
+bookmark_border
+Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+MANF4150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products,… For more content click the Read More button below.
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products, processes, and manufacturing systems in a concurrent manner in a dynamic market environment.
+This course offers an integrated approach to concurrent engineering principles and Industry 4.0 technologies, focusing on the collaborative design of products, processes, and manufacturing systems in the industry 4.0 context. Students will explore the interconnectivity of physical and digital elements within smart factories, leveraging advanced technologies to enhance productivity, product quality, and customisation while minimising environmental impact.
+Key topics include:
+Concurrent Engineering Principles
+: Understanding the simultaneous development of products and processes in a team-oriented environment. Emphasis on customer-focused design, Quality Function Deployment (QFD), Design for Manufacture (DFM), Design and Planning for Assembly (DFA), and Rapid Prototyping.
+Industry 4.0 Fundamentals
+: Introduction to the fourth industrial revolution, integrating cyber-physical systems with information and communication technologies. Topics include artificial intelligence, cloud computing, Big Data analytics, robotics, augmented reality, simulation, additive manufacturing, digital twins, and the Internet of Things (IoT).
+Smart Factory Technologies
+: Exploration of digitalisation in manufacturing, transforming traditional factories into intelligent, connected environments. Discussions on system architectures, data modelling, real-time simulation, optimisation methods, and cyber-security protocols for designing and deploying digital twins of manufacturing systems.
+Implementation and Management
+: Strategies for implementing concurrent engineering practices and Industry 4.0 technologies within organisational settings. Analysis of social impacts, opportunities, and risks associated with smart factories equipped with the Industrial Internet of Things (IIoT).
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030100 Manufacturing Engineering And Technology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4611
+抓取时间: 2025-10-14 05:37:27
+================================================================================
+
+Handbook - Process Modelling and Simulation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Process Modelling and Simulation page
+bookmark_border
+Process Modelling and Simulation
+MANF4611
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and… For more content click the Read More button below.
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and the architecture and layout of its design and implementation.  An important task for engineers is to model these systems so as to optimize the design in the first instance and to analyse and improve the ongoing performance of the system.  The objective thus is to create, what is called, a "Digital Twin" of the real system or process.  This is an invaluable tool for designing, operating and improving real systems and it is increasingly used as a cornerstone in Industry 4.0.  Few decisions are made directly without testing, experimenting and optimising strategic as well as design and operational alternatives and options.
+Manufacturing engineers routinely solve complex problems involving resource allocation, process and supply chain optimization, work and activity flow and balancing, machine capacity analysis and the planning of capital expenditure. Since simulation (particularly discrete event simulation) is increasingly used in industry, this course will place heavy emphasis on simulation and the statistical analysis of results. Simulation software used is Rockwell Arena ®.
+One of the important aims of the course is to develop the ability to analyse real world systems by understanding the nature of the underlying process, the ability to abstract its behaviour, and to select appropriate quantitative techniques for modelling this behaviour with the goal of improving it.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH2089
+Exclusion Courses
+open_in_new
+Course
+MANF3610
+MANF3610 - Manufacturing Operations
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9420
+抓取时间: 2025-10-14 05:37:31
+================================================================================
+
+Handbook - Operations and Supply Chain Management in Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Operations and Supply Chain Management in Engineering page
+bookmark_border
+Operations and Supply Chain Management in Engineering
+MANF9420
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+Design, control, operation and management of supply chain systems; supply chain strategies; supply chain drivers and metrics, network design in supply chain; global supply chain networks; demand forecasting and aggregate planning in supply chain, economies of scale in supply chain; managing uncertainty in supply chain; transportation in a supply chain;… For more content click the Read More button below.
+Design, control, operation and management of supply chain systems; supply chain strategies; supply chain drivers and metrics, network design in supply chain; global supply chain networks; demand forecasting and aggregate planning in supply chain, economies of scale in supply chain; managing uncertainty in supply chain; transportation in a supply chain; sourcing decision in a supply chain, procurement and outsourcing strategies, price and revenue management in supply chain; information technology in a supply chain; sustainability in supply chain.
+Read More
+about Overview
+Conditions for Enrolment
+None
+Equivalent Courses
+open_in_new
+Course
+MANF8420
+MANF8420 - Managing Manufacturing Operations
+Exclusion Courses
+open_in_new
+Course
+CVEN4104
+CVEN4104 - Sustainability in Construction
+open_in_new
+Course
+CVEN9730
+CVEN9730 - International Project Management
+Delivery
+Expand all
+Fully online -
+keyboard_arrow_down
+Delivery Mode
+Fully online
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9472
+抓取时间: 2025-10-14 05:37:57
+================================================================================
+
+Handbook - Production Planning and Control
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Production Planning and Control page
+bookmark_border
+Production Planning and Control
+MANF9472
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+This subject is primarily concerned with the efficient and effective management of materials flow through manufacturing organizations in such a way that wastage (particularly in the form of excess inventory) is reduced, materials throughput time is sped up, and customer requirements are met in a timely manner. This course enables… For more content click the Read More button below.
+This subject is primarily concerned with the efficient and effective management of materials flow through manufacturing organizations in such a way that wastage (particularly in the form of excess inventory) is reduced, materials throughput time is sped up, and customer requirements are met in a timely manner. This course enables you to investigate the basic issue related to Production Planning and Control, which is how much of what material items to produce (or order) at what specific times in order to satisfy customer demand in an optimal way. The main thrust of this subject is a study of the dynamics of how materials flow through a manufacturing organization, an evaluation of the various production planning and control techniques available to optimize this flow, and how effective production planning and control can contribute to a company’s competitive advantage.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+MANF8472
+MANF8472 - Production Planning and Control
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030703 Industrial Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4100
+抓取时间: 2025-10-14 05:38:02
+================================================================================
+
+Handbook - Design and Analysis of Product-Process Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Design and Analysis of Product-Process Systems page
+bookmark_border
+Design and Analysis of Product-Process Systems
+MANF4100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+The course "Design and Analysis of Product-Process Systems" focuses on the design and analysis of manufacturing processes. It covers the following topics: Process Design: An overview of the design of production processes, including flow analysis, process layout, and process improvement techniques. Linear Programming: The use of mathematical models to optimise… For more content click the Read More button below.
+The course "Design and Analysis of Product-Process Systems" focuses on the design and analysis of manufacturing processes. It covers the following topics:
+Process Design: An overview of the design of production processes, including flow analysis, process layout, and process improvement techniques.
+Linear Programming: The use of mathematical models to optimise production processes, with a focus on formulating and solving LP problems using computer software.
+Forecasting Demand: Techniques for forecasting future demand for products, including trend analysis and time series analysis.
+Production Line Balancing: The optimisation of production lines, including workstation design, task allocation, and cycle time analysis.
+Aggregate Planning and Production Scheduling: The planning of production over a medium-term horizon, including capacity planning and production scheduling under constraints.
+This course provides students with a comprehensive understanding of the design and analysis of manufacturing processes, with a focus on practical applications.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (DESN1000 OR DPST1071) AND (MMAN1130 OR MMAN2130)
+Equivalent Courses
+open_in_new
+Course
+MANF4300
+MANF4300 - Design of Manufacturing Facilities 2
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030703 Industrial Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF1130
+抓取时间: 2025-10-14 08:45:30
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4500
+抓取时间: 2025-10-14 08:45:39
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF3610
+抓取时间: 2025-10-14 08:46:04
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF8420
+抓取时间: 2025-10-14 08:46:13
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF8472
+抓取时间: 2025-10-14 08:46:21
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4300
+抓取时间: 2025-10-14 08:46:25
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF6860
+抓取时间: 2025-10-14 11:58:28
+================================================================================
+
+Handbook - Strategic Manufacturing Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Strategic Manufacturing Management page
+bookmark_border
+Strategic Manufacturing Management
+MANF6860
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by… For more content click the Read More button below.
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by introducing students to the key concepts of global supply chain and logistics management. Accordingly, the course introduces and utilizes key issues such as risk pooling and inventory placement, international capacity planning, global manufacturing, integrated planning and collaboration, lean production systems, managerial accounting system in manufacturing applications, financial strategy and information sharing in a network consisting of multi- suppliers, manufacturers, distributors, and customers. Several of these factors are evaluated so that the overall performance of the chain is optimised.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF4611
+抓取时间: 2025-10-14 12:01:05
+================================================================================
+
+Handbook - Process Modelling and Simulation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Process Modelling and Simulation page
+bookmark_border
+Process Modelling and Simulation
+MANF4611
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and… For more content click the Read More button below.
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and the architecture and layout of its design and implementation.  An important task for engineers is to model these systems so as to optimize the design in the first instance and to analyse and improve the ongoing performance of the system.  The objective thus is to create, what is called, a "Digital Twin" of the real system or process.  This is an invaluable tool for designing, operating and improving real systems and it is increasingly used as a cornerstone in Industry 4.0.  Few decisions are made directly without testing, experimenting and optimising strategic as well as design and operational alternatives and options.
+Manufacturing engineers routinely solve complex problems involving resource allocation, process and supply chain optimization, work and activity flow and balancing, machine capacity analysis and the planning of capital expenditure. Since simulation (particularly discrete event simulation) is increasingly used in industry, this course will place heavy emphasis on simulation and the statistical analysis of results. Simulation software used is Rockwell Arena ®.
+One of the important aims of the course is to develop the ability to analyse real world systems by understanding the nature of the underlying process, the ability to abstract its behaviour, and to select appropriate quantitative techniques for modelling this behaviour with the goal of improving it.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+MANF3610
+MANF3610 - Manufacturing Operations
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF4430
+抓取时间: 2025-10-14 12:03:53
+================================================================================
+
+Handbook - Reliability and Maintenance Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reliability and Maintenance Engineering page
+bookmark_border
+Reliability and Maintenance Engineering
+MANF4430
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test… For more content click the Read More button below.
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test the performance of the processes in a manufacturing industry. It lays the foundations for testing products, components, machinery and processes. This is necessary for the development of quality products. This leads to the development of quality assurance methods for products as well as the development and understanding of the reliability of the processes on the shop-floor. This is necessary to maintain maximum up-time and return-on-assets for a manufacturing facility.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+GSOE9840
+GSOE9840 - Process Improvement and Maintenance Engineering
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9543
+抓取时间: 2025-10-14 12:08:45
+================================================================================
+
+Handbook - Computer Aided Design / Computer Aided Manufacture
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computer Aided Design / Computer Aided Manufacture page
+bookmark_border
+Computer Aided Design / Computer Aided Manufacture
+MANF9543
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course teaches students the principles and applications of CAD/CAM in product and manufacturing design and is highly relevant to future trends in automation and manufacturing processes. It teaches the underlying theory of CAD/CAM, but most importantly teaches students the skills needed to design using CAD/CAM. The School operates a… For more content click the Read More button below.
+This course teaches students the principles and applications of CAD/CAM in product and manufacturing design and is highly relevant to future trends in automation and manufacturing processes. It teaches the underlying theory of CAD/CAM, but most importantly teaches students the skills needed to design using CAD/CAM. The School operates a number of design platforms, most notably SolidWorks and Autodesk Fusion 360 software. The course teaches the essential steps that one takes to develop a product from concept to manufacture starting with CAD, and progressing to simulation, using CAM and CAE software support.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF4150
+抓取时间: 2025-10-14 12:08:49
+================================================================================
+
+Handbook - Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0 page
+bookmark_border
+Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+MANF4150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products,… For more content click the Read More button below.
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products, processes, and manufacturing systems in a concurrent manner in a dynamic market environment.
+This course offers an integrated approach to concurrent engineering principles and Industry 4.0 technologies, focusing on the collaborative design of products, processes, and manufacturing systems in the industry 4.0 context. Students will explore the interconnectivity of physical and digital elements within smart factories, leveraging advanced technologies to enhance productivity, product quality, and customisation while minimising environmental impact.
+Key topics include:
+Concurrent Engineering Principles
+: Understanding the simultaneous development of products and processes in a team-oriented environment. Emphasis on customer-focused design, Quality Function Deployment (QFD), Design for Manufacture (DFM), Design and Planning for Assembly (DFA), and Rapid Prototyping.
+Industry 4.0 Fundamentals
+: Introduction to the fourth industrial revolution, integrating cyber-physical systems with information and communication technologies. Topics include artificial intelligence, cloud computing, Big Data analytics, robotics, augmented reality, simulation, additive manufacturing, digital twins, and the Internet of Things (IoT).
+Smart Factory Technologies
+: Exploration of digitalisation in manufacturing, transforming traditional factories into intelligent, connected environments. Discussions on system architectures, data modelling, real-time simulation, optimisation methods, and cyber-security protocols for designing and deploying digital twins of manufacturing systems.
+Implementation and Management
+: Strategies for implementing concurrent engineering practices and Industry 4.0 technologies within organisational settings. Analysis of social impacts, opportunities, and risks associated with smart factories equipped with the Industrial Internet of Things (IIoT).
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030100 Manufacturing Engineering And Technology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9400
+抓取时间: 2025-10-14 13:42:19
+================================================================================
+
+Handbook - Industrial Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Industrial Management page
+bookmark_border
+Industrial Management
+MANF9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The purpose of this course is to provide an understanding of the theories and principles of modern management and encourage the course participants to have an appreciation of these principles in relation to their own experiences and selected managerial case studies. Issues involving ethics, sustainability, innovation and change, globalization and… For more content click the Read More button below.
+The purpose of this course is to provide an understanding of the theories and principles of modern management and encourage the course participants to have an appreciation of these principles in relation to their own experiences and selected managerial case studies. Issues involving ethics, sustainability, innovation and change, globalization and workforce diversity will be extensively dealt with in the course to enable the students to understand these principles.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9420
+抓取时间: 2025-10-14 13:42:32
+================================================================================
+
+Handbook - Operations and Supply Chain Management in Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Operations and Supply Chain Management in Engineering page
+bookmark_border
+Operations and Supply Chain Management in Engineering
+MANF9420
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+Design, control, operation and management of supply chain systems; supply chain strategies; supply chain drivers and metrics, network design in supply chain; global supply chain networks; demand forecasting and aggregate planning in supply chain, economies of scale in supply chain; managing uncertainty in supply chain; transportation in a supply chain;… For more content click the Read More button below.
+Design, control, operation and management of supply chain systems; supply chain strategies; supply chain drivers and metrics, network design in supply chain; global supply chain networks; demand forecasting and aggregate planning in supply chain, economies of scale in supply chain; managing uncertainty in supply chain; transportation in a supply chain; sourcing decision in a supply chain, procurement and outsourcing strategies, price and revenue management in supply chain; information technology in a supply chain; sustainability in supply chain.
+Read More
+about Overview
+Conditions for Enrolment
+None
+Equivalent Courses
+open_in_new
+Course
+MANF8420
+MANF8420 - Managing Manufacturing Operations
+Exclusion Courses
+open_in_new
+Course
+CVEN4104
+CVEN4104 - Sustainability in Construction
+open_in_new
+Course
+CVEN9730
+CVEN9730 - International Project Management
+Delivery
+Expand all
+Fully online -
+keyboard_arrow_down
+Delivery Mode
+Fully online
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #23
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF6860
+抓取时间: 2025-10-14 13:42:41
+================================================================================
+
+Handbook - Strategic Manufacturing Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Strategic Manufacturing Management page
+bookmark_border
+Strategic Manufacturing Management
+MANF6860
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by… For more content click the Read More button below.
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by introducing students to the key concepts of global supply chain and logistics management. Accordingly, the course introduces and utilizes key issues such as risk pooling and inventory placement, international capacity planning, global manufacturing, integrated planning and collaboration, lean production systems, managerial accounting system in manufacturing applications, financial strategy and information sharing in a network consisting of multi- suppliers, manufacturers, distributors, and customers. Several of these factors are evaluated so that the overall performance of the chain is optimised.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #24
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4100
+抓取时间: 2025-10-14 13:43:20
+================================================================================
+
+Handbook - Design and Analysis of Product-Process Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Design and Analysis of Product-Process Systems page
+bookmark_border
+Design and Analysis of Product-Process Systems
+MANF4100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+The course "Design and Analysis of Product-Process Systems" focuses on the design and analysis of manufacturing processes. It covers the following topics: Process Design: An overview of the design of production processes, including flow analysis, process layout, and process improvement techniques. Linear Programming: The use of mathematical models to optimise… For more content click the Read More button below.
+The course "Design and Analysis of Product-Process Systems" focuses on the design and analysis of manufacturing processes. It covers the following topics:
+Process Design: An overview of the design of production processes, including flow analysis, process layout, and process improvement techniques.
+Linear Programming: The use of mathematical models to optimise production processes, with a focus on formulating and solving LP problems using computer software.
+Forecasting Demand: Techniques for forecasting future demand for products, including trend analysis and time series analysis.
+Production Line Balancing: The optimisation of production lines, including workstation design, task allocation, and cycle time analysis.
+Aggregate Planning and Production Scheduling: The planning of production over a medium-term horizon, including capacity planning and production scheduling under constraints.
+This course provides students with a comprehensive understanding of the design and analysis of manufacturing processes, with a focus on practical applications.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (DESN1000 OR DPST1071) AND (MMAN1130 OR MMAN2130)
+Equivalent Courses
+open_in_new
+Course
+MANF4300
+MANF4300 - Design of Manufacturing Facilities 2
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030703 Industrial Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #25
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF3510
+抓取时间: 2025-10-14 13:43:24
+================================================================================
+
+Handbook - Process Technology and Automation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Process Technology and Automation page
+bookmark_border
+Process Technology and Automation
+MANF3510
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Key factors for success in modern manufacturing include quality, productivity, efficiency, flexibility, agility, and customer satisfaction all while maintaining control over cost. Depending on the characteristics of the product and its market, an appropriate manufacturing process needs to be designed. This course is closely aligned with the characteristics and requirements… For more content click the Read More button below.
+Key factors for success in modern manufacturing include quality, productivity, efficiency, flexibility, agility, and customer satisfaction all while maintaining control over cost. Depending on the characteristics of the product and its market, an appropriate manufacturing process needs to be designed. This course is closely aligned with the characteristics and requirements of small to medium scale manufacturing, entrepreneurial start-ups and prototyping.
+MANF3510 builds on knowledge gained in MMAN1130(2130) Design and Manufacturing and DESN2000 Engineering Design, where the aim is to develop a design or prototype into a product that can be successfully manufactured. MANF3510 takes this concept to the next stage through teaching you how to design a manufacturing process by specifying, selecting and integrating the basic building blocks of process technology and automation into a successful manufacturing process or machine. The course contains appropriate theory and also focuses on the required practical knowledge to be able to put this theory into practice.
+This course focuses on manufacturing technology as well as the main building blocks of industrial automation including materials handling technologies and actuation technologies such as pneumatics, electric motors, solenoids, switches, programmable logic controllers, CNC technology and industrial robotics. The aim of the course is to build understanding of the behaviour and specify the appropriate level of process technology and automation aligned with a specific product design.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN1130 or MMAN2130
+Exclusion Courses
+open_in_new
+Course
+MANF4500
+MANF4500 - Computers in Manufacturing 2
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5 hrs
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #26
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9472
+抓取时间: 2025-10-14 13:43:51
+================================================================================
+
+Handbook - Production Planning and Control
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Production Planning and Control page
+bookmark_border
+Production Planning and Control
+MANF9472
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+This subject is primarily concerned with the efficient and effective management of materials flow through manufacturing organizations in such a way that wastage (particularly in the form of excess inventory) is reduced, materials throughput time is sped up, and customer requirements are met in a timely manner. This course enables… For more content click the Read More button below.
+This subject is primarily concerned with the efficient and effective management of materials flow through manufacturing organizations in such a way that wastage (particularly in the form of excess inventory) is reduced, materials throughput time is sped up, and customer requirements are met in a timely manner. This course enables you to investigate the basic issue related to Production Planning and Control, which is how much of what material items to produce (or order) at what specific times in order to satisfy customer demand in an optimal way. The main thrust of this subject is a study of the dynamics of how materials flow through a manufacturing organization, an evaluation of the various production planning and control techniques available to optimize this flow, and how effective production planning and control can contribute to a company’s competitive advantage.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+MANF8472
+MANF8472 - Production Planning and Control
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030703 Industrial Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #27
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4150
+抓取时间: 2025-10-14 13:43:55
+================================================================================
+
+Handbook - Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0 page
+bookmark_border
+Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+MANF4150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products,… For more content click the Read More button below.
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products, processes, and manufacturing systems in a concurrent manner in a dynamic market environment.
+This course offers an integrated approach to concurrent engineering principles and Industry 4.0 technologies, focusing on the collaborative design of products, processes, and manufacturing systems in the industry 4.0 context. Students will explore the interconnectivity of physical and digital elements within smart factories, leveraging advanced technologies to enhance productivity, product quality, and customisation while minimising environmental impact.
+Key topics include:
+Concurrent Engineering Principles
+: Understanding the simultaneous development of products and processes in a team-oriented environment. Emphasis on customer-focused design, Quality Function Deployment (QFD), Design for Manufacture (DFM), Design and Planning for Assembly (DFA), and Rapid Prototyping.
+Industry 4.0 Fundamentals
+: Introduction to the fourth industrial revolution, integrating cyber-physical systems with information and communication technologies. Topics include artificial intelligence, cloud computing, Big Data analytics, robotics, augmented reality, simulation, additive manufacturing, digital twins, and the Internet of Things (IoT).
+Smart Factory Technologies
+: Exploration of digitalisation in manufacturing, transforming traditional factories into intelligent, connected environments. Discussions on system architectures, data modelling, real-time simulation, optimisation methods, and cyber-security protocols for designing and deploying digital twins of manufacturing systems.
+Implementation and Management
+: Strategies for implementing concurrent engineering practices and Industry 4.0 technologies within organisational settings. Analysis of social impacts, opportunities, and risks associated with smart factories equipped with the Industrial Internet of Things (IIoT).
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030100 Manufacturing Engineering And Technology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #28
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4430
+抓取时间: 2025-10-14 13:43:59
+================================================================================
+
+Handbook - Reliability and Maintenance Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reliability and Maintenance Engineering page
+bookmark_border
+Reliability and Maintenance Engineering
+MANF4430
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test… For more content click the Read More button below.
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test the performance of the processes in a manufacturing industry. It lays the foundations for testing products, components, machinery and processes. This is necessary for the development of quality products. This leads to the development of quality assurance methods for products as well as the development and understanding of the reliability of the processes on the shop-floor. This is necessary to maintain maximum up-time and return-on-assets for a manufacturing facility.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite MATH2089
+Equivalent Courses
+open_in_new
+Course
+GSOE9840
+GSOE9840 - Process Improvement and Maintenance Engineering
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #29
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4611
+抓取时间: 2025-10-14 13:44:34
+================================================================================
+
+Handbook - Process Modelling and Simulation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Process Modelling and Simulation page
+bookmark_border
+Process Modelling and Simulation
+MANF4611
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and… For more content click the Read More button below.
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and the architecture and layout of its design and implementation.  An important task for engineers is to model these systems so as to optimize the design in the first instance and to analyse and improve the ongoing performance of the system.  The objective thus is to create, what is called, a "Digital Twin" of the real system or process.  This is an invaluable tool for designing, operating and improving real systems and it is increasingly used as a cornerstone in Industry 4.0.  Few decisions are made directly without testing, experimenting and optimising strategic as well as design and operational alternatives and options.
+Manufacturing engineers routinely solve complex problems involving resource allocation, process and supply chain optimization, work and activity flow and balancing, machine capacity analysis and the planning of capital expenditure. Since simulation (particularly discrete event simulation) is increasingly used in industry, this course will place heavy emphasis on simulation and the statistical analysis of results. Simulation software used is Rockwell Arena ®.
+One of the important aims of the course is to develop the ability to analyse real world systems by understanding the nature of the underlying process, the ability to abstract its behaviour, and to select appropriate quantitative techniques for modelling this behaviour with the goal of improving it.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH2089
+Exclusion Courses
+open_in_new
+Course
+MANF3610
+MANF3610 - Manufacturing Operations
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #30
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF8420
+抓取时间: 2025-10-14 17:46:16
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #31
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4300
+抓取时间: 2025-10-14 17:46:50
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #32
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF4500
+抓取时间: 2025-10-14 17:46:55
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #33
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF8472
+抓取时间: 2025-10-14 17:47:12
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #34
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF1130
+抓取时间: 2025-10-14 17:47:21
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #35
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MANF3610
+抓取时间: 2025-10-14 17:47:34
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #36
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF4611
+抓取时间: 2025-10-14 20:49:58
+================================================================================
+
+Handbook - Process Modelling and Simulation
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Process Modelling and Simulation page
+bookmark_border
+Process Modelling and Simulation
+MANF4611
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and… For more content click the Read More button below.
+The design of complex systems, including manufacturing systems, factories, supply chains and business processes requires in-depth understanding of the nature of the system itself, the environment and context in which it operates as well as the behaviour, performance and capability of the resources and building blocks of this system and the architecture and layout of its design and implementation.  An important task for engineers is to model these systems so as to optimize the design in the first instance and to analyse and improve the ongoing performance of the system.  The objective thus is to create, what is called, a "Digital Twin" of the real system or process.  This is an invaluable tool for designing, operating and improving real systems and it is increasingly used as a cornerstone in Industry 4.0.  Few decisions are made directly without testing, experimenting and optimising strategic as well as design and operational alternatives and options.
+Manufacturing engineers routinely solve complex problems involving resource allocation, process and supply chain optimization, work and activity flow and balancing, machine capacity analysis and the planning of capital expenditure. Since simulation (particularly discrete event simulation) is increasingly used in industry, this course will place heavy emphasis on simulation and the statistical analysis of results. Simulation software used is Rockwell Arena ®.
+One of the important aims of the course is to develop the ability to analyse real world systems by understanding the nature of the underlying process, the ability to abstract its behaviour, and to select appropriate quantitative techniques for modelling this behaviour with the goal of improving it.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+MANF3610
+MANF3610 - Manufacturing Operations
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #37
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF4430
+抓取时间: 2025-10-14 20:50:11
+================================================================================
+
+Handbook - Reliability and Maintenance Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reliability and Maintenance Engineering page
+bookmark_border
+Reliability and Maintenance Engineering
+MANF4430
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test… For more content click the Read More button below.
+The course will introduce statistics, mathematics and associated techniques for analyzing an industrial process for the purpose of maintaining and improving it. Major disciplines covered include data collection, data analysis including statistical process control, 6-sigma analysis and decision-making. The course focuses on developing experimental techniques using statistical methods to test the performance of the processes in a manufacturing industry. It lays the foundations for testing products, components, machinery and processes. This is necessary for the development of quality products. This leads to the development of quality assurance methods for products as well as the development and understanding of the reliability of the processes on the shop-floor. This is necessary to maintain maximum up-time and return-on-assets for a manufacturing facility.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+GSOE9840
+GSOE9840 - Process Improvement and Maintenance Engineering
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #38
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF9543
+抓取时间: 2025-10-14 20:59:27
+================================================================================
+
+Handbook - Computer Aided Design / Computer Aided Manufacture
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computer Aided Design / Computer Aided Manufacture page
+bookmark_border
+Computer Aided Design / Computer Aided Manufacture
+MANF9543
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course teaches students the principles and applications of CAD/CAM in product and manufacturing design and is highly relevant to future trends in automation and manufacturing processes. It teaches the underlying theory of CAD/CAM, but most importantly teaches students the skills needed to design using CAD/CAM. The School operates a… For more content click the Read More button below.
+This course teaches students the principles and applications of CAD/CAM in product and manufacturing design and is highly relevant to future trends in automation and manufacturing processes. It teaches the underlying theory of CAD/CAM, but most importantly teaches students the skills needed to design using CAD/CAM. The School operates a number of design platforms, most notably SolidWorks and Autodesk Fusion 360 software. The course teaches the essential steps that one takes to develop a product from concept to manufacture starting with CAD, and progressing to simulation, using CAM and CAE software support.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #39
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF6860
+抓取时间: 2025-10-14 21:02:37
+================================================================================
+
+Handbook - Strategic Manufacturing Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Strategic Manufacturing Management page
+bookmark_border
+Strategic Manufacturing Management
+MANF6860
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by… For more content click the Read More button below.
+This course focuses on the links between both manufacturing strategies as well as operational performance and effective supply chain strategies for companies that operate globally with emphasis on how to plan and integrate supply chain components into a coordinated system. It covers thoroughly the fundamentals of strategic manufacturing management by introducing students to the key concepts of global supply chain and logistics management. Accordingly, the course introduces and utilizes key issues such as risk pooling and inventory placement, international capacity planning, global manufacturing, integrated planning and collaboration, lean production systems, managerial accounting system in manufacturing applications, financial strategy and information sharing in a network consisting of multi- suppliers, manufacturers, distributors, and customers. Several of these factors are evaluated so that the overall performance of the chain is optimised.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #40
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MANF4150
+抓取时间: 2025-10-14 21:05:23
+================================================================================
+
+Handbook - Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0 page
+bookmark_border
+Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0
+MANF4150
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products,… For more content click the Read More button below.
+Industry 4.0 reflects the ongoing fourth industrial revolution and is one of the most active research and industry topics. In the context of Industry 4.0, the digitalisation of factory and production elements transforms today’s factories into smart ones. Concurrent Engineering is also a well-known approach to the design of products, processes, and manufacturing systems in a concurrent manner in a dynamic market environment.
+This course offers an integrated approach to concurrent engineering principles and Industry 4.0 technologies, focusing on the collaborative design of products, processes, and manufacturing systems in the industry 4.0 context. Students will explore the interconnectivity of physical and digital elements within smart factories, leveraging advanced technologies to enhance productivity, product quality, and customisation while minimising environmental impact.
+Key topics include:
+Concurrent Engineering Principles
+: Understanding the simultaneous development of products and processes in a team-oriented environment. Emphasis on customer-focused design, Quality Function Deployment (QFD), Design for Manufacture (DFM), Design and Planning for Assembly (DFA), and Rapid Prototyping.
+Industry 4.0 Fundamentals
+: Introduction to the fourth industrial revolution, integrating cyber-physical systems with information and communication technologies. Topics include artificial intelligence, cloud computing, Big Data analytics, robotics, augmented reality, simulation, additive manufacturing, digital twins, and the Internet of Things (IoT).
+Smart Factory Technologies
+: Exploration of digitalisation in manufacturing, transforming traditional factories into intelligent, connected environments. Discussions on system architectures, data modelling, real-time simulation, optimisation methods, and cyber-security protocols for designing and deploying digital twins of manufacturing systems.
+Implementation and Management
+: Strategies for implementing concurrent engineering practices and Industry 4.0 technologies within organisational settings. Analysis of social impacts, opportunities, and risks associated with smart factories equipped with the Industrial Internet of Things (IIoT).
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030100 Manufacturing Engineering And Technology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

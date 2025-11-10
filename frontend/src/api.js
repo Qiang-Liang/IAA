@@ -214,6 +214,51 @@ export const getProgramUploadLog = async () => {
   return result.log_list?.program_log || [];
 };
 
+// upload PDF file for course materials
+export const uploadCoursePDF = async (file, subjectCode) => {
+  const token = localStorage.getItem("token");
+
+  const formData = new FormData();
+  formData.append("file", file);
+  formData.append("subject_code", subjectCode);
+
+  const res = await fetch(`${API_BASE}/course_pdf_upload`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+    body: formData,
+  });
+
+  const result = await res.json();
+
+  if (!res.ok) {
+    throw new Error(result.msg || result.error || "PDF upload failed");
+  }
+
+  return result;
+};
+
+// get PDF upload log
+export const getPDFUploadLog = async () => {
+  const token = localStorage.getItem("token");
+
+  const res = await fetch(`${API_BASE}/course_pdf_upload`, {
+    method: "GET",
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
+
+  const result = await res.json();
+
+  if (!res.ok) {
+    throw new Error(result.msg || "Failed to fetch PDF upload log");
+  }
+
+  return result.log_list?.pdf_log || [];
+};
+
 
 // get all program
 export const getProgramList = async () => {

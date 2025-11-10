@@ -1,0 +1,2361 @@
+HDAT - HDAT (HDAT)
+================================================================================
+总课程数: 22
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9800
+抓取时间: 2025-10-14 11:39:58
+================================================================================
+
+Handbook - Visualisation and Communication of Health Data
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Visualisation and Communication of Health Data page
+bookmark_border
+Visualisation and Communication of Health Data
+HDAT9800
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Health Data Scientists need to present information to audiences across a range of backgrounds and spanning a spectrum from non-practitioners of a discipline to highly informed and expert audiences. Effective communication across different media types is essential. Appropriate data visualisation techniques can greatly enhance communication and increase the effectiveness… For more content click the Read More button below.
+Health Data Scientists need to present information to audiences across a range of backgrounds and spanning a spectrum from non-practitioners of a discipline to highly informed and expert audiences. Effective communication across different media types is essential. Appropriate data visualisation techniques can greatly enhance communication and increase the effectiveness of communication. Increasingly the scientific community has become aware of problems regarding lack of transparency and reproducibility.
+This course takes a toolbox approach to creating appropriate, reproducible, and transparent analyses and visualisations. The R software ecosystems is used primarily but the course also covers the use of Python and other software platforms for visualisation and communication. The course presents useful best-practice data science analysis and visualisation techniques with a focus on different types of data visualisations.
+Theory aspects of the course cover basic understanding of how people process information, and effective communication of technical and quantitative information to different types of audience, including people with perceptual disabilities.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3 hours
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9800
+抓取时间: 2025-10-14 15:30:02
+================================================================================
+
+Handbook - Visualisation and Communication of Health Data
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Visualisation and Communication of Health Data page
+bookmark_border
+Visualisation and Communication of Health Data
+HDAT9800
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Health Data Scientists need to present information to audiences across a range of backgrounds and spanning a spectrum from non-practitioners of a discipline to highly informed and expert audiences. Effective communication across different media types is essential. Appropriate data visualisation techniques can greatly enhance communication and increase the effectiveness… For more content click the Read More button below.
+Health Data Scientists need to present information to audiences across a range of backgrounds and spanning a spectrum from non-practitioners of a discipline to highly informed and expert audiences. Effective communication across different media types is essential. Appropriate data visualisation techniques can greatly enhance communication and increase the effectiveness of communication. Increasingly the scientific community has become aware of problems regarding lack of transparency and reproducibility.
+This course takes a toolbox approach to creating appropriate, reproducible, and transparent analyses and visualisations. The R software ecosystems is used primarily but the course also covers the use of Python and other software platforms for visualisation and communication. The course presents useful best-practice data science analysis and visualisation techniques with a focus on different types of data visualisations.
+Theory aspects of the course cover basic understanding of how people process information, and effective communication of technical and quantitative information to different types of audience, including people with perceptual disabilities.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3 hours
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9400
+抓取时间: 2025-10-14 15:53:55
+================================================================================
+
+Handbook - Management and Curation of Health Data
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Management and Curation of Health Data page
+bookmark_border
+Management and Curation of Health Data
+HDAT9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for… For more content click the Read More button below.
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for analysis and research purposes, including data from linkage projects. Data wrangling skills will focus on the key areas of data security, data exploration, documentation of data (for example data dictionaries) and data management, with the ultimate aim of creating analysis-ready datasets and ensuring reproducible results.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9700
+抓取时间: 2025-10-14 15:54:22
+================================================================================
+
+Handbook - Health Data Analytics: Statistical Modelling II
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Health Data Analytics: Statistical Modelling II page
+bookmark_border
+Health Data Analytics: Statistical Modelling II
+HDAT9700
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Sophisticated modelling techniques are essential for the analysis of real-world health data. Building on Health Data Analytics: Statistical Modelling I (HDAT9600), this course expands the statistical toolkit and broadens your understanding of relevant statistical approaches for the analysis of realistically complex data structures and research questions. The course is aimed… For more content click the Read More button below.
+Sophisticated modelling techniques are essential for the analysis of real-world health data. Building on Health Data Analytics: Statistical Modelling I (HDAT9600), this course expands the statistical toolkit and broadens your understanding of relevant statistical approaches for the analysis of realistically complex data structures and research questions. The course is aimed at those currently working or planning on working in health or a health-related field, and who are interested in applying advanced statistical methods to analyse complex data.
+Topics covered in this course include multilevel models for hierarchical data; analysis of time series and longitudinal data; causal directed acyclic graphs (DAGs) and quasi-experimental approaches to inform causal analysis of observational data; and multiple imputation for missing values.
+Content is delivered through a combination of online readings, expert guest lectures and practical hands-on tutorials. Statistical concepts are illustrated with a variety of health examples, and you will learn how to implement methods using leading statistical software.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: HDAT9200 AND HDAT9600
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9510
+抓取时间: 2025-10-14 15:54:36
+================================================================================
+
+Handbook - Health Data Analytics: Machine Learning II
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Health Data Analytics: Machine Learning II page
+bookmark_border
+Health Data Analytics: Machine Learning II
+HDAT9510
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+In this course, which builds upon a foundational understanding of machine learning, you will learn the core theory and practical application of deep learning algorithms in the area of health. Adopting a hands-on approach, the course is tailored to provide you with the essential skills and knowledge needed to effectively… For more content click the Read More button below.
+In this course, which builds upon a foundational understanding of machine learning, you will learn the core theory and practical application of deep learning algorithms in the area of health.
+Adopting a hands-on approach, the course is tailored to provide you with the essential skills and knowledge needed to effectively tackle and resolve healthcare data challenges using the deep learning algorithms covered in the course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: HDAT9500
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9000
+抓取时间: 2025-10-14 15:54:54
+================================================================================
+
+Handbook - Clinical Artificial Intelligence
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Clinical Artificial Intelligence page
+bookmark_border
+Clinical Artificial Intelligence
+HDAT9000
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about… For more content click the Read More button below.
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about what is artificial intelligence, the main approaches to build intelligent machines, how machines learn from data and what is the basic concept underpinning the success of deep learning algorithms. The course then looks into the lifecycle of clinical AI technologies. In this part you will gain insights into the fundamental concepts and best practices that drive the creation, assessment, and implementation of clinical AI tools. Throughout the course you will engage with real-world examples of AI technology in clinical care. In particular, you will learn about the challenges, and opportunities of AI tools that aim to automate and/or augment basic clinical care tasks, namely: diagnosis, prognosis, risk assessment, and treatment decisions. The course content will be delivered by a series of staged short lectures intercalated with problem-based learning tutorials, designed to consolidate what you learnt in the lectures and to actively engage you in the learning process. The course adopts a mixed-methods approach. In some tutorials you will use high-level Python instructions to demonstrate how existing tools can be applied to tasks introduced in the lectures. In others you will utilise basic mathematical notation and equations, while in others you will employ qualitative methods to help you reason through key concepts.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8
+Notes
+Online lectures followed by face-to-face tutorials
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9200
+抓取时间: 2025-10-14 18:25:49
+================================================================================
+
+Handbook - Statistical Foundations for Health Data Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Statistical Foundations for Health Data Science page
+bookmark_border
+Statistical Foundations for Health Data Science
+HDAT9200
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Health data is often complex and noisy. Obtaining actionable insights (or revealing the hidden signals) from such data requires the utilisation of probabilistic concepts. Thus a solid understanding of the principles of statistics is intrinsic to Health Data Science. The aim of this course to introduce the foundations required to… For more content click the Read More button below.
+Health data is often complex and noisy.  Obtaining actionable insights (or revealing the hidden signals) from such data requires the utilisation of probabilistic concepts.  Thus a solid understanding of the principles of statistics is intrinsic to Health Data Science.  The aim of this course to introduce the foundations required to understand such phenomena.
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2 hours per week
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+18
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9100
+抓取时间: 2025-10-14 18:26:20
+================================================================================
+
+Handbook - Context of Health Data Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Context of Health Data Science page
+bookmark_border
+Context of Health Data Science
+HDAT9100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Today, health data is measured in trillions of gigabytes and is collected by health systems (such as GPs, pharmacies, hospitals, and allied health care) as well as wearable devices. But this data is often collected for different purposes and has specific uses. What data exist in the Australian health system,… For more content click the Read More button below.
+Today, health data is measured in trillions of gigabytes and is collected by health systems (such as GPs, pharmacies, hospitals, and allied health care) as well as wearable devices. But this data is often collected for different purposes and has specific uses. What data exist in the Australian health system, and how are they used currently?
+This course introduces how data are generated and used in the Australian Health System. We look at how health outcomes can be measured and reported in various forms of health data, and how these health data can reveal inequalities in health. The course describes the major sources of health data, including those relating to primary care, hospital admissions and prescription medicines. We will look at how this and other information can be used by the health data scientist to create evidence for policy and research.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal -
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9400
+抓取时间: 2025-10-14 18:27:17
+================================================================================
+
+Handbook - Management and Curation of Health Data
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Management and Curation of Health Data page
+bookmark_border
+Management and Curation of Health Data
+HDAT9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for… For more content click the Read More button below.
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for analysis and research purposes, including data from linkage projects. Data wrangling skills will focus on the key areas of data security, data exploration, documentation of data (for example data dictionaries) and data management, with the ultimate aim of creating analysis-ready datasets and ensuring reproducible results.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9000
+抓取时间: 2025-10-14 18:27:43
+================================================================================
+
+Handbook - Clinical Artificial Intelligence
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Clinical Artificial Intelligence page
+bookmark_border
+Clinical Artificial Intelligence
+HDAT9000
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about… For more content click the Read More button below.
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about what is artificial intelligence, the main approaches to build intelligent machines, how machines learn from data and what is the basic concept underpinning the success of deep learning algorithms. The course then looks into the lifecycle of clinical AI technologies. In this part you will gain insights into the fundamental concepts and best practices that drive the creation, assessment, and implementation of clinical AI tools. Throughout the course you will engage with real-world examples of AI technology in clinical care. In particular, you will learn about the challenges, and opportunities of AI tools that aim to automate and/or augment basic clinical care tasks, namely: diagnosis, prognosis, risk assessment, and treatment decisions. The course content will be delivered by a series of staged short lectures intercalated with problem-based learning tutorials, designed to consolidate what you learnt in the lectures and to actively engage you in the learning process. The course adopts a mixed-methods approach. In some tutorials you will use high-level Python instructions to demonstrate how existing tools can be applied to tasks introduced in the lectures. In others you will utilise basic mathematical notation and equations, while in others you will employ qualitative methods to help you reason through key concepts.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8
+Notes
+Online lectures followed by face-to-face tutorials
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9300
+抓取时间: 2025-10-14 18:27:54
+================================================================================
+
+Handbook - Computing for Health Data Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing for Health Data Science page
+bookmark_border
+Computing for Health Data Science
+HDAT9300
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Additional Enrolment Constraints
+Equivalent Courses
+Delivery
+Overview
+Computing now pervades nearly every aspect of modern life, including health care delivery and health services management. The objective of this course is to develop 'computational thinking' in health data science students, by providing a thorough and principled introduction to computer programming, algorithms, data structures and software engineering best practices.… For more content click the Read More button below.
+Computing now pervades nearly every aspect of modern life, including health care delivery and health services management. The objective of this course is to develop 'computational thinking' in health data science students, by providing a thorough and principled introduction to computer programming, algorithms, data structures and software engineering best practices. The ability to write clear, efficient and correct computer code is at the core of most data science practice and is a foundation skill set.
+In this course, you will learn to program in the Python language through tackling health-related problems. Topics include data types, functions, data processing, simulation, software development and program testing and debugging. Theoretical principles are reinforced with extensive ‘hands-on’ coding in Python, including the NumPy and Pandas packages.
+Core material will be delivered through short lectures and readings supported by interactive coding activities.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Additional Enrolment Constraints
+Note: COMP9021 is equivalent to this course (HDAT9300) ONLY for students in program 7372, 5372, 9372 or 9373. This means either HDAT9300 or COMP9021 can be taken to satisfy the core course requirements of program 7372, 5372, 9372 or 9373.
+Note: COMP9021 is equivalent to this course (HDAT9300) ONLY for students in program 7372, 5372, 9372 or 9373. This means either HDAT9300 or COMP9021 can be taken to satisfy the core course requirements of program 7372, 5372, 9372 or 9373.
+Equivalent Courses
+open_in_new
+Course
+COMP9021
+COMP9021 - Principles of Programming
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9500
+抓取时间: 2025-10-14 18:27:59
+================================================================================
+
+Handbook - Health Data Analytics: Machine Learning I
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Health Data Analytics: Machine Learning I page
+bookmark_border
+Health Data Analytics: Machine Learning I
+HDAT9500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides an introduction to machine learning in health. You will learn about the theory and application of both supervised learning methods for classification and regression, and unsupervised learning techniques including dimensionality reduction and clustering. The course follows a hands-on approach, designed to equip you with the skills and… For more content click the Read More button below.
+This course provides an introduction to machine learning in health. You will learn about the theory and application of both supervised learning methods for classification and regression, and unsupervised learning techniques including dimensionality reduction and clustering.
+The course follows a hands-on approach, designed to equip you with the skills and knowledge necessary to effectively address and solve healthcare data challenges using the machine learning techniques taught throughout the course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9400
+抓取时间: 2025-10-14 21:08:58
+================================================================================
+
+Handbook - Management and Curation of Health Data
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Management and Curation of Health Data page
+bookmark_border
+Management and Curation of Health Data
+HDAT9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for… For more content click the Read More button below.
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for analysis and research purposes, including data from linkage projects. Data wrangling skills will focus on the key areas of data security, data exploration, documentation of data (for example data dictionaries) and data management, with the ultimate aim of creating analysis-ready datasets and ensuring reproducible results.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9700
+抓取时间: 2025-10-14 21:09:07
+================================================================================
+
+Handbook - Health Data Analytics: Statistical Modelling II
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Health Data Analytics: Statistical Modelling II page
+bookmark_border
+Health Data Analytics: Statistical Modelling II
+HDAT9700
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Sophisticated modelling techniques are essential for the analysis of real-world health data. Building on Health Data Analytics: Statistical Modelling I (HDAT9600), this course expands the statistical toolkit and broadens your understanding of relevant statistical approaches for the analysis of realistically complex data structures and research questions. The course is aimed… For more content click the Read More button below.
+Sophisticated modelling techniques are essential for the analysis of real-world health data. Building on Health Data Analytics: Statistical Modelling I (HDAT9600), this course expands the statistical toolkit and broadens your understanding of relevant statistical approaches for the analysis of realistically complex data structures and research questions. The course is aimed at those currently working or planning on working in health or a health-related field, and who are interested in applying advanced statistical methods to analyse complex data.
+Topics covered in this course include multilevel models for hierarchical data; analysis of time series and longitudinal data; causal directed acyclic graphs (DAGs) and quasi-experimental approaches to inform causal analysis of observational data; and multiple imputation for missing values.
+Content is delivered through a combination of online readings, expert guest lectures and practical hands-on tutorials. Statistical concepts are illustrated with a variety of health examples, and you will learn how to implement methods using leading statistical software.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: HDAT9200 AND HDAT9600
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9510
+抓取时间: 2025-10-14 21:09:42
+================================================================================
+
+Handbook - Health Data Analytics: Machine Learning II
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Health Data Analytics: Machine Learning II page
+bookmark_border
+Health Data Analytics: Machine Learning II
+HDAT9510
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+In this course, which builds upon a foundational understanding of machine learning, you will learn the core theory and practical application of deep learning algorithms in the area of health. Adopting a hands-on approach, the course is tailored to provide you with the essential skills and knowledge needed to effectively… For more content click the Read More button below.
+In this course, which builds upon a foundational understanding of machine learning, you will learn the core theory and practical application of deep learning algorithms in the area of health.
+Adopting a hands-on approach, the course is tailored to provide you with the essential skills and knowledge needed to effectively tackle and resolve healthcare data challenges using the deep learning algorithms covered in the course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: HDAT9500
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/HDAT9000
+抓取时间: 2025-10-14 21:10:34
+================================================================================
+
+Handbook - Clinical Artificial Intelligence
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Clinical Artificial Intelligence page
+bookmark_border
+Clinical Artificial Intelligence
+HDAT9000
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about… For more content click the Read More button below.
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about what is artificial intelligence, the main approaches to build intelligent machines, how machines learn from data and what is the basic concept underpinning the success of deep learning algorithms. The course then looks into the lifecycle of clinical AI technologies. In this part you will gain insights into the fundamental concepts and best practices that drive the creation, assessment, and implementation of clinical AI tools. Throughout the course you will engage with real-world examples of AI technology in clinical care. In particular, you will learn about the challenges, and opportunities of AI tools that aim to automate and/or augment basic clinical care tasks, namely: diagnosis, prognosis, risk assessment, and treatment decisions. The course content will be delivered by a series of staged short lectures intercalated with problem-based learning tutorials, designed to consolidate what you learnt in the lectures and to actively engage you in the learning process. The course adopts a mixed-methods approach. In some tutorials you will use high-level Python instructions to demonstrate how existing tools can be applied to tasks introduced in the lectures. In others you will utilise basic mathematical notation and equations, while in others you will employ qualitative methods to help you reason through key concepts.
+Read More
+about Overview
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8
+Notes
+Online lectures followed by face-to-face tutorials
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9100
+抓取时间: 2025-10-14 23:23:10
+================================================================================
+
+Handbook - Context of Health Data Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Context of Health Data Science page
+bookmark_border
+Context of Health Data Science
+HDAT9100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Today, health data is measured in trillions of gigabytes and is collected by health systems (such as GPs, pharmacies, hospitals, and allied health care) as well as wearable devices. But this data is often collected for different purposes and has specific uses. What data exist in the Australian health system,… For more content click the Read More button below.
+Today, health data is measured in trillions of gigabytes and is collected by health systems (such as GPs, pharmacies, hospitals, and allied health care) as well as wearable devices. But this data is often collected for different purposes and has specific uses. What data exist in the Australian health system, and how are they used currently?
+This course introduces how data are generated and used in the Australian Health System. We look at how health outcomes can be measured and reported in various forms of health data, and how these health data can reveal inequalities in health. The course describes the major sources of health data, including those relating to primary care, hospital admissions and prescription medicines. We will look at how this and other information can be used by the health data scientist to create evidence for policy and research.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal -
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9400
+抓取时间: 2025-10-14 23:23:15
+================================================================================
+
+Handbook - Management and Curation of Health Data
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Management and Curation of Health Data page
+bookmark_border
+Management and Curation of Health Data
+HDAT9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for… For more content click the Read More button below.
+This course is designed to equip you with the skills required to collect or obtain data, design data management strategies aligned with best practice, and appreciate the day to day practicalities of data curation for sound data management. You will develop data wrangling skills required to assemble data suitable for analysis and research purposes, including data from linkage projects. Data wrangling skills will focus on the key areas of data security, data exploration, documentation of data (for example data dictionaries) and data management, with the ultimate aim of creating analysis-ready datasets and ensuring reproducible results.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9200
+抓取时间: 2025-10-14 23:23:41
+================================================================================
+
+Handbook - Statistical Foundations for Health Data Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Statistical Foundations for Health Data Science page
+bookmark_border
+Statistical Foundations for Health Data Science
+HDAT9200
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Health data is often complex and noisy. Obtaining actionable insights (or revealing the hidden signals) from such data requires the utilisation of probabilistic concepts. Thus a solid understanding of the principles of statistics is intrinsic to Health Data Science. The aim of this course to introduce the foundations required to… For more content click the Read More button below.
+Health data is often complex and noisy.  Obtaining actionable insights (or revealing the hidden signals) from such data requires the utilisation of probabilistic concepts.  Thus a solid understanding of the principles of statistics is intrinsic to Health Data Science.  The aim of this course to introduce the foundations required to understand such phenomena.
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2 hours per week
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+18
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9000
+抓取时间: 2025-10-14 23:24:12
+================================================================================
+
+Handbook - Clinical Artificial Intelligence
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Clinical Artificial Intelligence page
+bookmark_border
+Clinical Artificial Intelligence
+HDAT9000
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about… For more content click the Read More button below.
+This course is designed to equip you with the skills you need in order to contribute to the use of AI technologies in healthcare, with a focus on the use of AI for clinical tasks. The course starts by looking into the fundamentals of AI. Here you will learn about what is artificial intelligence, the main approaches to build intelligent machines, how machines learn from data and what is the basic concept underpinning the success of deep learning algorithms. The course then looks into the lifecycle of clinical AI technologies. In this part you will gain insights into the fundamental concepts and best practices that drive the creation, assessment, and implementation of clinical AI tools. Throughout the course you will engage with real-world examples of AI technology in clinical care. In particular, you will learn about the challenges, and opportunities of AI tools that aim to automate and/or augment basic clinical care tasks, namely: diagnosis, prognosis, risk assessment, and treatment decisions. The course content will be delivered by a series of staged short lectures intercalated with problem-based learning tutorials, designed to consolidate what you learnt in the lectures and to actively engage you in the learning process. The course adopts a mixed-methods approach. In some tutorials you will use high-level Python instructions to demonstrate how existing tools can be applied to tasks introduced in the lectures. In others you will utilise basic mathematical notation and equations, while in others you will employ qualitative methods to help you reason through key concepts.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8
+Notes
+Online lectures followed by face-to-face tutorials
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9500
+抓取时间: 2025-10-14 23:24:29
+================================================================================
+
+Handbook - Health Data Analytics: Machine Learning I
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Health Data Analytics: Machine Learning I page
+bookmark_border
+Health Data Analytics: Machine Learning I
+HDAT9500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides an introduction to machine learning in health. You will learn about the theory and application of both supervised learning methods for classification and regression, and unsupervised learning techniques including dimensionality reduction and clustering. The course follows a hands-on approach, designed to equip you with the skills and… For more content click the Read More button below.
+This course provides an introduction to machine learning in health. You will learn about the theory and application of both supervised learning methods for classification and regression, and unsupervised learning techniques including dimensionality reduction and clustering.
+The course follows a hands-on approach, designed to equip you with the skills and knowledge necessary to effectively address and solve healthcare data challenges using the machine learning techniques taught throughout the course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/HDAT9300
+抓取时间: 2025-10-14 23:24:33
+================================================================================
+
+Handbook - Computing for Health Data Science
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing for Health Data Science page
+bookmark_border
+Computing for Health Data Science
+HDAT9300
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Additional Enrolment Constraints
+Equivalent Courses
+Delivery
+Overview
+Computing now pervades nearly every aspect of modern life, including health care delivery and health services management. The objective of this course is to develop 'computational thinking' in health data science students, by providing a thorough and principled introduction to computer programming, algorithms, data structures and software engineering best practices.… For more content click the Read More button below.
+Computing now pervades nearly every aspect of modern life, including health care delivery and health services management. The objective of this course is to develop 'computational thinking' in health data science students, by providing a thorough and principled introduction to computer programming, algorithms, data structures and software engineering best practices. The ability to write clear, efficient and correct computer code is at the core of most data science practice and is a foundation skill set.
+In this course, you will learn to program in the Python language through tackling health-related problems. Topics include data types, functions, data processing, simulation, software development and program testing and debugging. Theoretical principles are reinforced with extensive ‘hands-on’ coding in Python, including the NumPy and Pandas packages.
+Core material will be delivered through short lectures and readings supported by interactive coding activities.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in 3831 Science (Medicine) Honours
+Additional Enrolment Constraints
+Note: COMP9021 is equivalent to this course (HDAT9300) ONLY for students in program 7372, 5372, 9372 or 9373. This means either HDAT9300 or COMP9021 can be taken to satisfy the core course requirements of program 7372, 5372, 9372 or 9373.
+Note: COMP9021 is equivalent to this course (HDAT9300) ONLY for students in program 7372, 5372, 9372 or 9373. This means either HDAT9300 or COMP9021 can be taken to satisfy the core course requirements of program 7372, 5372, 9372 or 9373.
+Equivalent Courses
+open_in_new
+Course
+COMP9021
+COMP9021 - Principles of Programming
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Medicine and Health
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biomedical Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+019901 Medical Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

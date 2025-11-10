@@ -36,12 +36,25 @@ def Tool_result_col(state: GraphState) -> GraphState:
     state.setdefault("citations",[])
     
     #print(items)
-    # in the item have page_content, source, doc_id, page 4 attributes
+    # in the item have page_content, source, doc_id, page, url attributes
     
     for i in items:
         # Handle different formats of tool results
+        # Include URL in the fact text for better citation
         if "page_content" in i:
-            state["facts"].append(i["page_content"])
+            content = i["page_content"]
+            url = i.get("url", "")
+            doc_id = i.get("doc_id", "")
+            
+            # Format fact with URL citation
+            if url:
+                fact_with_source = f"{content}\n\n**Source URL:** {url}"
+                if doc_id:
+                    fact_with_source += f" (Doc ID: {doc_id})"
+            else:
+                fact_with_source = content
+            
+            state["facts"].append(fact_with_source)
         elif "text" in i:
             state["facts"].append(i["text"])
         else:
@@ -52,6 +65,7 @@ def Tool_result_col(state: GraphState) -> GraphState:
             "source": i.get("source", "tool"),
             "doc_id": i.get("doc_id", ""),
             "page": i.get("page", 0),
+            "url": i.get("url", ""),  # Add URL to citations
         })
         if i.get("tool_name","") == "search_facts":
             # Initialize blacklist if not exists

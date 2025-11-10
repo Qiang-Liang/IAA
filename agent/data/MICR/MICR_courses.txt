@@ -1,0 +1,1393 @@
+MICR - MICR (MICR)
+================================================================================
+总课程数: 16
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3621
+抓取时间: 2025-10-14 03:02:47
+================================================================================
+
+Handbook - Microbial Genetics (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microbial Genetics (Advanced) page
+bookmark_border
+Microbial Genetics (Advanced)
+MICR3621
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course provides a broad coverage of material describing the fundamentals of microbial genetics. It is intended for students interested in microbiology, molecular biology and genetics. The course covers fundamentally important and well-established concepts in microbial genetics, while emphasising the latest discoveries that have emerged from contemporary research efforts in… For more content click the Read More button below.
+This course provides a broad coverage of material describing the fundamentals of microbial genetics. It is intended for students interested in microbiology, molecular biology and genetics. The course covers fundamentally important and well-established concepts in microbial genetics, while emphasising the latest discoveries that have emerged from contemporary research efforts in the field (presented by senior researchers). Topics typically include genetics of bacteriophages, bacteria, archaea and yeast, mutation and evolution, mechanisms of gene transfer, gene regulation and adaptive responses, and genomics and functional genomics of individual microorganisms and whole microbial communities. The practical component includes contemporary wet-lab microbial genetics experiments that complement lecture material. Students gain experience working with plasmids, bacteriophage, transposons. During the course students construct, screen, and sequence libraries and learn to analyse the sequencing data to identify essential genes. The socioeconomic impact of microbial genetics is also discussed in student presentations. An advanced version of BABS3021 is offered: MICR3621 Microbial Genetics (Advanced). MICR3621 essentially covers the same theoretical content as BAB3021 but differs in that it incorporates an authentic research-focused laboratory component and associated report assignment.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisite: 12 UoC from MICR2011 or BIOS2021/BABS2204 or BIOS2621/BABS2264 or BIOC2201
+Exclusion Courses
+open_in_new
+Course
+BABS3021
+BABS3021 - Microbial Genetics
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours/week
+Notes
+In-person laboratory sessions/ online lectures
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR2011
+抓取时间: 2025-10-14 03:16:24
+================================================================================
+
+Handbook - Microbiology 1
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microbiology 1 page
+bookmark_border
+Microbiology 1
+MICR2011
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course, students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology,… For more content click the Read More button below.
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course, students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology, diversity and phylogeny. The course then focuses on introducing students to specific areas of microbiology: environmental microbiology including metabolism, microbial communities and archaea; microbes and synthetic biology; and, medical microbiology including bacterial, viral and fungal pathogens, as well as food-borne pathogens.
+The lecture program is complemented by laboratory practicals where students will learn how to cultivate, identify, and utilise microbes. During this course, students will isolate and characterise a microbe from a sample of their choice. Students will use both traditional approaches and DNA sequencing technologies to identify the microorganisms in their sample.
+Tutorial sessions reinforce concepts and skills from the lectures and practical sessions and support the development of groupwork and communication skills.
+By the end of the course, students will have a broad appreciation of how the unseen microbes all around us influence us every day.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051
+Exclusion Courses
+open_in_new
+Course
+MICR2012
+MICR2012 - Microbiology for the Pharmaceutical Sciences
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3061
+抓取时间: 2025-10-14 03:42:19
+================================================================================
+
+Handbook - Viruses and Disease
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Viruses and Disease page
+bookmark_border
+Viruses and Disease
+MICR3061
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course explores the biology of human and animal viruses and their unique properties that enable their persistence and spread. Through a series of lectures, tutorials and practicals, the course examines viral structure, classification, molecular virology, laboratory diagnosis, and applications of viruses in biotechnology. The pathogenesis of viral diseases is… For more content click the Read More button below.
+This course explores the biology of human and animal viruses and their unique properties that enable their persistence and spread. Through a series of lectures, tutorials and practicals, the course examines viral structure, classification, molecular virology, laboratory diagnosis, and applications of viruses in biotechnology. The pathogenesis of viral diseases is discussed in the context of virus-host interactions, as is viral replication, vaccination and control of viral infections in the community. The course will outline the common steps used by viruses for successful replication within a host cell, by using examples taken from a set of representative significant animal and human viruses. Studying virology enables a deeper understanding of the function of molecules, cells and has provided fundamental understanding of molecular and cell biology to science in general.
+Practicals are designed to provide students with opportunities to see how antivirals are developed, analyse viral structure and explore viruses using molecular biology, serology and viral culture techniques. Viral evolution, tracking and tracing viruses and recombination will also be dissected using bioinformatic approaches. An online component of the course allows students to engage in on-line computer activities including group discussions. The final consultancy brief project provides students with an opportunity to gain experience in working in consultancy teams to facilitate research on a current topic in virology for a client, and produce a professional report and a short seminar.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and MICR2011
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7.5 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3071
+抓取时间: 2025-10-14 03:42:23
+================================================================================
+
+Handbook - Environmental Microbiology
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Environmental Microbiology page
+bookmark_border
+Environmental Microbiology
+MICR3071
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The field of Environmental Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic… For more content click the Read More button below.
+The field of Environmental Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic interactions that take place between microbial communities, the surroundings, and higher organisms. Course content covers key themes in contemporary environmental microbiology including microbial diversity and function, adaptation to extreme environments, and biogeochemical cycling. This course actively addresses key UN Sustainable Development Goals, including SDG13 (Climate Action), SD14 (Life Below Water), and SDG15 (Life on Land). This course also engages, values, and incorporates Indigenous Knowledge into learning outcomes. Students will gain theoretical and practical experience in the latest cutting-edge techniques used to study microbial ecosystem function. Laboratory sessions allow students to gain experience in experimental design and practical research skills in the context of mini-research projects involving environmental issues. This course emphasizes how the principles and techniques of Environmental Microbiology can be applied to a range of environmental problems – especially those faced as a result of global climate change - and lead to the development of sustainable resources and commercial applications.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MICR2011
+Exclusion Courses
+open_in_new
+Course
+MICR9071
+MICR9071 - Marine Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR2012
+抓取时间: 2025-10-14 04:24:02
+================================================================================
+
+Handbook - Microbiology for the Pharmaceutical Sciences
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microbiology for the Pharmaceutical Sciences page
+bookmark_border
+Microbiology for the Pharmaceutical Sciences
+MICR2012
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology,… For more content click the Read More button below.
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology, diversity and phylogeny. The course then focuses on introducing students to specific areas of microbiology: environmental microbiology including metabolism, microbial communities and archaea; microbes and synthetic biology; and medical microbiology including bacterial, viral, and fungal pathogens, as well as foodborne pathogens. There is additional focus on the pathological processes and pharmaceutical treatment of microbial infections in humans.
+The lecture program is complemented by laboratory practicals where students will learn how to cultivate, identify, and utilise microbes. During this course, students will isolate and characterise a microbe from a sample of their choice, using both traditional approaches and DNA sequencing technologies to identify the microorganisms in their sample.
+Tutorial sessions reinforce concepts and skills from the lectures and practical sessions and support the development of groupwork and communication skills.
+By the end of the course, students will have a broad appreciation of how the unseen microbes all around us influence us every day.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisites: BABS1201 or DPST1051
+Exclusion Courses
+open_in_new
+Course
+MICR2011
+MICR2011 - Microbiology 1
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3641
+抓取时间: 2025-10-14 04:51:20
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3042
+抓取时间: 2025-10-14 04:51:25
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MICR9071
+抓取时间: 2025-10-14 06:04:13
+================================================================================
+
+Handbook - Marine Microbiology
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Marine Microbiology page
+bookmark_border
+Marine Microbiology
+MICR9071
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+The field of Marine Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic… For more content click the Read More button below.
+The field of Marine Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic interactions that take place between microbial communities, the surroundings, and higher organisms. Course content covers key themes in contemporary environmental microbiology including microbial diversity and function, adaptation to extreme environments, and biogeochemical cycling. This course actively addresses key UN Sustainable Development Goals, including SDG13 (Climate Action), SD14 (Life Below Water), and SDG15 (Life on Land). This course also engages, values, and incorporates Indigenous Knowledge into learning outcomes. Students will gain theoretical and practical experience in the latest cutting-edge techniques used to study microbial ecosystem function. Laboratory sessions allow students to gain experience in experimental design and practical research skills in the context of mini-research projects involving environmental issues. This course emphasizes how the principles and techniques of environmental microbiology can be applied to a range of environmental problems – especially those faced as a result of global climate change - and lead to the development of sustainable resources and commercial applications.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+MICR3071
+MICR3071 - Environmental Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010907 Marine Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR2011
+抓取时间: 2025-10-14 09:07:04
+================================================================================
+
+Handbook - Microbiology 1
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microbiology 1 page
+bookmark_border
+Microbiology 1
+MICR2011
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course, students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology,… For more content click the Read More button below.
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course, students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology, diversity and phylogeny. The course then focuses on introducing students to specific areas of microbiology: environmental microbiology including metabolism, microbial communities and archaea; microbes and synthetic biology; and, medical microbiology including bacterial, viral and fungal pathogens, as well as food-borne pathogens.
+The lecture program is complemented by laboratory practicals where students will learn how to cultivate, identify, and utilise microbes. During this course, students will isolate and characterise a microbe from a sample of their choice. Students will use both traditional approaches and DNA sequencing technologies to identify the microorganisms in their sample.
+Tutorial sessions reinforce concepts and skills from the lectures and practical sessions and support the development of groupwork and communication skills.
+By the end of the course, students will have a broad appreciation of how the unseen microbes all around us influence us every day.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051
+Exclusion Courses
+open_in_new
+Course
+MICR2012
+MICR2012 - Microbiology for the Pharmaceutical Sciences
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3621
+抓取时间: 2025-10-14 09:18:42
+================================================================================
+
+Handbook - Microbial Genetics (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microbial Genetics (Advanced) page
+bookmark_border
+Microbial Genetics (Advanced)
+MICR3621
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course provides a broad coverage of material describing the fundamentals of microbial genetics. It is intended for students interested in microbiology, molecular biology and genetics. The course covers fundamentally important and well-established concepts in microbial genetics, while emphasising the latest discoveries that have emerged from contemporary research efforts in… For more content click the Read More button below.
+This course provides a broad coverage of material describing the fundamentals of microbial genetics. It is intended for students interested in microbiology, molecular biology and genetics. The course covers fundamentally important and well-established concepts in microbial genetics, while emphasising the latest discoveries that have emerged from contemporary research efforts in the field (presented by senior researchers). Topics typically include genetics of bacteriophages, bacteria, archaea and yeast, mutation and evolution, mechanisms of gene transfer, gene regulation and adaptive responses, and genomics and functional genomics of individual microorganisms and whole microbial communities. The practical component includes contemporary wet-lab microbial genetics experiments that complement lecture material. Students gain experience working with plasmids, bacteriophage, transposons. During the course students construct, screen, and sequence libraries and learn to analyse the sequencing data to identify essential genes. The socioeconomic impact of microbial genetics is also discussed in student presentations. An advanced version of BABS3021 is offered: MICR3621 Microbial Genetics (Advanced). MICR3621 essentially covers the same theoretical content as BAB3021 but differs in that it incorporates an authentic research-focused laboratory component and associated report assignment.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisite: 12 UoC from MICR2011 or BIOS2021/BABS2204 or BIOS2621/BABS2264 or BIOC2201
+Exclusion Courses
+open_in_new
+Course
+BABS3021
+BABS3021 - Microbial Genetics
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours/week
+Notes
+In-person laboratory sessions/ online lectures
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3061
+抓取时间: 2025-10-14 09:36:35
+================================================================================
+
+Handbook - Viruses and Disease
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Viruses and Disease page
+bookmark_border
+Viruses and Disease
+MICR3061
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course explores the biology of human and animal viruses and their unique properties that enable their persistence and spread. Through a series of lectures, tutorials and practicals, the course examines viral structure, classification, molecular virology, laboratory diagnosis, and applications of viruses in biotechnology. The pathogenesis of viral diseases is… For more content click the Read More button below.
+This course explores the biology of human and animal viruses and their unique properties that enable their persistence and spread. Through a series of lectures, tutorials and practicals, the course examines viral structure, classification, molecular virology, laboratory diagnosis, and applications of viruses in biotechnology. The pathogenesis of viral diseases is discussed in the context of virus-host interactions, as is viral replication, vaccination and control of viral infections in the community. The course will outline the common steps used by viruses for successful replication within a host cell, by using examples taken from a set of representative significant animal and human viruses. Studying virology enables a deeper understanding of the function of molecules, cells and has provided fundamental understanding of molecular and cell biology to science in general.
+Practicals are designed to provide students with opportunities to see how antivirals are developed, analyse viral structure and explore viruses using molecular biology, serology and viral culture techniques. Viral evolution, tracking and tracing viruses and recombination will also be dissected using bioinformatic approaches. An online component of the course allows students to engage in on-line computer activities including group discussions. The final consultancy brief project provides students with an opportunity to gain experience in working in consultancy teams to facilitate research on a current topic in virology for a client, and produce a professional report and a short seminar.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and MICR2011
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7.5 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR2012
+抓取时间: 2025-10-14 09:48:40
+================================================================================
+
+Handbook - Microbiology for the Pharmaceutical Sciences
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Microbiology for the Pharmaceutical Sciences page
+bookmark_border
+Microbiology for the Pharmaceutical Sciences
+MICR2012
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology,… For more content click the Read More button below.
+Microscopic life pervades every aspect of our lives, influencing our health, diet, and environment. In this course students will gain an appreciation of the diverse roles that microbes play in our everyday lives. The course starts with a general introduction to microbiology that will discuss cell structure and function, physiology, diversity and phylogeny. The course then focuses on introducing students to specific areas of microbiology: environmental microbiology including metabolism, microbial communities and archaea; microbes and synthetic biology; and medical microbiology including bacterial, viral, and fungal pathogens, as well as foodborne pathogens. There is additional focus on the pathological processes and pharmaceutical treatment of microbial infections in humans.
+The lecture program is complemented by laboratory practicals where students will learn how to cultivate, identify, and utilise microbes. During this course, students will isolate and characterise a microbe from a sample of their choice, using both traditional approaches and DNA sequencing technologies to identify the microorganisms in their sample.
+Tutorial sessions reinforce concepts and skills from the lectures and practical sessions and support the development of groupwork and communication skills.
+By the end of the course, students will have a broad appreciation of how the unseen microbes all around us influence us every day.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisites: BABS1201 or DPST1051
+Exclusion Courses
+open_in_new
+Course
+MICR2011
+MICR2011 - Microbiology 1
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3071
+抓取时间: 2025-10-14 09:48:45
+================================================================================
+
+Handbook - Environmental Microbiology
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Environmental Microbiology page
+bookmark_border
+Environmental Microbiology
+MICR3071
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The field of Environmental Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic… For more content click the Read More button below.
+The field of Environmental Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic interactions that take place between microbial communities, the surroundings, and higher organisms. Course content covers key themes in contemporary environmental microbiology including microbial diversity and function, adaptation to extreme environments, and biogeochemical cycling. This course actively addresses key UN Sustainable Development Goals, including SDG13 (Climate Action), SD14 (Life Below Water), and SDG15 (Life on Land). This course also engages, values, and incorporates Indigenous Knowledge into learning outcomes. Students will gain theoretical and practical experience in the latest cutting-edge techniques used to study microbial ecosystem function. Laboratory sessions allow students to gain experience in experimental design and practical research skills in the context of mini-research projects involving environmental issues. This course emphasizes how the principles and techniques of Environmental Microbiology can be applied to a range of environmental problems – especially those faced as a result of global climate change - and lead to the development of sustainable resources and commercial applications.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MICR2011
+Exclusion Courses
+open_in_new
+Course
+MICR9071
+MICR9071 - Marine Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010911 Microbiology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3042
+抓取时间: 2025-10-14 13:18:23
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MICR3641
+抓取时间: 2025-10-14 13:18:28
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MICR9071
+抓取时间: 2025-10-14 13:30:49
+================================================================================
+
+Handbook - Marine Microbiology
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Marine Microbiology page
+bookmark_border
+Marine Microbiology
+MICR9071
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Exclusion Courses
+Delivery
+Overview
+The field of Marine Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic… For more content click the Read More button below.
+The field of Marine Microbiology offers great potential for the development of new and innovative strategies for the management and protection of the environment. Microorganisms underpin every environment on Earth. In this course, students learn of the vital role of microbes in marine and terrestrial ecosystems by exploring the dynamic interactions that take place between microbial communities, the surroundings, and higher organisms. Course content covers key themes in contemporary environmental microbiology including microbial diversity and function, adaptation to extreme environments, and biogeochemical cycling. This course actively addresses key UN Sustainable Development Goals, including SDG13 (Climate Action), SD14 (Life Below Water), and SDG15 (Life on Land). This course also engages, values, and incorporates Indigenous Knowledge into learning outcomes. Students will gain theoretical and practical experience in the latest cutting-edge techniques used to study microbial ecosystem function. Laboratory sessions allow students to gain experience in experimental design and practical research skills in the context of mini-research projects involving environmental issues. This course emphasizes how the principles and techniques of environmental microbiology can be applied to a range of environmental problems – especially those faced as a result of global climate change - and lead to the development of sustainable resources and commercial applications.
+Read More
+about Overview
+Exclusion Courses
+open_in_new
+Course
+MICR3071
+MICR3071 - Environmental Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010907 Marine Science
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

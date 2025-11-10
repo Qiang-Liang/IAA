@@ -1,0 +1,1685 @@
+BIOC - BIOC (BIOC)
+================================================================================
+总课程数: 18
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2201
+抓取时间: 2025-10-14 03:02:33
+================================================================================
+
+Handbook - Principles of Molecular Biology (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Molecular Biology (Advanced) page
+bookmark_border
+Principles of Molecular Biology (Advanced)
+BIOC2201
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course provides an introduction to modern molecular biology and covers the molecular mechanisms of gene expression and fundamental aspects of recombinant DNA technology. The major topics covered include: the structure, function and properties of DNA and RNA; the replication and transcription of DNA; protein synthesis (translation); regulation of gene… For more content click the Read More button below.
+This course provides an introduction to modern molecular biology and covers the molecular mechanisms of gene expression and fundamental aspects of recombinant DNA technology. The major topics covered include: the structure, function and properties of DNA and RNA; the replication and transcription of DNA; protein synthesis (translation); regulation of gene expression; molecular biological techniques (e.g. DNA cloning, hybridisation analysis, DNA sequencing, the polymerase chain reaction (PCR), and microarrays); bioinformatics; and applications of molecular biology. The practical sessions of this course have been designed to complement lecture material and introduce students to current experimental techniques in molecular biology.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1051 or CHEM1811 and CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821
+Exclusion Courses
+open_in_new
+Course
+BIOC2291
+BIOC2291 - Fundamentals of Molecular Biology
+open_in_new
+Course
+GENB1001
+GENB1001 - The Consumers Guide to DNA
+open_in_new
+Course
+GENS6011
+GENS6011 - The Consumers Guide to DNA
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2101
+抓取时间: 2025-10-14 03:03:55
+================================================================================
+
+Handbook - Principles of Biochemistry (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Biochemistry (Advanced) page
+bookmark_border
+Principles of Biochemistry (Advanced)
+BIOC2101
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+BIOC2101 aims to introduce students to modern biochemistry with an emphasis on how we, as humans, convert foods to useful energy. Major topics covered include proteins and enzymes, carbohydrate catabolism/storage, bioenergetics, protein catabolism, fat metabolism/storage, and the overall integration of these processes and pathways in maintaining metabolic homeostasis. This course… For more content click the Read More button below.
+BIOC2101 aims to introduce students to modern biochemistry with an emphasis on how we, as humans, convert foods to useful energy. Major topics covered include proteins and enzymes, carbohydrate catabolism/storage, bioenergetics, protein catabolism, fat metabolism/storage, and the overall integration of these processes and pathways in maintaining metabolic homeostasis. This course provides a solid context for new learning material by providing clinical, medical, and everyday applications that correspond to the central themes and topics. Practical classes are designed to complement the core biochemical concepts covered in lectures and introduce students to current laboratory techniques and biochemical assays.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1051 or CHEM1811 and CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821
+Exclusion Courses
+open_in_new
+Course
+BIOC1221
+BIOC1221 - Biochemistry for Prosthetics and Orthotics
+open_in_new
+Course
+BIOC2181
+BIOC2181 - Fundamentals of Biochemistry
+open_in_new
+Course
+GENB1002
+GENB1002 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+GENS6012
+GENS6012 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+LIFE2101
+LIFE2101 - Introductory Biochemistry and Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7
+Notes
+BIOC2101 comprises of three 1-hour lectures, one 1-hour tutorial, and one 3-hour laboratory class per week (7 hours per week).
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3271
+抓取时间: 2025-10-14 03:03:59
+================================================================================
+
+Handbook - Molecular Cell Biology 2
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Molecular Cell Biology 2 page
+bookmark_border
+Molecular Cell Biology 2
+BIOC3271
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and… For more content click the Read More button below.
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and cell biology. The course will present an overview of our current understanding of the molecular mechanisms that control cellular processes in health and disease and the techniques that are used to arrive at that understanding. Lectures presented in the course will cover molecular mechanisms of the recognition and interactions between cells, cell growth, intracellular signaling, genome and transcriptome regulation, plasma membrane and cytoskeleton organization, protein and lipid transport, and cellular stress. In addition, lectures on molecular mechanisms of conditions caused by dysregulation of these mechanisms, including growth disorders, cancer, obesity, atherosclerosis, and neurodegenerative disorders will be given. The course will include laboratory classes providing a high level of hands-on experience in experiment planning, laboratory techniques used in the fields of cell biology and biomedical research, and data analysis. A structured environment and a high level of peer interactions make these classes ideal for students with and without previous experience.
+This course is run in parallel with an advanced version, BIOC3671, which includes a research project. The advanced course is designed for students who plan to pursue research careers in molecular cell biology or related disciplines.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BIOC2101, BIOC2201
+Exclusion Courses
+open_in_new
+Course
+BIOC3671
+BIOC3671 - Molecular Cell Biology 2 (Advanced)
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3671
+抓取时间: 2025-10-14 03:04:08
+================================================================================
+
+Handbook - Molecular Cell Biology 2 (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Molecular Cell Biology 2 (Advanced) page
+bookmark_border
+Molecular Cell Biology 2 (Advanced)
+BIOC3671
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and… For more content click the Read More button below.
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and cell biology. The course will present an overview of our current understanding of the molecular mechanisms that control cellular processes in health and disease and the techniques that are used to arrive at that understanding. Lectures presented in the course will cover molecular mechanisms of the recognition and interactions between cells, cell growth, intracellular signaling, genome and transcriptome regulation, plasma membrane and cytoskeleton organization, protein and lipid transport, and cellular stress. In addition, lectures on molecular mechanisms of conditions caused by dysregulation of these mechanisms, including growth disorders, cancer, obesity, atherosclerosis, and neurodegenerative disorders will be given.
+This advanced version of the BIOC3271 course includes a research project performed in laboratory classes. This course is designed to suit students who plan to pursue research careers in molecular cell biology or related disciplines.
+This course is restricted to students enrolled in Advanced Sciences programs. Students in other programs can be enrolled in this course upon approval from the Course Authority.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BIOC2101, BIOC2201. Restricted to Advanced Science programs (3985, 3990, 3962, 3972, 3973, 3986, 3931, 3936)
+Exclusion Courses
+open_in_new
+Course
+BIOC3271
+BIOC3271 - Molecular Cell Biology 2
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2181
+抓取时间: 2025-10-14 03:04:43
+================================================================================
+
+Handbook - Fundamentals of Biochemistry
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Biochemistry page
+bookmark_border
+Fundamentals of Biochemistry
+BIOC2181
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Have you ever wondered why we need to eat and what happens to the food we eat once we digest it? Have you thought about what causes some people to become overweight and develop metabolic disorders and why most diets don’t work in the long term? Have you considered how… For more content click the Read More button below.
+Have you ever wondered why we need to eat and what happens to the food we eat once we digest it? Have you thought about what causes some people to become overweight and develop metabolic disorders and why most diets don’t work in the long term? Have you considered how long you will be able to survive without food? Or the best ways to improve your metabolism? The course aims to answer all these questions by introducing you to modern biochemistry.
+The course covers fundamental aspects of the structure-function relationships of proteins and enzymes; metabolic working of cells, tissues, and organs; the interrelationships between pathways of carbohydrate, lipid, and amino acid metabolism; the vital roles of enzymes and hormones in catalysis and metabolic regulation; the energy trapping mechanisms of animals and plants; interesting variations on the central metabolic pathways in various life forms. The lecture material will be supplemented by practical classes where you will conduct experiments as a group to diagnose metabolic conditions. Both lecture and practical class material will be reinforced and assessed during the weekly tutorials. You will be expected to work in groups throughout the term in the practical class and the tutorial for learning and assessments.
+This course covers essentially the same material as in BIOC2101 Principles of Biochemistry (Advanced), but in less detail and with more emphasis on the function of organisms and less emphasis on some of the underlying chemical mechanisms.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1831 or CHEM1832
+Exclusion Courses
+open_in_new
+Course
+BIOC1221
+BIOC1221 - Biochemistry for Prosthetics and Orthotics
+open_in_new
+Course
+BIOC2101
+BIOC2101 - Principles of Biochemistry (Advanced)
+open_in_new
+Course
+GENB1002
+GENB1002 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+GENS6012
+GENS6012 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+LIFE2101
+LIFE2101 - Introductory Biochemistry and Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8 hours/week
+Notes
+Students are expected to attend practicals and tutorial in person. The lectures will be delivered online.
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3111
+抓取时间: 2025-10-14 03:04:52
+================================================================================
+
+Handbook - Molecular Biology of Proteins
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Molecular Biology of Proteins page
+bookmark_border
+Molecular Biology of Proteins
+BIOC3111
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course builds on the concepts of protein structure and function that were introduced in the two pre-requisite courses, BIOC2101 and BIOC2201, to provide a comprehensive introduction to modern protein science. The lecture series covers fundamental aspects of protein structure and function, with an emphasis on the latest analytical tools… For more content click the Read More button below.
+This course builds on the concepts of protein structure and function that were introduced in the two pre-requisite courses, BIOC2101 and BIOC2201, to provide a comprehensive introduction to modern protein science. The lecture series covers fundamental aspects of protein structure and function, with an emphasis on the latest analytical tools and processes employed in protein characterisation. Other topics covered include protein-protein interactions, protein folding, and protein engineering, with a strong focus on proteomics, which is the large-scale study of proteins inside the cell. BIOC3111 is core to the Molecular and Cell Biology Major and a highly valuable elective in other related discipline areas such as biotechnology, bioinformatics, and biochemistry. BIOC3111 is designed to provide an authentic experience in the inquiry process underlying scientific research and discovery. In particular, the practical component is an extended 8-week project that engages students with the process of experimental design and provides extensive hands-on laboratory experience. The course also integrates focused training in scientific writing that is supported by thorough feedback on scientific report assignments.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: BIOC2101 or LIFE2101, BIOC2201
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3261
+抓取时间: 2025-10-14 03:15:49
+================================================================================
+
+Handbook - Human Biochemistry of Health and Disease
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Human Biochemistry of Health and Disease page
+bookmark_border
+Human Biochemistry of Health and Disease
+BIOC3261
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course showcases some more advanced aspects of biochemistry that are particularly relevant to humans, providing students with a background of normal metabolism as well as exposure to changes that occur in selected pathological states. Components of the course address specific clinical problems, such as heart disease, diabetes, cancer, and… For more content click the Read More button below.
+This course showcases some more advanced aspects of biochemistry that are particularly relevant to humans, providing students with a background of normal metabolism as well as exposure to changes that occur in selected pathological states. Components of the course address specific clinical problems, such as heart disease, diabetes, cancer, and neurological conditions.
+This course offers multiple opportunities to research, critically analyse and communicate the context related, with learning activities simulating a scientific conference.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BIOC2101 or BIOC2181
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2291
+抓取时间: 2025-10-14 04:50:17
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC1221
+抓取时间: 2025-10-14 04:51:08
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2201
+抓取时间: 2025-10-14 09:06:29
+================================================================================
+
+Handbook - Principles of Molecular Biology (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Molecular Biology (Advanced) page
+bookmark_border
+Principles of Molecular Biology (Advanced)
+BIOC2201
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course provides an introduction to modern molecular biology and covers the molecular mechanisms of gene expression and fundamental aspects of recombinant DNA technology. The major topics covered include: the structure, function and properties of DNA and RNA; the replication and transcription of DNA; protein synthesis (translation); regulation of gene… For more content click the Read More button below.
+This course provides an introduction to modern molecular biology and covers the molecular mechanisms of gene expression and fundamental aspects of recombinant DNA technology. The major topics covered include: the structure, function and properties of DNA and RNA; the replication and transcription of DNA; protein synthesis (translation); regulation of gene expression; molecular biological techniques (e.g. DNA cloning, hybridisation analysis, DNA sequencing, the polymerase chain reaction (PCR), and microarrays); bioinformatics; and applications of molecular biology. The practical sessions of this course have been designed to complement lecture material and introduce students to current experimental techniques in molecular biology.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1051 or CHEM1811 and CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821
+Exclusion Courses
+open_in_new
+Course
+BIOC2291
+BIOC2291 - Fundamentals of Molecular Biology
+open_in_new
+Course
+GENB1001
+GENB1001 - The Consumers Guide to DNA
+open_in_new
+Course
+GENS6011
+GENS6011 - The Consumers Guide to DNA
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2101
+抓取时间: 2025-10-14 09:06:33
+================================================================================
+
+Handbook - Principles of Biochemistry (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Principles of Biochemistry (Advanced) page
+bookmark_border
+Principles of Biochemistry (Advanced)
+BIOC2101
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+BIOC2101 aims to introduce students to modern biochemistry with an emphasis on how we, as humans, convert foods to useful energy. Major topics covered include proteins and enzymes, carbohydrate catabolism/storage, bioenergetics, protein catabolism, fat metabolism/storage, and the overall integration of these processes and pathways in maintaining metabolic homeostasis. This course… For more content click the Read More button below.
+BIOC2101 aims to introduce students to modern biochemistry with an emphasis on how we, as humans, convert foods to useful energy. Major topics covered include proteins and enzymes, carbohydrate catabolism/storage, bioenergetics, protein catabolism, fat metabolism/storage, and the overall integration of these processes and pathways in maintaining metabolic homeostasis. This course provides a solid context for new learning material by providing clinical, medical, and everyday applications that correspond to the central themes and topics. Practical classes are designed to complement the core biochemical concepts covered in lectures and introduce students to current laboratory techniques and biochemical assays.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1051 or CHEM1811 and CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821
+Exclusion Courses
+open_in_new
+Course
+BIOC1221
+BIOC1221 - Biochemistry for Prosthetics and Orthotics
+open_in_new
+Course
+BIOC2181
+BIOC2181 - Fundamentals of Biochemistry
+open_in_new
+Course
+GENB1002
+GENB1002 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+GENS6012
+GENS6012 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+LIFE2101
+LIFE2101 - Introductory Biochemistry and Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7
+Notes
+BIOC2101 comprises of three 1-hour lectures, one 1-hour tutorial, and one 3-hour laboratory class per week (7 hours per week).
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2181
+抓取时间: 2025-10-14 09:06:51
+================================================================================
+
+Handbook - Fundamentals of Biochemistry
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Biochemistry page
+bookmark_border
+Fundamentals of Biochemistry
+BIOC2181
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+Have you ever wondered why we need to eat and what happens to the food we eat once we digest it? Have you thought about what causes some people to become overweight and develop metabolic disorders and why most diets don’t work in the long term? Have you considered how… For more content click the Read More button below.
+Have you ever wondered why we need to eat and what happens to the food we eat once we digest it? Have you thought about what causes some people to become overweight and develop metabolic disorders and why most diets don’t work in the long term? Have you considered how long you will be able to survive without food? Or the best ways to improve your metabolism? The course aims to answer all these questions by introducing you to modern biochemistry.
+The course covers fundamental aspects of the structure-function relationships of proteins and enzymes; metabolic working of cells, tissues, and organs; the interrelationships between pathways of carbohydrate, lipid, and amino acid metabolism; the vital roles of enzymes and hormones in catalysis and metabolic regulation; the energy trapping mechanisms of animals and plants; interesting variations on the central metabolic pathways in various life forms. The lecture material will be supplemented by practical classes where you will conduct experiments as a group to diagnose metabolic conditions. Both lecture and practical class material will be reinforced and assessed during the weekly tutorials. You will be expected to work in groups throughout the term in the practical class and the tutorial for learning and assessments.
+This course covers essentially the same material as in BIOC2101 Principles of Biochemistry (Advanced), but in less detail and with more emphasis on the function of organisms and less emphasis on some of the underlying chemical mechanisms.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1831 or CHEM1832
+Exclusion Courses
+open_in_new
+Course
+BIOC1221
+BIOC1221 - Biochemistry for Prosthetics and Orthotics
+open_in_new
+Course
+BIOC2101
+BIOC2101 - Principles of Biochemistry (Advanced)
+open_in_new
+Course
+GENB1002
+GENB1002 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+GENS6012
+GENS6012 - Diet-Food, Fact, Fiction and Fallacy
+open_in_new
+Course
+LIFE2101
+LIFE2101 - Introductory Biochemistry and Microbiology
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8 hours/week
+Notes
+Students are expected to attend practicals and tutorial in person. The lectures will be delivered online.
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3111
+抓取时间: 2025-10-14 09:18:20
+================================================================================
+
+Handbook - Molecular Biology of Proteins
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Molecular Biology of Proteins page
+bookmark_border
+Molecular Biology of Proteins
+BIOC3111
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course builds on the concepts of protein structure and function that were introduced in the two pre-requisite courses, BIOC2101 and BIOC2201, to provide a comprehensive introduction to modern protein science. The lecture series covers fundamental aspects of protein structure and function, with an emphasis on the latest analytical tools… For more content click the Read More button below.
+This course builds on the concepts of protein structure and function that were introduced in the two pre-requisite courses, BIOC2101 and BIOC2201, to provide a comprehensive introduction to modern protein science. The lecture series covers fundamental aspects of protein structure and function, with an emphasis on the latest analytical tools and processes employed in protein characterisation. Other topics covered include protein-protein interactions, protein folding, and protein engineering, with a strong focus on proteomics, which is the large-scale study of proteins inside the cell. BIOC3111 is core to the Molecular and Cell Biology Major and a highly valuable elective in other related discipline areas such as biotechnology, bioinformatics, and biochemistry. BIOC3111 is designed to provide an authentic experience in the inquiry process underlying scientific research and discovery. In particular, the practical component is an extended 8-week project that engages students with the process of experimental design and provides extensive hands-on laboratory experience. The course also integrates focused training in scientific writing that is supported by thorough feedback on scientific report assignments.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: BIOC2101 or LIFE2101, BIOC2201
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3671
+抓取时间: 2025-10-14 09:18:33
+================================================================================
+
+Handbook - Molecular Cell Biology 2 (Advanced)
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Molecular Cell Biology 2 (Advanced) page
+bookmark_border
+Molecular Cell Biology 2 (Advanced)
+BIOC3671
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and… For more content click the Read More button below.
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and cell biology. The course will present an overview of our current understanding of the molecular mechanisms that control cellular processes in health and disease and the techniques that are used to arrive at that understanding. Lectures presented in the course will cover molecular mechanisms of the recognition and interactions between cells, cell growth, intracellular signaling, genome and transcriptome regulation, plasma membrane and cytoskeleton organization, protein and lipid transport, and cellular stress. In addition, lectures on molecular mechanisms of conditions caused by dysregulation of these mechanisms, including growth disorders, cancer, obesity, atherosclerosis, and neurodegenerative disorders will be given.
+This advanced version of the BIOC3271 course includes a research project performed in laboratory classes. This course is designed to suit students who plan to pursue research careers in molecular cell biology or related disciplines.
+This course is restricted to students enrolled in Advanced Sciences programs. Students in other programs can be enrolled in this course upon approval from the Course Authority.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BIOC2101, BIOC2201. Restricted to Advanced Science programs (3985, 3990, 3962, 3972, 3973, 3986, 3931, 3936)
+Exclusion Courses
+open_in_new
+Course
+BIOC3271
+BIOC3271 - Molecular Cell Biology 2
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3271
+抓取时间: 2025-10-14 09:19:13
+================================================================================
+
+Handbook - Molecular Cell Biology 2
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Molecular Cell Biology 2 page
+bookmark_border
+Molecular Cell Biology 2
+BIOC3271
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and… For more content click the Read More button below.
+The discipline of Molecular Cell Biology investigates how cells develop, operate, communicate, construct multicellular organisms, control their activities, and (on occasion) go awry. To study the properties of the molecules that contribute to all these activities, modern researchers employ concepts and experimental techniques drawn from biochemistry, molecular biology, genetics and cell biology. The course will present an overview of our current understanding of the molecular mechanisms that control cellular processes in health and disease and the techniques that are used to arrive at that understanding. Lectures presented in the course will cover molecular mechanisms of the recognition and interactions between cells, cell growth, intracellular signaling, genome and transcriptome regulation, plasma membrane and cytoskeleton organization, protein and lipid transport, and cellular stress. In addition, lectures on molecular mechanisms of conditions caused by dysregulation of these mechanisms, including growth disorders, cancer, obesity, atherosclerosis, and neurodegenerative disorders will be given. The course will include laboratory classes providing a high level of hands-on experience in experiment planning, laboratory techniques used in the fields of cell biology and biomedical research, and data analysis. A structured environment and a high level of peer interactions make these classes ideal for students with and without previous experience.
+This course is run in parallel with an advanced version, BIOC3671, which includes a research project. The advanced course is designed for students who plan to pursue research careers in molecular cell biology or related disciplines.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BIOC2101, BIOC2201
+Exclusion Courses
+open_in_new
+Course
+BIOC3671
+BIOC3671 - Molecular Cell Biology 2 (Advanced)
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hours per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC3261
+抓取时间: 2025-10-14 09:21:42
+================================================================================
+
+Handbook - Human Biochemistry of Health and Disease
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Human Biochemistry of Health and Disease page
+bookmark_border
+Human Biochemistry of Health and Disease
+BIOC3261
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course showcases some more advanced aspects of biochemistry that are particularly relevant to humans, providing students with a background of normal metabolism as well as exposure to changes that occur in selected pathological states. Components of the course address specific clinical problems, such as heart disease, diabetes, cancer, and… For more content click the Read More button below.
+This course showcases some more advanced aspects of biochemistry that are particularly relevant to humans, providing students with a background of normal metabolism as well as exposure to changes that occur in selected pathological states. Components of the course address specific clinical problems, such as heart disease, diabetes, cancer, and neurological conditions.
+This course offers multiple opportunities to research, critically analyse and communicate the context related, with learning activities simulating a scientific conference.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BIOC2101 or BIOC2181
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+7 hrs/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Science
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Biotechnology and Biomolecular Sciences
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010901 Biochemistry and Cell Biology
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC2291
+抓取时间: 2025-10-14 12:47:46
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BIOC1221
+抓取时间: 2025-10-14 12:48:02
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+

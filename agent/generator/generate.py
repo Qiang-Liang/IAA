@@ -18,7 +18,7 @@ llm = ChatGoogleGenerativeAI(
 
 # criterion the prompt send to LLM
 prompt = ChatPromptTemplate.from_template("""
-You are a helpful assistant. Answer the user's question using the chat history and retrieved facts.
+You are a helpful assistant for UNSW academic information. Answer the user's question using the chat history and retrieved facts.
 
 Chat History:
 {chat_history}
@@ -26,46 +26,31 @@ Chat History:
 User Question:
 {query}
 
-retrieved facts:
+Retrieved Facts (with source URLs):
 {facts}
 
-Answer computersively first.
-and list the top 1 most relative facts if not have this ignore it.
-then suggest 2-3 intelligent follow-up questions that the user might ask next.
+Instructions:
+1. Answer the question comprehensively using the retrieved facts
+2. **ALWAYS cite your sources by including the URL** in your answer like this:
+   - For course information: "According to [course name](URL)..."
+   - Or: "Based on the handbook (URL), ..."
+   - Format: Use markdown links or explicitly show the URL
+3. List the top 1 most relative facts with their URL if available
+4. Suggest 2-3 intelligent follow-up questions that the user might ask next
+
+Remember: Always show where the information comes from by displaying the source URL!
 """)
 # send prompt to LLM
 chain = prompt | llm
 
 # generate node
 def generate_response(state: GraphState) -> GraphState:
-    # send chat history, facts, citations to LLM
     chat_txt = "\n".join(getattr(m, "content", str(m)) for m in state.get("chat_history", []))
     facts = "\n".join(state.get("facts", []))
-    #citations = "\n".join(getattr(m, "source", str(m)) for m in state.get("citations", []))
     response = chain.invoke({"chat_history": chat_txt, "query": state["query"], "facts": facts})
     
     full_text = response.content
     
-    # extract the follow-up and main answer
-    #if "\n\n" in full_text:
-        
-        # the structure of LLM reply is like
-    """
-        <main answer>
-        1. suggest question
-        2. suggest question
-        """
-    """
-        main, last_block = full_text.strip().rsplit("\n\n", 1)
-        lines = last_block.strip().split("\n")
-        suggestions = [
-            line.lstrip("1234567890.:-• ").strip()
-            for line in lines if len(line.split()) > 2
-        ][:3]
-        if not suggestions:
-            main = full_text
-    else:
-    """
     main = full_text
     
     return {

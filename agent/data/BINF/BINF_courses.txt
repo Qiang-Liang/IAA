@@ -1,0 +1,947 @@
+BINF - BINF (BINF)
+================================================================================
+总课程数: 12
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF3010
+抓取时间: 2025-10-14 03:03:23
+================================================================================
+
+Handbook - Applied Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Applied Bioinformatics page
+bookmark_border
+Applied Bioinformatics
+BINF3010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Dive into the dynamic world of Applied Bioinformatics, a course designed to bridge the gap between computational technology and biological discovery. This course will give you the opportunity to apply computational strategies in tackling pressing challenges in biology, focusing on the practical aspects of managing, analysing, and interpreting complex biological… For more content click the Read More button below.
+Dive into the dynamic world of Applied Bioinformatics, a course designed to bridge the gap between computational technology and biological discovery. This course will give you the opportunity to apply computational strategies in tackling pressing challenges in biology, focusing on the practical aspects of managing, analysing, and interpreting complex biological data. Through a blend of theoretical foundations and hands-on practice, you will become proficient in utilizing cutting-edge bioinformatics tools and techniques. This includes the analysis of DNA, RNA, and protein data, as well as the exploration of molecular structure and function.
+Structured to mirror real-life bioinformatics inquiries, this course emphasizes the application of bioinformatics in understanding and solving biological problems. As you progress, you will acquire a toolkit that prepares you to contribute to the fields of genomics, proteomics, and more. This course is more than an educational journey; it is a step towards diverse career paths, from bioinformatician to wet-lab scientist seeking an introduction to essential bioinformatic tools. No prior programming experience is necessary; it will be taught in the course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS2204 or BABS2264 or BIOC2201
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010999 Biological Sciences not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF2010
+抓取时间: 2025-10-14 03:03:37
+================================================================================
+
+Handbook - Introduction to Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Introduction to Bioinformatics page
+bookmark_border
+Introduction to Bioinformatics
+BINF2010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The course surveys the major areas of bioinformatics, exploring the history of bioinformatics in relation to advances in computing hardware and software; the biological problems currently being addressed using bioinformatics; and future applications of bioinformatics. Major topics include genomics; genome sequencing projects; proteomics; structural genomics; systems biology; phylogeny; medical informatics;… For more content click the Read More button below.
+The course surveys the major areas of bioinformatics, exploring the history of bioinformatics in relation to advances in computing hardware and software; the biological problems currently being addressed using bioinformatics; and future applications of bioinformatics. Major topics include genomics; genome sequencing projects; proteomics; structural genomics; systems biology; phylogeny; medical informatics; and commercial applications of bioinformatics. The general nature of the data, computational problems and the approaches employed will be discussed in each case. Bioinformatics will be discussed both as a scientific discipline and as an engineering discipline. The course will also explore the role of bioinformatics in the biotechnology and pharmaceutical industries and ethical issues associated with biological data. Lectures are supplemented by practical exposure to public and commercial bioinformatics web sites and to commonly used bioinformatics software.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 OR DPST1051
+Exclusion Courses
+open_in_new
+Course
+BINF1001
+BINF1001 - Bioinformatics 1
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010999 Biological Sciences not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF3020
+抓取时间: 2025-10-14 04:28:40
+================================================================================
+
+Handbook - Computational Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Bioinformatics page
+bookmark_border
+Computational Bioinformatics
+BINF3020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include… For more content click the Read More button below.
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include sequence analysis, gene expression and function, networks of interaction, and systems modelling.
+Specific topics include: Algorithms and representations in DNA and protein sequence analysis: string matching and alignment, tree building methods, hidden Markov models and other probabilistic representations, genome assembly and mapping. Computational representations in systems biology including Boolean and Bayesian networks. Optimisation and machine learning approaches used in bioinformatics.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP2041 AND BINF2010
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010999 Biological Sciences not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF1001
+抓取时间: 2025-10-14 04:50:59
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF4920
+抓取时间: 2025-10-14 08:44:01
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF2010
+抓取时间: 2025-10-14 09:18:03
+================================================================================
+
+Handbook - Introduction to Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Introduction to Bioinformatics page
+bookmark_border
+Introduction to Bioinformatics
+BINF2010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+The course surveys the major areas of bioinformatics, exploring the history of bioinformatics in relation to advances in computing hardware and software; the biological problems currently being addressed using bioinformatics; and future applications of bioinformatics. Major topics include genomics; genome sequencing projects; proteomics; structural genomics; systems biology; phylogeny; medical informatics;… For more content click the Read More button below.
+The course surveys the major areas of bioinformatics, exploring the history of bioinformatics in relation to advances in computing hardware and software; the biological problems currently being addressed using bioinformatics; and future applications of bioinformatics. Major topics include genomics; genome sequencing projects; proteomics; structural genomics; systems biology; phylogeny; medical informatics; and commercial applications of bioinformatics. The general nature of the data, computational problems and the approaches employed will be discussed in each case. Bioinformatics will be discussed both as a scientific discipline and as an engineering discipline. The course will also explore the role of bioinformatics in the biotechnology and pharmaceutical industries and ethical issues associated with biological data. Lectures are supplemented by practical exposure to public and commercial bioinformatics web sites and to commonly used bioinformatics software.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS1201 OR DPST1051
+Exclusion Courses
+open_in_new
+Course
+BINF1001
+BINF1001 - Bioinformatics 1
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010999 Biological Sciences not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF3020
+抓取时间: 2025-10-14 09:18:29
+================================================================================
+
+Handbook - Computational Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Bioinformatics page
+bookmark_border
+Computational Bioinformatics
+BINF3020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include… For more content click the Read More button below.
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include sequence analysis, gene expression and function, networks of interaction, and systems modelling.
+Specific topics include: Algorithms and representations in DNA and protein sequence analysis: string matching and alignment, tree building methods, hidden Markov models and other probabilistic representations, genome assembly and mapping. Computational representations in systems biology including Boolean and Bayesian networks. Optimisation and machine learning approaches used in bioinformatics.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP2041 AND BINF2010
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010999 Biological Sciences not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF3010
+抓取时间: 2025-10-14 09:19:17
+================================================================================
+
+Handbook - Applied Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Applied Bioinformatics page
+bookmark_border
+Applied Bioinformatics
+BINF3010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Dive into the dynamic world of Applied Bioinformatics, a course designed to bridge the gap between computational technology and biological discovery. This course will give you the opportunity to apply computational strategies in tackling pressing challenges in biology, focusing on the practical aspects of managing, analysing, and interpreting complex biological… For more content click the Read More button below.
+Dive into the dynamic world of Applied Bioinformatics, a course designed to bridge the gap between computational technology and biological discovery. This course will give you the opportunity to apply computational strategies in tackling pressing challenges in biology, focusing on the practical aspects of managing, analysing, and interpreting complex biological data. Through a blend of theoretical foundations and hands-on practice, you will become proficient in utilizing cutting-edge bioinformatics tools and techniques. This includes the analysis of DNA, RNA, and protein data, as well as the exploration of molecular structure and function.
+Structured to mirror real-life bioinformatics inquiries, this course emphasizes the application of bioinformatics in understanding and solving biological problems. As you progress, you will acquire a toolkit that prepares you to contribute to the fields of genomics, proteomics, and more. This course is more than an educational journey; it is a step towards diverse career paths, from bioinformatician to wet-lab scientist seeking an introduction to essential bioinformatic tools. No prior programming experience is necessary; it will be taught in the course.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: BABS2204 or BABS2264 or BIOC2201
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+010999 Biological Sciences not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/BINF9020
+抓取时间: 2025-10-14 12:03:12
+================================================================================
+
+Handbook - Computational Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Bioinformatics page
+bookmark_border
+Computational Bioinformatics
+BINF9020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include… For more content click the Read More button below.
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include sequence analysis, gene expression and function, networks of interaction, and systems modelling.
+Specific topics include: Algorithms and representations in DNA and protein sequence analysis: string matching and alignment, tree building methods, hidden Markov models and other probabilistic representations, genome assembly and mapping. Computational representations in systems biology including Boolean and Bayesian networks. Optimisation and machine learning approaches used in bioinformatics.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP9044
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039903 Biomedical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF1001
+抓取时间: 2025-10-14 13:11:08
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/BINF4920
+抓取时间: 2025-10-14 17:32:19
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/BINF9020
+抓取时间: 2025-10-14 21:01:52
+================================================================================
+
+Handbook - Computational Bioinformatics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computational Bioinformatics page
+bookmark_border
+Computational Bioinformatics
+BINF9020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include… For more content click the Read More button below.
+This course explores the computational basis of bioinformatics and complements and extends understanding of bioinformatics tools and resources acquired in other courses, with a focus on the analysis of complex biological datasets and the application of mathematical and computational methods to problems in modern life science. Example domains include sequence analysis, gene expression and function, networks of interaction, and systems modelling.
+Specific topics include: Algorithms and representations in DNA and protein sequence analysis: string matching and alignment, tree building methods, hidden Markov models and other probabilistic representations, genome assembly and mapping. Computational representations in systems biology including Boolean and Bayesian networks. Optimisation and machine learning approaches used in bioinformatics.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP9044
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Computer Science and Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039903 Biomedical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

@@ -1,0 +1,1641 @@
+ATOM - ATOM (ATOM)
+================================================================================
+总课程数: 16
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM2000
+抓取时间: 2025-10-14 05:38:41
+================================================================================
+
+Handbook - Introduction to Atomic Energy
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Introduction to Atomic Energy page
+bookmark_border
+Introduction to Atomic Energy
+ATOM2000
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course provides the basic background knowledge, understanding and vocabulary that is unique to nuclear engineering. In doing so, this course also provides the foundations for later courses in the Nuclear Engineering specialisation. The course will introduce a wide breadth of topics. These include nuclear fission and fusion, the historical… For more content click the Read More button below.
+This course provides the basic background knowledge, understanding and vocabulary that is unique to nuclear engineering. In doing so, this course also provides the foundations for later courses in the Nuclear Engineering specialisation.
+The course will introduce a wide breadth of topics. These include nuclear fission and fusion, the historical context of nuclear engineering, the impact of radiation on matter, fuel fabrication and the fuel cycle, radioactive wastes and storage methods, reactor accidents, and nuclear safety and licensing.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: MATS1110 and (PHYS1121 or PHYS1131)
+Exclusion Courses
+open_in_new
+Course
+ENGG3741
+ENGG3741 - Introduction to Nuclear Engineering
+open_in_new
+Course
+ENGG9741
+ENGG9741 - Introduction to Nuclear Engineering
+open_in_new
+Course
+YENG9741
+YENG9741 - Nuclear Power Engineering
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM3002
+抓取时间: 2025-10-14 05:38:50
+================================================================================
+
+Handbook - Neutronics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Neutronics page
+bookmark_border
+Neutronics
+ATOM3002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides students with an introduction to the key elements of neutron physics within a nuclear reactor. Students completing this course will be able to discuss aspects of reactor physics and the implications that reactor physics has on the engineering and safety of nuclear systems. Students will be able… For more content click the Read More button below.
+This course provides students with an introduction to the key elements of neutron physics within a nuclear reactor. Students completing this course will be able to discuss aspects of reactor physics and the implications that reactor physics has on the engineering and safety of nuclear systems. Students will be able to perform analyses on simple reactor geometries and describe and understand the main kinetic mechanisms, and their significance, on reactor design and control. Analytical and computational techniques will be used by the student to solve neutron physics problems.
+A review of the accident at the Chernobyl nuclear power plant is presented to highlight the link between neutron physics and reactor safety. Key concepts such as neutron flux and diffusion are first introduced. These are then utilised to demonstrate multiplication and criticality. The neutron life cycle in thermal reactors is described along with fast and delayed neutron production. Reactor kinetics are discussed including doubling times, reactivity feedback mechanisms, power and temperature coefficients, and Xenon poisoning.
+The course material is highly technical in nature. Students taking this course are expected to have the mathematical skills of second year engineering students, so that they are able manipulate and solve the mathematical expressions inherent to neutron physics problems. Students are expected to be familiar with coding principles so that they can operate codes on high performance computers to solve neutron physics problems. Students must also have completed an introductory course on Nuclear Engineering prior to this course, as the material builds on the physical processes at work during fission including neutron flux, criticality, moderation, reactor dynamics and transients.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: (ATOM2000 or ENGG3741 or ENGG9741) and (MATH2018 or MATH2019) and ENGG1811 and PHYS2117
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM3001
+抓取时间: 2025-10-14 05:38:54
+================================================================================
+
+Handbook - Nuclear Reactor Coolants
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Nuclear Reactor Coolants page
+bookmark_border
+Nuclear Reactor Coolants
+ATOM3001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides students with an in-depth understanding of the thermophysical properties, selection criteria, and performance characteristics of various coolant materials used in nuclear reactors. Students will investigate the heat transfer and hydraulic mechanisms that transmit power from the fuel to the turbine, enabling the safe and efficient operation of… For more content click the Read More button below.
+This course provides students with an in-depth understanding of the thermophysical properties, selection criteria, and performance characteristics of various coolant materials used in nuclear reactors. Students will investigate the heat transfer and hydraulic mechanisms that transmit power from the fuel to the turbine, enabling the safe and efficient operation of a power plant. Two-phase fluid flow and nucleate boiling will be discussed, with students examining strategies for managing coolant system integrity and reliability under normal and accident conditions.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: ATOM2000 and MMAN2700 and (ENGG2500 or MMAN2600)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM9910
+抓取时间: 2025-10-14 05:38:59
+================================================================================
+
+Handbook - Special Topic in Nuclear Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Special Topic in Nuclear Engineering page
+bookmark_border
+Special Topic in Nuclear Engineering
+ATOM9910
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Course Attributes
+Delivery
+Overview
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course… For more content click the Read More button below.
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course content will be made available on the School's website in advance of each offering. It should be noted that the course may not be available every year, hence you are encouraged to check the website for updates on upcoming offerings.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Completion of 48 UOC
+Course Attributes
+Expand all
+Offered irregularly or alternate years
+keyboard_arrow_down
+The UNSW Handbook serves as a comprehensive catalogue of our courses, which are not all available every year.  This course has been flagged as being offered on an irregular or alternate year basis.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4hr per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM4001
+抓取时间: 2025-10-14 05:39:03
+================================================================================
+
+Handbook - Reactor Engineering and Control
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reactor Engineering and Control page
+bookmark_border
+Reactor Engineering and Control
+ATOM4001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course integrates in-depth knowledge of neutron physics and thermohydraulics to examine the complexities of reactor dynamics, control theory, and the safety protocols essential for the safe operation of a nuclear reactor. Students will be introduced to linear control system theory, employing block diagrams and frequency analysis to model the… For more content click the Read More button below.
+This course integrates in-depth knowledge of neutron physics and thermohydraulics to examine the complexities of reactor dynamics, control theory, and the safety protocols essential for the safe operation of a nuclear reactor. Students will be introduced to linear control system theory, employing block diagrams and frequency analysis to model the reactor's state, stability, and optimal design. Practical experience will be gained through the operation of a reactor simulator, demonstrating the impact of reactor design and operator actions on the reactor's response. Students completing this course will be able to confidently address the challenges of reactor system control by comprehending, configuring, and utilizing the feedback mechanisms inherent within a nuclear reactor.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: ATOM3001 and ATOM3002
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM4100
+抓取时间: 2025-10-14 05:39:12
+================================================================================
+
+Handbook - Nuclear Engineering Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Nuclear Engineering Design page
+bookmark_border
+Nuclear Engineering Design
+ATOM4100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Nuclear Engineering Design is a capstone course in the Nuclear Engineering Honours specialistion which gives students an opportunity to integrate their knowledge and nuclear engineering skills from preceding courses to design a nuclear fission reactor. Working in small groups, students divide the key elements of reactor design - reactor physics,… For more content click the Read More button below.
+Nuclear Engineering Design is a capstone course in the Nuclear Engineering Honours specialistion which gives students an opportunity to integrate their knowledge and nuclear engineering skills from preceding courses to design a nuclear fission reactor. Working in small groups, students divide the key elements of reactor design - reactor physics, thermal hydraulics and nuclear materials – among team members and produce a combined design report, backed up by individual reports on the rationale for design choices in their area of specialization. Various offerings of the course have targeted reactor designs for powering space missions, naval propulsion, and small and modular microreactor designs for disaster response and remote power systems, such as mines and forward operating army base. Students are assisted by the detailed functional requirements specification for the reactor design, provided in week one, lectures on key topics, and guidance from teaching staff specialized in each of the three topic areas. The assessments encourage students to self-evaluate justify their design choices, leading to technical contestability as an important outcome.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: ATOM3003 and ATOM4001 and DESN3000
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM3003
+抓取时间: 2025-10-14 05:39:20
+================================================================================
+
+Handbook - Nuclear Reactor Degradation and Lifecycles
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Nuclear Reactor Degradation and Lifecycles page
+bookmark_border
+Nuclear Reactor Degradation and Lifecycles
+ATOM3003
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides students with an understanding of the degradation mechanisms that must be accounted for in nuclear energy. The course will explore the life cycle of nuclear materials from production to disposal, with a specific focus on in-core usage and the effects of radiation damage. Students will be encouraged… For more content click the Read More button below.
+This course provides students with an understanding of the degradation mechanisms that must be accounted for in nuclear energy. The course will explore the life cycle of nuclear materials from production to disposal, with a specific focus on in-core usage and the effects of radiation damage. Students will be encouraged to evaluate the sustainability and environmental impact of nuclear materials throughout their entire lifespan, from cradle to grave. Students will gain knowledge of the materials used in nuclear reactors, their properties and their interactions within a nuclear environment. By examining the degradation of materials in extreme environments, students will gain an appreciation for the most pressing material challenges in the nuclear industry.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: MATS1110 and (ATOM2000 or ENGG3741 or ENGG9741)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/ATOM9910
+抓取时间: 2025-10-14 12:06:21
+================================================================================
+
+Handbook - Special Topic in Nuclear Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Special Topic in Nuclear Engineering page
+bookmark_border
+Special Topic in Nuclear Engineering
+ATOM9910
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course… For more content click the Read More button below.
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course content will be made available on the School's website in advance of each offering. It should be noted that the course may not be available every year, hence you are encouraged to check the website for updates on upcoming offerings.
+Read More
+about Overview
+Course Attributes
+Expand all
+Offered irregularly or alternate years
+keyboard_arrow_down
+The UNSW Handbook serves as a comprehensive catalogue of our courses, which are not all available every year.  This course has been flagged as being offered on an irregular or alternate year basis.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4hr per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM9910
+抓取时间: 2025-10-14 13:53:51
+================================================================================
+
+Handbook - Special Topic in Nuclear Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Special Topic in Nuclear Engineering page
+bookmark_border
+Special Topic in Nuclear Engineering
+ATOM9910
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Course Attributes
+Delivery
+Overview
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course… For more content click the Read More button below.
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course content will be made available on the School's website in advance of each offering. It should be noted that the course may not be available every year, hence you are encouraged to check the website for updates on upcoming offerings.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Completion of 48 UOC
+Course Attributes
+Expand all
+Offered irregularly or alternate years
+keyboard_arrow_down
+The UNSW Handbook serves as a comprehensive catalogue of our courses, which are not all available every year.  This course has been flagged as being offered on an irregular or alternate year basis.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4hr per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM3003
+抓取时间: 2025-10-14 13:53:55
+================================================================================
+
+Handbook - Nuclear Reactor Degradation and Lifecycles
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Nuclear Reactor Degradation and Lifecycles page
+bookmark_border
+Nuclear Reactor Degradation and Lifecycles
+ATOM3003
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides students with an understanding of the degradation mechanisms that must be accounted for in nuclear energy. The course will explore the life cycle of nuclear materials from production to disposal, with a specific focus on in-core usage and the effects of radiation damage. Students will be encouraged… For more content click the Read More button below.
+This course provides students with an understanding of the degradation mechanisms that must be accounted for in nuclear energy. The course will explore the life cycle of nuclear materials from production to disposal, with a specific focus on in-core usage and the effects of radiation damage. Students will be encouraged to evaluate the sustainability and environmental impact of nuclear materials throughout their entire lifespan, from cradle to grave. Students will gain knowledge of the materials used in nuclear reactors, their properties and their interactions within a nuclear environment. By examining the degradation of materials in extreme environments, students will gain an appreciation for the most pressing material challenges in the nuclear industry.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: MATS1110 and (ATOM2000 or ENGG3741 or ENGG9741)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM2000
+抓取时间: 2025-10-14 13:54:00
+================================================================================
+
+Handbook - Introduction to Atomic Energy
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Introduction to Atomic Energy page
+bookmark_border
+Introduction to Atomic Energy
+ATOM2000
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Exclusion Courses
+Delivery
+Overview
+This course provides the basic background knowledge, understanding and vocabulary that is unique to nuclear engineering. In doing so, this course also provides the foundations for later courses in the Nuclear Engineering specialisation. The course will introduce a wide breadth of topics. These include nuclear fission and fusion, the historical… For more content click the Read More button below.
+This course provides the basic background knowledge, understanding and vocabulary that is unique to nuclear engineering. In doing so, this course also provides the foundations for later courses in the Nuclear Engineering specialisation.
+The course will introduce a wide breadth of topics. These include nuclear fission and fusion, the historical context of nuclear engineering, the impact of radiation on matter, fuel fabrication and the fuel cycle, radioactive wastes and storage methods, reactor accidents, and nuclear safety and licensing.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: MATS1110 and (PHYS1121 or PHYS1131)
+Exclusion Courses
+open_in_new
+Course
+ENGG3741
+ENGG3741 - Introduction to Nuclear Engineering
+open_in_new
+Course
+ENGG9741
+ENGG9741 - Introduction to Nuclear Engineering
+open_in_new
+Course
+YENG9741
+YENG9741 - Nuclear Power Engineering
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM3001
+抓取时间: 2025-10-14 13:54:13
+================================================================================
+
+Handbook - Nuclear Reactor Coolants
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Nuclear Reactor Coolants page
+bookmark_border
+Nuclear Reactor Coolants
+ATOM3001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides students with an in-depth understanding of the thermophysical properties, selection criteria, and performance characteristics of various coolant materials used in nuclear reactors. Students will investigate the heat transfer and hydraulic mechanisms that transmit power from the fuel to the turbine, enabling the safe and efficient operation of… For more content click the Read More button below.
+This course provides students with an in-depth understanding of the thermophysical properties, selection criteria, and performance characteristics of various coolant materials used in nuclear reactors. Students will investigate the heat transfer and hydraulic mechanisms that transmit power from the fuel to the turbine, enabling the safe and efficient operation of a power plant. Two-phase fluid flow and nucleate boiling will be discussed, with students examining strategies for managing coolant system integrity and reliability under normal and accident conditions.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: ATOM2000 and MMAN2700 and (ENGG2500 or MMAN2600)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM4001
+抓取时间: 2025-10-14 13:54:17
+================================================================================
+
+Handbook - Reactor Engineering and Control
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reactor Engineering and Control page
+bookmark_border
+Reactor Engineering and Control
+ATOM4001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course integrates in-depth knowledge of neutron physics and thermohydraulics to examine the complexities of reactor dynamics, control theory, and the safety protocols essential for the safe operation of a nuclear reactor. Students will be introduced to linear control system theory, employing block diagrams and frequency analysis to model the… For more content click the Read More button below.
+This course integrates in-depth knowledge of neutron physics and thermohydraulics to examine the complexities of reactor dynamics, control theory, and the safety protocols essential for the safe operation of a nuclear reactor. Students will be introduced to linear control system theory, employing block diagrams and frequency analysis to model the reactor's state, stability, and optimal design. Practical experience will be gained through the operation of a reactor simulator, demonstrating the impact of reactor design and operator actions on the reactor's response. Students completing this course will be able to confidently address the challenges of reactor system control by comprehending, configuring, and utilizing the feedback mechanisms inherent within a nuclear reactor.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: ATOM3001 and ATOM3002
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM3002
+抓取时间: 2025-10-14 13:54:21
+================================================================================
+
+Handbook - Neutronics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Neutronics page
+bookmark_border
+Neutronics
+ATOM3002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides students with an introduction to the key elements of neutron physics within a nuclear reactor. Students completing this course will be able to discuss aspects of reactor physics and the implications that reactor physics has on the engineering and safety of nuclear systems. Students will be able… For more content click the Read More button below.
+This course provides students with an introduction to the key elements of neutron physics within a nuclear reactor. Students completing this course will be able to discuss aspects of reactor physics and the implications that reactor physics has on the engineering and safety of nuclear systems. Students will be able to perform analyses on simple reactor geometries and describe and understand the main kinetic mechanisms, and their significance, on reactor design and control. Analytical and computational techniques will be used by the student to solve neutron physics problems.
+A review of the accident at the Chernobyl nuclear power plant is presented to highlight the link between neutron physics and reactor safety. Key concepts such as neutron flux and diffusion are first introduced. These are then utilised to demonstrate multiplication and criticality. The neutron life cycle in thermal reactors is described along with fast and delayed neutron production. Reactor kinetics are discussed including doubling times, reactivity feedback mechanisms, power and temperature coefficients, and Xenon poisoning.
+The course material is highly technical in nature. Students taking this course are expected to have the mathematical skills of second year engineering students, so that they are able manipulate and solve the mathematical expressions inherent to neutron physics problems. Students are expected to be familiar with coding principles so that they can operate codes on high performance computers to solve neutron physics problems. Students must also have completed an introductory course on Nuclear Engineering prior to this course, as the material builds on the physical processes at work during fission including neutron flux, criticality, moderation, reactor dynamics and transients.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: (ATOM2000 or ENGG3741 or ENGG9741) and (MATH2018 or MATH2019) and ENGG1811 and PHYS2117
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/ATOM4100
+抓取时间: 2025-10-14 13:54:30
+================================================================================
+
+Handbook - Nuclear Engineering Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Nuclear Engineering Design page
+bookmark_border
+Nuclear Engineering Design
+ATOM4100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Nuclear Engineering Design is a capstone course in the Nuclear Engineering Honours specialistion which gives students an opportunity to integrate their knowledge and nuclear engineering skills from preceding courses to design a nuclear fission reactor. Working in small groups, students divide the key elements of reactor design - reactor physics,… For more content click the Read More button below.
+Nuclear Engineering Design is a capstone course in the Nuclear Engineering Honours specialistion which gives students an opportunity to integrate their knowledge and nuclear engineering skills from preceding courses to design a nuclear fission reactor. Working in small groups, students divide the key elements of reactor design - reactor physics, thermal hydraulics and nuclear materials – among team members and produce a combined design report, backed up by individual reports on the rationale for design choices in their area of specialization. Various offerings of the course have targeted reactor designs for powering space missions, naval propulsion, and small and modular microreactor designs for disaster response and remote power systems, such as mines and forward operating army base. Students are assisted by the detailed functional requirements specification for the reactor design, provided in week one, lectures on key topics, and guidance from teaching staff specialized in each of the three topic areas. The assessments encourage students to self-evaluate justify their design choices, leading to technical contestability as an important outcome.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: ATOM3003 and ATOM4001 and DESN3000
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3 hrs per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/ATOM9910
+抓取时间: 2025-10-14 20:52:58
+================================================================================
+
+Handbook - Special Topic in Nuclear Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Special Topic in Nuclear Engineering page
+bookmark_border
+Special Topic in Nuclear Engineering
+ATOM9910
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course… For more content click the Read More button below.
+This course will involve a detailed examination of novel, emerging or advanced topics in the broad field of nuclear technology. Its content will change each time the course is run to allow for presentation of the content by visitors with recognised expertise in the topic. Comprehensive details of the course content will be made available on the School's website in advance of each offering. It should be noted that the course may not be available every year, hence you are encouraged to check the website for updates on upcoming offerings.
+Read More
+about Overview
+Course Attributes
+Expand all
+Offered irregularly or alternate years
+keyboard_arrow_down
+The UNSW Handbook serves as a comprehensive catalogue of our courses, which are not all available every year.  This course has been flagged as being offered on an irregular or alternate year basis.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4hr per week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+039999 Engineering and Related Technologies not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

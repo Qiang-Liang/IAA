@@ -1,0 +1,3551 @@
+MTRN - MTRN (MTRN)
+================================================================================
+总课程数: 36
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4231
+抓取时间: 2025-10-14 05:37:44
+================================================================================
+
+Handbook - Robotics Project
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics Project page
+bookmark_border
+Robotics Project
+MTRN4231
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Course Attributes
+Delivery
+Overview
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic… For more content click the Read More button below.
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic solution involving one manipulator in a practical application. This course will encourage students to improve their problem solving, project management and group work skills as a foundation for graduate positions.
+Students enrolling in this course are assumed to have an understanding of inverse and forward kinematics, robotic manipulators and end effectors, and the evaluation of robo performance (all from MTRN4230). In addition, students are assumed to be fluent in project management practices and have experience with project-based teamwork from previous courses.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN4230
+Course Attributes
+Expand all
+Capstone
+keyboard_arrow_down
+This course is normally taken toward the end of a program and it typically incorporates a research project or examination on a broader context of the study.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030199 Manufacturing Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN9400
+抓取时间: 2025-10-14 05:37:49
+================================================================================
+
+Handbook - Control of Robotic Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Control of Robotic Systems page
+bookmark_border
+Control of Robotic Systems
+MTRN9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust… For more content click the Read More button below.
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust control, and are expected to learn how to control the motion of different robotic systems such as rigid manipulators, unicycle robots and quadrotors using nonlinear controllers. The course projects require students to use simulation software and control theory to model and control different robotic systems.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN3200 OR ELEC3114 OR ELEC4631
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN2500
+抓取时间: 2025-10-14 05:44:25
+================================================================================
+
+Handbook - Computing for Mechatronic Engineers
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing for Mechatronic Engineers page
+bookmark_border
+Computing for Mechatronic Engineers
+MTRN2500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course will teach students C++ programming in a mechatronic engineering context where interfacing with external devices is needed. The courses in the Mechatronics discipline are built upon four different areas. They are: mechanical design, computing, electronics and microprocessors, and control systems. The latter three areas are interrelated, and this… For more content click the Read More button below.
+This course will teach students C++ programming in a mechatronic engineering context where interfacing with external devices is needed.
+The courses in the Mechatronics discipline are built upon four different areas. They are: mechanical design, computing, electronics and microprocessors, and control systems. The latter three areas are interrelated, and this course forms a cornerstone of the fundamental courses on which the Mechatronic Engineering program at UNSW is built. A high level of programming skill is necessary to develop customised interface routines to communicate with/control various elements of Mechatronic systems. This knowledge is essential in programming control systems and developing software modules for the interfacing of various hardware elements together to form complete Mechatronic Systems.
+Students enrolling in this course are expected to have a fundamental understanding of procedural programming, exposure to version control systems and experience with software design to the level expected in COMP2521.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP2521
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3210
+抓取时间: 2025-10-14 05:44:29
+================================================================================
+
+Handbook - Feedback Control Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Feedback Control Systems page
+bookmark_border
+Feedback Control Systems
+MTRN3210
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems. Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace… For more content click the Read More button below.
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems.
+Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace transforms, transfer functions, block diagrams, transient and steady-state response of first and second-order systems, poles and zeros, the concept of system stability, root locus, Bode and Nyquist plots, PID control, lead and lag compensators, frequency domain control design, state space models, state feedback control, controllability and observability, and Luenberger observer.
+This course is specifically designed for Mechatronics and Robotics students and incorporates relevant mechatronic examples.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN2300 AND ELEC1111
+Equivalent Courses
+open_in_new
+Course
+ELEC3114
+ELEC3114 - Control Systems
+open_in_new
+Course
+MMAN3200
+MMAN3200 - Linear Systems and Control
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hr lectures, 2 hr workshop
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3020
+抓取时间: 2025-10-14 05:44:33
+================================================================================
+
+Handbook - Modelling and Control of Mechatronic Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Modelling and Control of Mechatronic Systems page
+bookmark_border
+Modelling and Control of Mechatronic Systems
+MTRN3020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+In modern engineering, control systems play a crucial role, significantly impacting our daily lives. These systems are integral to various applications, such as public transportation, climate control in buildings, manufacturing processes, and household appliances. Most of these systems are computer-controlled. This course enables students to design and develop control systems… For more content click the Read More button below.
+In modern engineering, control systems play a crucial role, significantly impacting our daily lives. These systems are integral to various applications, such as public transportation, climate control in buildings, manufacturing processes, and household appliances. Most of these systems are computer-controlled.
+This course enables students to design and develop control systems in the discrete-time domain, specifically for motion control applications. Key topics covered include a review of continuous-time control systems and essential design tools such as root locus, Bode plots, and the Laplace transform. Additional topics include starred Laplace transforms, z-transforms, discretizing continuous-time systems, and evaluating stability, speed of response, and accuracy. Students will also learn controller design using techniques like the root locus method, direct and indirect analytical methods, and Bode plots. The course covers state estimation and observer design as well.
+The experimental content and the associated video content will help the students appreciate how control systems work. In a group setting, students will be able to observe, how controllers of their peers operate with different controller parameters  demonstrating different behaviours.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN3210 or MMAN3200 or ELEC3114
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3100
+抓取时间: 2025-10-14 05:44:38
+================================================================================
+
+Handbook - Robot Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robot Design page
+bookmark_border
+Robot Design
+MTRN3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots… For more content click the Read More button below.
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots are studied in detail. The course further delves into different techniques for path planning and computer vision in mobile robotics. Finally, more advanced topics such as Kalman-Filter-based localisation and simultaneous localisation and mapping (SLAM) are introduced. The course includes both theories covered in the lectures and assessed in the quizzes and practices trained in the labs and assignments. Students will integrate the introduced techniques into a problem-solving project.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN2500 and ELEC1111 and (MTRN3210 or MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030799 Mechanical and Industrial Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3500
+抓取时间: 2025-10-14 05:44:51
+================================================================================
+
+Handbook - Computing Applications in Mechatronics Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing Applications in Mechatronics Systems page
+bookmark_border
+Computing Applications in Mechatronics Systems
+MTRN3500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer… For more content click the Read More button below.
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer and four-wheel-drive vehicles. Kinematic and/or dynamic models of these vehicles will be used in developing simulation models. In addition, the course will also teach the interfacing of data acquisition systems, motion control systems, sensors such as inertial sensors, GPS sensors, laser sensors and encoders to facilitate sensing and actuation. The course has an extensive experimental content where the above developed software will be used to control either a tracked vehicle or a wheeled vehicle.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN2500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4230
+抓取时间: 2025-10-14 05:44:55
+================================================================================
+
+Handbook - Robotics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics page
+bookmark_border
+Robotics
+MTRN4230
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications;… For more content click the Read More button below.
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications; the key parameters for selecting robots for industrial applications; the main categories of robot frames of reference; and the essentials of robot kinematics, dynamics, control and path planning. Students will make use of industrial robot manipulators through a set of lab activities and individual assignments.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP1511 and MMAN2300 and (MTRN3210 or MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4010
+抓取时间: 2025-10-14 05:44:59
+================================================================================
+
+Handbook - Advanced Autonomous Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Autonomous Systems page
+bookmark_border
+Advanced Autonomous Systems
+MTRN4010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on… For more content click the Read More button below.
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on problems related to autonomous platforms.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH2089 and (COMP2521 or MTRN2500) and (MTRN3210 or MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Notes
+This course can only be completed on campus.
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3200
+抓取时间: 2025-10-14 07:31:34
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4030
+抓取时间: 2025-10-14 08:24:34
+================================================================================
+
+Handbook - Optimisation Methods for Engineering Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Optimisation Methods for Engineering Systems page
+bookmark_border
+Optimisation Methods for Engineering Systems
+MTRN4030
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course will enable students to acquire an understanding of optimization concepts in engineering system designs and the application of optimization algorithms in mechanical, manufacturing, and mechatronic systems. Topics to be covered include classical optimization approaches with gradient based methods, linear and quadratic programming. The course also introduces metaheuristic… For more content click the Read More button below.
+This course will enable students to acquire an understanding of optimization concepts in engineering system designs and the application of optimization algorithms in mechanical, manufacturing, and mechatronic systems. Topics to be covered include classical optimization approaches with gradient based methods, linear and quadratic programming. The course also introduces metaheuristic optimization approaches such as genetic algorithms, particle swarm optimization and ants colony optimization algorithms. The focus will be on the selection of an appropriate technique for an optimization problem in the above mentioned disciplines. Projects and exercises to be assigned include the choice, design, and implementation of optimization algorithms to solve practical engineering problems in mechanism design, manufacturing task scheduling, and robotic trajectory formulation. Students will practice in developing computing algorithms to solve engineering optimization problems with emphasis on effectiveness and efficiency.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH2089
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030799 Mechanical and Industrial Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN4231
+抓取时间: 2025-10-14 12:00:52
+================================================================================
+
+Handbook - Robotics Project
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics Project page
+bookmark_border
+Robotics Project
+MTRN4231
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic… For more content click the Read More button below.
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic solution involving one manipulator in a practical application. This course will encourage students to improve their problem solving, project management and group work skills as a foundation for graduate positions.
+Students enrolling in this course are assumed to have an understanding of inverse and forward kinematics, robotic manipulators and end effectors, and the evaluation of robo performance (all from MTRN4230). In addition, students are assumed to be fluent in project management practices and have experience with project-based teamwork from previous courses.
+Read More
+about Overview
+Course Attributes
+Expand all
+Capstone
+keyboard_arrow_down
+This course is normally taken toward the end of a program and it typically incorporates a research project or examination on a broader context of the study.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030199 Manufacturing Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN3210
+抓取时间: 2025-10-14 12:01:01
+================================================================================
+
+Handbook - Feedback Control Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Feedback Control Systems page
+bookmark_border
+Feedback Control Systems
+MTRN3210
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems. Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace… For more content click the Read More button below.
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems.
+Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace transforms, transfer functions, block diagrams, transient and steady-state response of first and second-order systems, poles and zeros, the concept of system stability, root locus, Bode and Nyquist plots, PID control, lead and lag compensators, frequency domain control design, state space models, state feedback control, controllability and observability, and Luenberger observer.
+This course is specifically designed for Mechatronics and Robotics students and incorporates relevant mechatronic examples.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+ELEC3114
+ELEC3114 - Control Systems
+open_in_new
+Course
+MMAN3200
+MMAN3200 - Linear Systems and Control
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hr lectures, 2 hr workshop
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN3500
+抓取时间: 2025-10-14 12:01:10
+================================================================================
+
+Handbook - Computing Applications in Mechatronics Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing Applications in Mechatronics Systems page
+bookmark_border
+Computing Applications in Mechatronics Systems
+MTRN3500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer… For more content click the Read More button below.
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer and four-wheel-drive vehicles. Kinematic and/or dynamic models of these vehicles will be used in developing simulation models. In addition, the course will also teach the interfacing of data acquisition systems, motion control systems, sensors such as inertial sensors, GPS sensors, laser sensors and encoders to facilitate sensing and actuation. The course has an extensive experimental content where the above developed software will be used to control either a tracked vehicle or a wheeled vehicle.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN9400
+抓取时间: 2025-10-14 12:01:23
+================================================================================
+
+Handbook - Control of Robotic Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Control of Robotic Systems page
+bookmark_border
+Control of Robotic Systems
+MTRN9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust… For more content click the Read More button below.
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust control, and are expected to learn how to control the motion of different robotic systems such as rigid manipulators, unicycle robots and quadrotors using nonlinear controllers. The course projects require students to use simulation software and control theory to model and control different robotic systems.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN3200 OR ELEC3114 OR ELEC4631 OR  ELEC9732
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN3100
+抓取时间: 2025-10-14 12:01:45
+================================================================================
+
+Handbook - Robot Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robot Design page
+bookmark_border
+Robot Design
+MTRN3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots… For more content click the Read More button below.
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots are studied in detail. The course further delves into different techniques for path planning and computer vision in mobile robotics. Finally, more advanced topics such as Kalman-Filter-based localisation and simultaneous localisation and mapping (SLAM) are introduced. The course includes both theories covered in the lectures and assessed in the quizzes and practices trained in the labs and assignments. Students will integrate the introduced techniques into a problem-solving project.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030799 Mechanical and Industrial Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN4230
+抓取时间: 2025-10-14 12:01:49
+================================================================================
+
+Handbook - Robotics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics page
+bookmark_border
+Robotics
+MTRN4230
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications;… For more content click the Read More button below.
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications; the key parameters for selecting robots for industrial applications; the main categories of robot frames of reference; and the essentials of robot kinematics, dynamics, control and path planning. Students will make use of industrial robot manipulators through a set of lab activities and individual assignments.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN4010
+抓取时间: 2025-10-14 12:02:02
+================================================================================
+
+Handbook - Advanced Autonomous Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Autonomous Systems page
+bookmark_border
+Advanced Autonomous Systems
+MTRN4010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on… For more content click the Read More button below.
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on problems related to autonomous platforms.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Notes
+This course can only be completed on campus.
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4231
+抓取时间: 2025-10-14 13:42:49
+================================================================================
+
+Handbook - Robotics Project
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics Project page
+bookmark_border
+Robotics Project
+MTRN4231
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Course Attributes
+Delivery
+Overview
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic… For more content click the Read More button below.
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic solution involving one manipulator in a practical application. This course will encourage students to improve their problem solving, project management and group work skills as a foundation for graduate positions.
+Students enrolling in this course are assumed to have an understanding of inverse and forward kinematics, robotic manipulators and end effectors, and the evaluation of robo performance (all from MTRN4230). In addition, students are assumed to be fluent in project management practices and have experience with project-based teamwork from previous courses.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN4230
+Course Attributes
+Expand all
+Capstone
+keyboard_arrow_down
+This course is normally taken toward the end of a program and it typically incorporates a research project or examination on a broader context of the study.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030199 Manufacturing Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN9400
+抓取时间: 2025-10-14 13:44:17
+================================================================================
+
+Handbook - Control of Robotic Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Control of Robotic Systems page
+bookmark_border
+Control of Robotic Systems
+MTRN9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust… For more content click the Read More button below.
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust control, and are expected to learn how to control the motion of different robotic systems such as rigid manipulators, unicycle robots and quadrotors using nonlinear controllers. The course projects require students to use simulation software and control theory to model and control different robotic systems.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN3200 OR ELEC3114 OR ELEC4631
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3020
+抓取时间: 2025-10-14 13:45:57
+================================================================================
+
+Handbook - Modelling and Control of Mechatronic Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Modelling and Control of Mechatronic Systems page
+bookmark_border
+Modelling and Control of Mechatronic Systems
+MTRN3020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+In modern engineering, control systems play a crucial role, significantly impacting our daily lives. These systems are integral to various applications, such as public transportation, climate control in buildings, manufacturing processes, and household appliances. Most of these systems are computer-controlled. This course enables students to design and develop control systems… For more content click the Read More button below.
+In modern engineering, control systems play a crucial role, significantly impacting our daily lives. These systems are integral to various applications, such as public transportation, climate control in buildings, manufacturing processes, and household appliances. Most of these systems are computer-controlled.
+This course enables students to design and develop control systems in the discrete-time domain, specifically for motion control applications. Key topics covered include a review of continuous-time control systems and essential design tools such as root locus, Bode plots, and the Laplace transform. Additional topics include starred Laplace transforms, z-transforms, discretizing continuous-time systems, and evaluating stability, speed of response, and accuracy. Students will also learn controller design using techniques like the root locus method, direct and indirect analytical methods, and Bode plots. The course covers state estimation and observer design as well.
+The experimental content and the associated video content will help the students appreciate how control systems work. In a group setting, students will be able to observe, how controllers of their peers operate with different controller parameters  demonstrating different behaviours.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN3210 or MMAN3200 or ELEC3114
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3210
+抓取时间: 2025-10-14 13:46:02
+================================================================================
+
+Handbook - Feedback Control Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Feedback Control Systems page
+bookmark_border
+Feedback Control Systems
+MTRN3210
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems. Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace… For more content click the Read More button below.
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems.
+Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace transforms, transfer functions, block diagrams, transient and steady-state response of first and second-order systems, poles and zeros, the concept of system stability, root locus, Bode and Nyquist plots, PID control, lead and lag compensators, frequency domain control design, state space models, state feedback control, controllability and observability, and Luenberger observer.
+This course is specifically designed for Mechatronics and Robotics students and incorporates relevant mechatronic examples.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN2300 AND ELEC1111
+Equivalent Courses
+open_in_new
+Course
+ELEC3114
+ELEC3114 - Control Systems
+open_in_new
+Course
+MMAN3200
+MMAN3200 - Linear Systems and Control
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hr lectures, 2 hr workshop
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #23
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4010
+抓取时间: 2025-10-14 13:46:06
+================================================================================
+
+Handbook - Advanced Autonomous Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Autonomous Systems page
+bookmark_border
+Advanced Autonomous Systems
+MTRN4010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on… For more content click the Read More button below.
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on problems related to autonomous platforms.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH2089 and (COMP2521 or MTRN2500) and (MTRN3210 or MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Notes
+This course can only be completed on campus.
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #24
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3100
+抓取时间: 2025-10-14 13:46:10
+================================================================================
+
+Handbook - Robot Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robot Design page
+bookmark_border
+Robot Design
+MTRN3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots… For more content click the Read More button below.
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots are studied in detail. The course further delves into different techniques for path planning and computer vision in mobile robotics. Finally, more advanced topics such as Kalman-Filter-based localisation and simultaneous localisation and mapping (SLAM) are introduced. The course includes both theories covered in the lectures and assessed in the quizzes and practices trained in the labs and assignments. Students will integrate the introduced techniques into a problem-solving project.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN2500 and ELEC1111 and (MTRN3210 or MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030799 Mechanical and Industrial Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #25
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3500
+抓取时间: 2025-10-14 13:46:15
+================================================================================
+
+Handbook - Computing Applications in Mechatronics Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing Applications in Mechatronics Systems page
+bookmark_border
+Computing Applications in Mechatronics Systems
+MTRN3500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer… For more content click the Read More button below.
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer and four-wheel-drive vehicles. Kinematic and/or dynamic models of these vehicles will be used in developing simulation models. In addition, the course will also teach the interfacing of data acquisition systems, motion control systems, sensors such as inertial sensors, GPS sensors, laser sensors and encoders to facilitate sensing and actuation. The course has an extensive experimental content where the above developed software will be used to control either a tracked vehicle or a wheeled vehicle.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MTRN2500
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #26
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4230
+抓取时间: 2025-10-14 13:46:24
+================================================================================
+
+Handbook - Robotics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics page
+bookmark_border
+Robotics
+MTRN4230
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications;… For more content click the Read More button below.
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications; the key parameters for selecting robots for industrial applications; the main categories of robot frames of reference; and the essentials of robot kinematics, dynamics, control and path planning. Students will make use of industrial robot manipulators through a set of lab activities and individual assignments.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP1511 and MMAN2300 and (MTRN3210 or MMAN3200 or ELEC3114)
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #27
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN2500
+抓取时间: 2025-10-14 13:46:28
+================================================================================
+
+Handbook - Computing for Mechatronic Engineers
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing for Mechatronic Engineers page
+bookmark_border
+Computing for Mechatronic Engineers
+MTRN2500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course will teach students C++ programming in a mechatronic engineering context where interfacing with external devices is needed. The courses in the Mechatronics discipline are built upon four different areas. They are: mechanical design, computing, electronics and microprocessors, and control systems. The latter three areas are interrelated, and this… For more content click the Read More button below.
+This course will teach students C++ programming in a mechatronic engineering context where interfacing with external devices is needed.
+The courses in the Mechatronics discipline are built upon four different areas. They are: mechanical design, computing, electronics and microprocessors, and control systems. The latter three areas are interrelated, and this course forms a cornerstone of the fundamental courses on which the Mechatronic Engineering program at UNSW is built. A high level of programming skill is necessary to develop customised interface routines to communicate with/control various elements of Mechatronic systems. This knowledge is essential in programming control systems and developing software modules for the interfacing of various hardware elements together to form complete Mechatronic Systems.
+Students enrolling in this course are expected to have a fundamental understanding of procedural programming, exposure to version control systems and experience with software design to the level expected in COMP2521.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: COMP2521
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #28
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN3200
+抓取时间: 2025-10-14 15:14:16
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #29
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/MTRN4030
+抓取时间: 2025-10-14 17:34:43
+================================================================================
+
+Handbook - Optimisation Methods for Engineering Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Optimisation Methods for Engineering Systems page
+bookmark_border
+Optimisation Methods for Engineering Systems
+MTRN4030
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course will enable students to acquire an understanding of optimization concepts in engineering system designs and the application of optimization algorithms in mechanical, manufacturing, and mechatronic systems. Topics to be covered include classical optimization approaches with gradient based methods, linear and quadratic programming. The course also introduces metaheuristic… For more content click the Read More button below.
+This course will enable students to acquire an understanding of optimization concepts in engineering system designs and the application of optimization algorithms in mechanical, manufacturing, and mechatronic systems. Topics to be covered include classical optimization approaches with gradient based methods, linear and quadratic programming. The course also introduces metaheuristic optimization approaches such as genetic algorithms, particle swarm optimization and ants colony optimization algorithms. The focus will be on the selection of an appropriate technique for an optimization problem in the above mentioned disciplines. Projects and exercises to be assigned include the choice, design, and implementation of optimization algorithms to solve practical engineering problems in mechanism design, manufacturing task scheduling, and robotic trajectory formulation. Students will practice in developing computing algorithms to solve engineering optimization problems with emphasis on effectiveness and efficiency.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH2089
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030799 Mechanical and Industrial Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #30
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN3210
+抓取时间: 2025-10-14 20:49:26
+================================================================================
+
+Handbook - Feedback Control Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Feedback Control Systems page
+bookmark_border
+Feedback Control Systems
+MTRN3210
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Equivalent Courses
+Delivery
+Overview
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems. Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace… For more content click the Read More button below.
+The key objectives of the course are to understand the concept of feedback in control systems and develop the necessary skills for analysing and designing closed-loop control systems.
+Throughout the course, students will learn various concepts and tools for system design and analysis, including: ordinary differential equations, linearisation techniques, Laplace transforms, transfer functions, block diagrams, transient and steady-state response of first and second-order systems, poles and zeros, the concept of system stability, root locus, Bode and Nyquist plots, PID control, lead and lag compensators, frequency domain control design, state space models, state feedback control, controllability and observability, and Luenberger observer.
+This course is specifically designed for Mechatronics and Robotics students and incorporates relevant mechatronic examples.
+Read More
+about Overview
+Equivalent Courses
+open_in_new
+Course
+ELEC3114
+ELEC3114 - Control Systems
+open_in_new
+Course
+MMAN3200
+MMAN3200 - Linear Systems and Control
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4 hr lectures, 2 hr workshop
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #31
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN3100
+抓取时间: 2025-10-14 20:49:39
+================================================================================
+
+Handbook - Robot Design
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robot Design page
+bookmark_border
+Robot Design
+MTRN3100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots… For more content click the Read More button below.
+Mobile robotic systems play an increasingly important role in modern societies. MTRN3100 aims at developing skills on how to design and implement the capabilities of a mobile robotic platform. The course begins with an introduction to robot design, locomotion, and sensing methods. Then, primary localisation and kinematics for mobile robots are studied in detail. The course further delves into different techniques for path planning and computer vision in mobile robotics. Finally, more advanced topics such as Kalman-Filter-based localisation and simultaneous localisation and mapping (SLAM) are introduced. The course includes both theories covered in the lectures and assessed in the quizzes and practices trained in the labs and assignments. Students will integrate the introduced techniques into a problem-solving project.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030799 Mechanical and Industrial Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #32
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN4231
+抓取时间: 2025-10-14 20:49:44
+================================================================================
+
+Handbook - Robotics Project
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics Project page
+bookmark_border
+Robotics Project
+MTRN4231
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Course Attributes
+Delivery
+Overview
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic… For more content click the Read More button below.
+This course introduces students to the implementation of communications for robotic systems, and introduces tools such as machine vision and path planning for practical robotics. It has a focus on industrial applications, including end effectors. It has a major project component where students work in groups to implement a robotic solution involving one manipulator in a practical application. This course will encourage students to improve their problem solving, project management and group work skills as a foundation for graduate positions.
+Students enrolling in this course are assumed to have an understanding of inverse and forward kinematics, robotic manipulators and end effectors, and the evaluation of robo performance (all from MTRN4230). In addition, students are assumed to be fluent in project management practices and have experience with project-based teamwork from previous courses.
+Read More
+about Overview
+Course Attributes
+Expand all
+Capstone
+keyboard_arrow_down
+This course is normally taken toward the end of a program and it typically incorporates a research project or examination on a broader context of the study.
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+8 hours/week
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030199 Manufacturing Engineering and Technology not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #33
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN3500
+抓取时间: 2025-10-14 20:50:02
+================================================================================
+
+Handbook - Computing Applications in Mechatronics Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Computing Applications in Mechatronics Systems page
+bookmark_border
+Computing Applications in Mechatronics Systems
+MTRN3500
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer… For more content click the Read More button below.
+The aim of this course is to implement software for vehicle simulation and control. The previously acquired C/C++ programming and control systems knowledge is used to develop user interfaces, simulations models and control algorithms for the control of vehicles including car-like robotic vehicles, tracked vehicles such as bulldozers and four-wheel-steer and four-wheel-drive vehicles. Kinematic and/or dynamic models of these vehicles will be used in developing simulation models. In addition, the course will also teach the interfacing of data acquisition systems, motion control systems, sensors such as inertial sensors, GPS sensors, laser sensors and encoders to facilitate sensing and actuation. The course has an extensive experimental content where the above developed software will be used to control either a tracked vehicle or a wheeled vehicle.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #34
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN4230
+抓取时间: 2025-10-14 21:01:32
+================================================================================
+
+Handbook - Robotics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Robotics page
+bookmark_border
+Robotics
+MTRN4230
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications;… For more content click the Read More button below.
+The course introduces students to the analysis and use of robot manipulators, by exposing them to the theoretical basis of robotics as well as their practical implementation. By the end of the course students are expected to understand the ways in which robots are used in industrial and service applications; the key parameters for selecting robots for industrial applications; the main categories of robot frames of reference; and the essentials of robot kinematics, dynamics, control and path planning. Students will make use of industrial robot manipulators through a set of lab activities and individual assignments.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #35
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN4010
+抓取时间: 2025-10-14 21:01:37
+================================================================================
+
+Handbook - Advanced Autonomous Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Advanced Autonomous Systems page
+bookmark_border
+Advanced Autonomous Systems
+MTRN4010
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on… For more content click the Read More button below.
+The course is aimed at learning basic and advanced techniques necessary for sensing and control of autonomous systems. Contents covered in this course include Stochastic State Estimation, Sensor Data Fusion and Optimization and certain planning approaches. Half of the course is lecture-based; in the other half, students will work on problems related to autonomous platforms.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4
+Notes
+This course can only be completed on campus.
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030101 Manufacturing Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #36
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/MTRN9400
+抓取时间: 2025-10-14 21:01:42
+================================================================================
+
+Handbook - Control of Robotic Systems
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Control of Robotic Systems page
+bookmark_border
+Control of Robotic Systems
+MTRN9400
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust… For more content click the Read More button below.
+This course provides a mathematical introduction to the mechanics and control of robotic systems including robot manipulators, mobile ground robots and quadrotors. By the end of the course, students are expected to learn the fundamental concepts and core principles of nonlinear control theory and Lyapunov stability, adaptive control and robust control, and are expected to learn how to control the motion of different robotic systems such as rigid manipulators, unicycle robots and quadrotors using nonlinear controllers. The course projects require students to use simulation software and control theory to model and control different robotic systems.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MMAN3200 OR ELEC3114 OR ELEC4631 OR  ELEC9732
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Mechanical and Manufacturing Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030701 Mechanical Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

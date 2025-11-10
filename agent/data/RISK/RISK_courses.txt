@@ -1,0 +1,2349 @@
+RISK - RISK (RISK)
+================================================================================
+总课程数: 20
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK3003
+抓取时间: 2025-10-14 04:03:29
+================================================================================
+
+Handbook - Risk Decision Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Decision Analytics page
+bookmark_border
+Risk Decision Analytics
+RISK3003
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+Risk Decisions provides a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools. This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations… For more content click the Read More button below.
+Risk Decisions provides a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools.
+This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations to make better decisions by assessing all relevant information and evaluating decision outcomes to aid in the decision-making process. It focuses on the application of these structured approaches to develop solutions to decision problems involving uncertainty and multiple objectives. The course covers Decision Analysis tools used to model decisions, uncertainty, and preferences, including Decision Trees, Influence Diagrams, Sensitivity Analysis, Bayesian Networks, and Monte Carlo Simulation. It also covers the Decision Analysis approaches to incorporating risk attitudes in decision making and using Multi-criteria Decision Analysis.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (COMM1140 or COMM1240 or ACCT1501) and (ECON1203 or COMM1190 or MATH1231 or MATH1241 or MATH1251 or RISK2001)
+Equivalent Courses
+open_in_new
+Course
+RISK5003
+RISK5003 - Risk Decision Analytics
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK2002
+抓取时间: 2025-10-14 04:03:43
+================================================================================
+
+Handbook - Risk Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Analytics page
+bookmark_border
+Risk Analytics
+RISK2002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+Risk analytics enable clearer visibility into the challenges associated with managing a wide range of risks facing organisations in today’s increasingly complex operational environment. This course introduces analytics tools and techniques to measure, quantify and analyse risks. The course focuses on the application of these tools to risk assessment, which… For more content click the Read More button below.
+Risk analytics enable clearer visibility into the challenges associated with managing a wide range of risks facing organisations in today’s increasingly complex operational environment. This course introduces analytics tools and techniques to measure, quantify and analyse risks. The course focuses on the application of these tools to risk assessment, which is a key component of the risk management process. The course covers risk analytics tools and approaches routinely used to analyse strategic, operational, environmental, health and safety, engineering reliability and security risks. Emphasis is placed on the practical applications of these approaches using qualitative, semi-quantitative and quantitative tools and techniques, including Scenario Methods, Bayesian Networks, Human Reliability Analysis, Toxicological Assessment, Risk Maps and approaches to dealing with extremes.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisite: (COMM1140 or COMM1240 or ACCT1501) and (COMM1190 or ECON1203 or RISK2001)
+Equivalent Courses
+open_in_new
+Course
+RISK5002
+RISK5002 - Risk Analytics
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK2001
+抓取时间: 2025-10-14 05:14:30
+================================================================================
+
+Handbook - Fundamentals of Risk and Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Risk and Risk Management page
+bookmark_border
+Fundamentals of Risk and Risk Management
+RISK2001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course covers various types of risks encountered by individuals and institutions in routine activities. It begins with an exploration of fundamental principles, including the conceptualisation of 'uncertainty' and 'risk', and an overview of risk management frameworks. Participants will be introduced to analytical tools for measuring risk and strategies for… For more content click the Read More button below.
+This course covers various types of risks encountered by individuals and institutions in routine activities. It begins with an exploration of fundamental principles, including the conceptualisation of 'uncertainty' and 'risk', and an overview of risk management frameworks. Participants will be introduced to analytical tools for measuring risk and strategies for managing it effectively. Regulatory impacts on financial institutions' risk management systems are significant. The course will cover the Basel Accord’s principles and standards for managing the key groups of risks such as market, credit, and operational risks. Additionally, challenges and issues within the field of risk management will be addressed.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (ECON1101 or COMM1100) and (ACCT1501 or COMM1140 or COMM1240)
+Equivalent Courses
+open_in_new
+Course
+COMM0032
+COMM0032 - Waiver for any RISK5001 Prerequisite
+open_in_new
+Course
+RISK5001
+RISK5001 - Fundamentals of Risk and Risk Management
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5003
+抓取时间: 2025-10-14 07:07:59
+================================================================================
+
+Handbook - Risk Decision Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Decision Analytics page
+bookmark_border
+Risk Decision Analytics
+RISK5003
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+Risk Decisions provide a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools. This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations… For more content click the Read More button below.
+Risk Decisions provide a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools.
+This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations to make better decisions by assessing all relevant information and evaluating decision outcomes to aid in the decision-making process. It focuses on the application of these structured approaches to develop solutions to decision problems involving uncertainty and multiple objectives. The course covers Decision Analysis tools used to model decisions, uncertainty, and preferences, including Decision Trees, Influence Diagrams, Sensitivity Analysis, Bayesian Networks, and Monte Carlo Simulation. It also covers the Decision Analysis approaches to incorporating risk attitudes in decision making and using Multi-criteria Decision Analysis.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolled in program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+RISK3003
+RISK3003 - Risk Decision Analytics
+Exclusion Courses
+open_in_new
+Course
+ACTL6003
+ACTL6003 - Risk Decisions
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5002
+抓取时间: 2025-10-14 07:08:03
+================================================================================
+
+Handbook - Risk Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Analytics page
+bookmark_border
+Risk Analytics
+RISK5002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+This course covers risk analytics tools and techniques that individuals and organisations can use to manage a wide range of risks, including strategic, operational, environmental, health and safety, engineering reliability and cyber risks. Based on the ISO 31000 and IEC/ISO 31010 international standards for risk management, this course introduces analytics… For more content click the Read More button below.
+This course covers risk analytics tools and techniques that individuals and organisations can use to manage a wide range of risks, including strategic, operational, environmental, health and safety, engineering reliability and cyber risks. Based on the ISO 31000 and IEC/ISO 31010 international standards for risk management, this course introduces analytics tools and techniques to measure, quantify and analyse risks. The course focuses on the application of these tools to risk assessment, which is a key component of the risk management process. Emphasis is placed on the practical applications of these approaches using qualitative, semi-quantitative and quantitative tools and techniques, including Scenario Methods, Risk Maps, Cybersecurity Risk Assessment, Human Reliability Analysis, Environmental Risk Assessment, and approaches to dealing with extremes.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: In program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+RISK2002
+RISK2002 - Risk Analytics
+Exclusion Courses
+open_in_new
+Course
+ACTL6002
+ACTL6002 - Risk Tools
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5001
+抓取时间: 2025-10-14 08:27:48
+================================================================================
+
+Handbook - Fundamentals of Risk and Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Risk and Risk Management page
+bookmark_border
+Fundamentals of Risk and Risk Management
+RISK5001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+This course aims to introduce students to the complex and diverse range of risks that indivduals and organizations must manage in today's fast-changing global environment, as well as the fundamental principles, frameworks and practices of risk management. The course discusses the complex nature of the words 'uncertainty' and 'risk', and… For more content click the Read More button below.
+This course aims to introduce students to the complex and diverse range of risks that indivduals and organizations must manage in today's fast-changing global environment, as well as the fundamental principles, frameworks and practices of risk management. The course discusses the complex nature of the words 'uncertainty' and 'risk', and how their many definitions and interpretations impact risk management. The course covers aspects of risk management including why individuals and organizations must manage risks; the identification, classification and measurement of risks; the fundamental principles and frameworks for risk management; the tools and techniques used in the risk management process; the important role of risk culture and communication in managing enterprise risks; and current issues in risk management.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolled in program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+COMM0032
+COMM0032 - Waiver for any RISK5001 Prerequisite
+open_in_new
+Course
+RISK2001
+RISK2001 - Fundamentals of Risk and Risk Management
+Exclusion Courses
+open_in_new
+Course
+ACTL6001
+ACTL6001 - Fundamentals of Risk and Risk Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK3005
+抓取时间: 2025-10-14 09:04:02
+================================================================================
+
+Handbook - Climate Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Climate Risk Management page
+bookmark_border
+Climate Risk Management
+RISK3005
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course teaches techniques for analysing climate change risks and integrating them into an enterprise risk management framework. It covers various climate related risks affecting businesses, including physical, legal, transition, and financial risks. The course also explores scenarios for transitioning to a net zero economy and explains international guidelines and… For more content click the Read More button below.
+This course teaches techniques for analysing climate change risks and integrating them into an enterprise risk management framework. It covers various climate related risks affecting businesses, including physical, legal, transition, and financial risks. The course also explores scenarios for transitioning to a net zero economy and explains international guidelines and frameworks to help businesses build resilience against the effects of climate change.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: RISK2001 or (ACTL1101 and COMM2501) or completed at least 84 UOC and enrolled in a Commerce Program
+Equivalent Courses
+open_in_new
+Course
+RISK5005
+RISK5005 - Climate Change and Business Risk Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK3003
+抓取时间: 2025-10-14 10:22:54
+================================================================================
+
+Handbook - Risk Decision Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Decision Analytics page
+bookmark_border
+Risk Decision Analytics
+RISK3003
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+Risk Decisions provides a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools. This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations… For more content click the Read More button below.
+Risk Decisions provides a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools.
+This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations to make better decisions by assessing all relevant information and evaluating decision outcomes to aid in the decision-making process. It focuses on the application of these structured approaches to develop solutions to decision problems involving uncertainty and multiple objectives. The course covers Decision Analysis tools used to model decisions, uncertainty, and preferences, including Decision Trees, Influence Diagrams, Sensitivity Analysis, Bayesian Networks, and Monte Carlo Simulation. It also covers the Decision Analysis approaches to incorporating risk attitudes in decision making and using Multi-criteria Decision Analysis.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (COMM1140 or COMM1240 or ACCT1501) and (ECON1203 or COMM1190 or MATH1231 or MATH1241 or MATH1251 or RISK2001)
+Equivalent Courses
+open_in_new
+Course
+RISK5003
+RISK5003 - Risk Decision Analytics
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK2002
+抓取时间: 2025-10-14 10:22:59
+================================================================================
+
+Handbook - Risk Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Analytics page
+bookmark_border
+Risk Analytics
+RISK2002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+Risk analytics enable clearer visibility into the challenges associated with managing a wide range of risks facing organisations in today’s increasingly complex operational environment. This course introduces analytics tools and techniques to measure, quantify and analyse risks. The course focuses on the application of these tools to risk assessment, which… For more content click the Read More button below.
+Risk analytics enable clearer visibility into the challenges associated with managing a wide range of risks facing organisations in today’s increasingly complex operational environment. This course introduces analytics tools and techniques to measure, quantify and analyse risks. The course focuses on the application of these tools to risk assessment, which is a key component of the risk management process. The course covers risk analytics tools and approaches routinely used to analyse strategic, operational, environmental, health and safety, engineering reliability and security risks. Emphasis is placed on the practical applications of these approaches using qualitative, semi-quantitative and quantitative tools and techniques, including Scenario Methods, Bayesian Networks, Human Reliability Analysis, Toxicological Assessment, Risk Maps and approaches to dealing with extremes.
+Read More
+about Overview
+Conditions for Enrolment
+Pre-requisite: (COMM1140 or COMM1240 or ACCT1501) and (COMM1190 or ECON1203 or RISK2001)
+Equivalent Courses
+open_in_new
+Course
+RISK5002
+RISK5002 - Risk Analytics
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5005
+抓取时间: 2025-10-14 12:46:37
+================================================================================
+
+Handbook - Climate Change and Business Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Climate Change and Business Risk Management page
+bookmark_border
+Climate Change and Business Risk Management
+RISK5005
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course introduces techniques and methods for analysing climate change risk affecting various organisations. The course touches on a variety of risks likely to emerge due to climate change, such as physical, legal, transitional, and financial risks. Scenarios for transitioning towards a net zero economy as well as getting a… For more content click the Read More button below.
+This course introduces techniques and methods for analysing climate change risk affecting various organisations. The course touches on a variety of risks likely to emerge due to climate change, such as physical, legal, transitional, and financial risks. Scenarios for transitioning towards a net zero economy as well as getting a better understanding of existing international guidelines and frameworks to strengthen resilience against the downfalls of climate change will also be introduced.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+RISK3005
+RISK3005 - Climate Risk Management
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK2001
+抓取时间: 2025-10-14 13:18:58
+================================================================================
+
+Handbook - Fundamentals of Risk and Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Risk and Risk Management page
+bookmark_border
+Fundamentals of Risk and Risk Management
+RISK2001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course covers various types of risks encountered by individuals and institutions in routine activities. It begins with an exploration of fundamental principles, including the conceptualisation of 'uncertainty' and 'risk', and an overview of risk management frameworks. Participants will be introduced to analytical tools for measuring risk and strategies for… For more content click the Read More button below.
+This course covers various types of risks encountered by individuals and institutions in routine activities. It begins with an exploration of fundamental principles, including the conceptualisation of 'uncertainty' and 'risk', and an overview of risk management frameworks. Participants will be introduced to analytical tools for measuring risk and strategies for managing it effectively. Regulatory impacts on financial institutions' risk management systems are significant. The course will cover the Basel Accord’s principles and standards for managing the key groups of risks such as market, credit, and operational risks. Additionally, challenges and issues within the field of risk management will be addressed.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: (ECON1101 or COMM1100) and (ACCT1501 or COMM1140 or COMM1240)
+Equivalent Courses
+open_in_new
+Course
+COMM0032
+COMM0032 - Waiver for any RISK5001 Prerequisite
+open_in_new
+Course
+RISK5001
+RISK5001 - Fundamentals of Risk and Risk Management
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5003
+抓取时间: 2025-10-14 14:43:07
+================================================================================
+
+Handbook - Risk Decision Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Decision Analytics page
+bookmark_border
+Risk Decision Analytics
+RISK5003
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+Risk Decisions provide a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools. This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations… For more content click the Read More button below.
+Risk Decisions provide a systematic, quantitative, and visual approach to addressing and evaluating important choices confronted by decision makers. They enable individuals and organisations to make better decisions by using a variety of Decision Analysis tools.
+This course introduces Decision Analysis procedures, techniques, and tools which enable individuals and organisations to make better decisions by assessing all relevant information and evaluating decision outcomes to aid in the decision-making process. It focuses on the application of these structured approaches to develop solutions to decision problems involving uncertainty and multiple objectives. The course covers Decision Analysis tools used to model decisions, uncertainty, and preferences, including Decision Trees, Influence Diagrams, Sensitivity Analysis, Bayesian Networks, and Monte Carlo Simulation. It also covers the Decision Analysis approaches to incorporating risk attitudes in decision making and using Multi-criteria Decision Analysis.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolled in program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+RISK3003
+RISK3003 - Risk Decision Analytics
+Exclusion Courses
+open_in_new
+Course
+ACTL6003
+ACTL6003 - Risk Decisions
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+4.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5002
+抓取时间: 2025-10-14 14:43:11
+================================================================================
+
+Handbook - Risk Analytics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Analytics page
+bookmark_border
+Risk Analytics
+RISK5002
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+This course covers risk analytics tools and techniques that individuals and organisations can use to manage a wide range of risks, including strategic, operational, environmental, health and safety, engineering reliability and cyber risks. Based on the ISO 31000 and IEC/ISO 31010 international standards for risk management, this course introduces analytics… For more content click the Read More button below.
+This course covers risk analytics tools and techniques that individuals and organisations can use to manage a wide range of risks, including strategic, operational, environmental, health and safety, engineering reliability and cyber risks. Based on the ISO 31000 and IEC/ISO 31010 international standards for risk management, this course introduces analytics tools and techniques to measure, quantify and analyse risks. The course focuses on the application of these tools to risk assessment, which is a key component of the risk management process. Emphasis is placed on the practical applications of these approaches using qualitative, semi-quantitative and quantitative tools and techniques, including Scenario Methods, Risk Maps, Cybersecurity Risk Assessment, Human Reliability Analysis, Environmental Risk Assessment, and approaches to dealing with extremes.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: In program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+RISK2002
+RISK2002 - Risk Analytics
+Exclusion Courses
+open_in_new
+Course
+ACTL6002
+ACTL6002 - Risk Tools
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/RISK3005
+抓取时间: 2025-10-14 14:44:22
+================================================================================
+
+Handbook - Climate Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Climate Risk Management page
+bookmark_border
+Climate Risk Management
+RISK3005
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course teaches techniques for analysing climate change risks and integrating them into an enterprise risk management framework. It covers various climate related risks affecting businesses, including physical, legal, transition, and financial risks. The course also explores scenarios for transitioning to a net zero economy and explains international guidelines and… For more content click the Read More button below.
+This course teaches techniques for analysing climate change risks and integrating them into an enterprise risk management framework. It covers various climate related risks affecting businesses, including physical, legal, transition, and financial risks. The course also explores scenarios for transitioning to a net zero economy and explains international guidelines and frameworks to help businesses build resilience against the effects of climate change.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: RISK2001 or (ACTL1101 and COMM2501) or completed at least 84 UOC and enrolled in a Commerce Program
+Equivalent Courses
+open_in_new
+Course
+RISK5005
+RISK5005 - Climate Change and Business Risk Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5009
+抓取时间: 2025-10-14 15:36:56
+================================================================================
+
+Handbook - Risk Management Strategies
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Management Strategies page
+bookmark_border
+Risk Management Strategies
+RISK5009
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Navigating the volatile world of financial markets demands a precise and efficient risk assessment framework. This course empowers the participants with various risk measurement techniques which are commonly employed by financial industry professionals. Topics include the foundational concepts for risk analysis, such as probability distributions, statistical inference, linear regression, time… For more content click the Read More button below.
+Navigating the volatile world of financial markets demands a precise and efficient risk assessment framework. This course empowers the participants with various risk measurement techniques which are commonly employed by financial industry professionals.  Topics include the foundational concepts for risk analysis, such as probability distributions, statistical inference, linear regression, time series analysis, and risk modelling techniques. Furthermore, key measurement methodologies, such as VaR, expected shortfall, parametric and non-parametric estimation, default likelihood, credit VaR, expected and unexpected loss for various risks will be introduced.
+Read More
+about Overview
+Conditions for Enrolment
+Enrolled in Program 8404 or 8417 or 8418 or 8428 or 8411 or 8416 or 7355 or 7480.
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2.5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2.5
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5110
+抓取时间: 2025-10-14 15:37:01
+================================================================================
+
+Handbook - Generative AI for Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Generative AI for Risk Management page
+bookmark_border
+Generative AI for Risk Management
+RISK5110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course positions generative artificial intelligence (GenAI) as a transformative tool for identifying, assessing and mitigating risks across financial services and related sectors. Through research-infused seminars, hands-on labs and real-world case studies, students will learn to: integrate GenAI into enterprise risk management frameworks; apply stochastic and simulation techniques to quantify… For more content click the Read More button below.
+This course positions generative artificial intelligence (GenAI) as a transformative tool for identifying, assessing and mitigating risks across financial services and related sectors. Through research-infused seminars, hands-on labs and real-world case studies, students will learn to: integrate GenAI into enterprise risk management frameworks; apply stochastic and simulation techniques to quantify uncertainty in model outputs; generate synthetic risk scenarios for stress-testing and capital planning; and design responsible prompt-engineering workflows. Ethical, governance and regulatory considerations—including transparency, bias mitigation and auditability—are embedded throughout. Graduates will be equipped to lead the responsible adoption of GenAI in high-stakes risk management environments.
+Read More
+about Overview
+Conditions for Enrolment
+Prereqs: ACTL5110
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5001
+抓取时间: 2025-10-14 17:36:30
+================================================================================
+
+Handbook - Fundamentals of Risk and Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Fundamentals of Risk and Risk Management page
+bookmark_border
+Fundamentals of Risk and Risk Management
+RISK5001
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Exclusion Courses
+Delivery
+Overview
+This course aims to introduce students to the complex and diverse range of risks that indivduals and organizations must manage in today's fast-changing global environment, as well as the fundamental principles, frameworks and practices of risk management. The course discusses the complex nature of the words 'uncertainty' and 'risk', and… For more content click the Read More button below.
+This course aims to introduce students to the complex and diverse range of risks that indivduals and organizations must manage in today's fast-changing global environment, as well as the fundamental principles, frameworks and practices of risk management. The course discusses the complex nature of the words 'uncertainty' and 'risk', and how their many definitions and interpretations impact risk management. The course covers aspects of risk management including why individuals and organizations must manage risks; the identification, classification and measurement of risks; the fundamental principles and frameworks for risk management; the tools and techniques used in the risk management process; the important role of risk culture and communication in managing enterprise risks; and current issues in risk management.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolled in program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+COMM0032
+COMM0032 - Waiver for any RISK5001 Prerequisite
+open_in_new
+Course
+RISK2001
+RISK2001 - Fundamentals of Risk and Risk Management
+Exclusion Courses
+open_in_new
+Course
+ACTL6001
+ACTL6001 - Fundamentals of Risk and Risk Management
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1, Term 2, Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5005
+抓取时间: 2025-10-14 18:14:02
+================================================================================
+
+Handbook - Climate Change and Business Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Climate Change and Business Risk Management page
+bookmark_border
+Climate Change and Business Risk Management
+RISK5005
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Equivalent Courses
+Delivery
+Overview
+This course introduces techniques and methods for analysing climate change risk affecting various organisations. The course touches on a variety of risks likely to emerge due to climate change, such as physical, legal, transitional, and financial risks. Scenarios for transitioning towards a net zero economy as well as getting a… For more content click the Read More button below.
+This course introduces techniques and methods for analysing climate change risk affecting various organisations. The course touches on a variety of risks likely to emerge due to climate change, such as physical, legal, transitional, and financial risks. Scenarios for transitioning towards a net zero economy as well as getting a better understanding of existing international guidelines and frameworks to strengthen resilience against the downfalls of climate change will also be introduced.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: Enrolment in program 8404 or 8417 or 8411 or 8416 or 7355 or 7480.
+Equivalent Courses
+open_in_new
+Course
+RISK3005
+RISK3005 - Climate Risk Management
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 2
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+080399 Business and Management not elsewhere classified
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5110
+抓取时间: 2025-10-14 22:14:28
+================================================================================
+
+Handbook - Generative AI for Risk Management
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Generative AI for Risk Management page
+bookmark_border
+Generative AI for Risk Management
+RISK5110
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course positions generative artificial intelligence (GenAI) as a transformative tool for identifying, assessing and mitigating risks across financial services and related sectors. Through research-infused seminars, hands-on labs and real-world case studies, students will learn to: integrate GenAI into enterprise risk management frameworks; apply stochastic and simulation techniques to quantify… For more content click the Read More button below.
+This course positions generative artificial intelligence (GenAI) as a transformative tool for identifying, assessing and mitigating risks across financial services and related sectors. Through research-infused seminars, hands-on labs and real-world case studies, students will learn to: integrate GenAI into enterprise risk management frameworks; apply stochastic and simulation techniques to quantify uncertainty in model outputs; generate synthetic risk scenarios for stress-testing and capital planning; and design responsible prompt-engineering workflows. Ethical, governance and regulatory considerations—including transparency, bias mitigation and auditability—are embedded throughout. Graduates will be equipped to lead the responsible adoption of GenAI in high-stakes risk management environments.
+Read More
+about Overview
+Conditions for Enrolment
+Prereqs: ACTL5110
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/RISK5009
+抓取时间: 2025-10-14 22:14:32
+================================================================================
+
+Handbook - Risk Management Strategies
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Risk Management Strategies page
+bookmark_border
+Risk Management Strategies
+RISK5009
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+Navigating the volatile world of financial markets demands a precise and efficient risk assessment framework. This course empowers the participants with various risk measurement techniques which are commonly employed by financial industry professionals. Topics include the foundational concepts for risk analysis, such as probability distributions, statistical inference, linear regression, time… For more content click the Read More button below.
+Navigating the volatile world of financial markets demands a precise and efficient risk assessment framework. This course empowers the participants with various risk measurement techniques which are commonly employed by financial industry professionals.  Topics include the foundational concepts for risk analysis, such as probability distributions, statistical inference, linear regression, time series analysis, and risk modelling techniques. Furthermore, key measurement methodologies, such as VaR, expected shortfall, parametric and non-parametric estimation, default likelihood, credit VaR, expected and unexpected loss for various risks will be introduced.
+Read More
+about Overview
+Conditions for Enrolment
+Enrolled in Program 8404 or 8417 or 8418 or 8428 or 8411 or 8416 or 7355 or 7480.
+Delivery
+Expand all
+Fully online - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Fully online
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2.5
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2.5
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+2.5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+UNSW Business School
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Risk and Actuarial Studies
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+081103 Insurance and Actuarial Studies
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+

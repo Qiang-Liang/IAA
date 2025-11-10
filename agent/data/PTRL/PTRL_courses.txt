@@ -1,0 +1,1985 @@
+PTRL - PTRL (PTRL)
+================================================================================
+总课程数: 32
+================================================================================
+
+================================================================================
+条目 #1
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL5100
+抓取时间: 2025-10-14 05:43:32
+================================================================================
+
+Handbook - Subsurface Geomechanics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Subsurface Geomechanics page
+bookmark_border
+Subsurface Geomechanics
+PTRL5100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course delves into the mechanics of subsurface rocks, equipping students with essential skills for tackling real-world geomechanical challenges in energy and resource industries. Topics include rock behaviour, failure mechanics, and rock property estimation using lab tests and well log data. Students will learn concepts such as pore pressure prediction,… For more content click the Read More button below.
+This course delves into the mechanics of subsurface rocks, equipping students with essential skills for tackling real-world geomechanical challenges in energy and resource industries. Topics include rock behaviour, failure mechanics, and rock property estimation using lab tests and well log data. Students will learn concepts such as pore pressure prediction, in-situ stress estimation, and 1D Mechanical Earth Model (MEM) construction. Practical applications such as caprock integrity, fault reactivation, borehole stability, and hydraulic fracturing are explored to prepare students for dynamic roles in subsurface engineering.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: ENGG2400
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #2
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL5119
+抓取时间: 2025-10-14 05:44:07
+================================================================================
+
+Handbook - Geothermal Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geothermal Engineering page
+bookmark_border
+Geothermal Engineering
+PTRL5119
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In… For more content click the Read More button below.
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In this course, students will develop a deep understanding of geothermal systems, covering key topics such as geological characterisation, heat and mass transfer, well drilling and completion, analytical and numerical reservoir modelling, as well as the environmental and economic assessments of geothermal development. In the final project student integrates these concepts in a real-life scenario, hence equipping students with both theoretical insight and practical skills necessary to analyse and design geothermal energy systems
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #3
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL5013
+抓取时间: 2025-10-14 07:11:26
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #4
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL4953
+抓取时间: 2025-10-14 08:39:24
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #5
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL4952
+抓取时间: 2025-10-14 08:39:32
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #6
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL4951
+抓取时间: 2025-10-14 08:40:02
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #7
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL5102
+抓取时间: 2025-10-14 12:07:22
+================================================================================
+
+Handbook - Digital Core Analysis
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Digital Core Analysis page
+bookmark_border
+Digital Core Analysis
+PTRL5102
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course introduces concepts of digital core analysis and provides resources engineers with the knowledge to define the objectives of and execute a digital core analysis acquisition program. The course covers topics from sample preparation and 3D tomographic image acquisition to image processing, rock-typing and physical property calculations including pore-scale… For more content click the Read More button below.
+This course introduces concepts of digital core analysis and provides resources engineers with the knowledge to define the objectives of and execute a digital core analysis acquisition program. The course covers topics from sample preparation and 3D tomographic image acquisition to image processing, rock-typing and physical property calculations including pore-scale modeling.
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #8
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL5119
+抓取时间: 2025-10-14 12:07:39
+================================================================================
+
+Handbook - Geothermal Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geothermal Engineering page
+bookmark_border
+Geothermal Engineering
+PTRL5119
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In… For more content click the Read More button below.
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In this course, students will develop a deep understanding of geothermal systems, covering key topics such as geological characterisation, heat and mass transfer, well drilling and completion, analytical and numerical reservoir modelling, as well as the environmental and economic assessments of geothermal development. In the final project student integrates these concepts in a real-life scenario, hence equipping students with both theoretical insight and practical skills necessary to analyse and design geothermal energy systems
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #9
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL2019
+抓取时间: 2025-10-14 12:10:27
+================================================================================
+
+Handbook - Reservoir Engineering A
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reservoir Engineering A page
+bookmark_border
+Reservoir Engineering A
+PTRL2019
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This fundamental course provides students with a comprehensive understanding of the principles, concepts, and techniques used to quantify subsurface reservoirs. It will cover basic concepts of origin, accumulation and recovery of hydrocarbon fluids, reservoir description, recovery mechanisms, porous media properties and core analysis procedures, volumetric methods, hydrostatics, PVT behaviour and… For more content click the Read More button below.
+This fundamental course provides students with a comprehensive understanding of the principles, concepts, and techniques used to quantify subsurface reservoirs. It will cover basic concepts of origin, accumulation and recovery of hydrocarbon fluids, reservoir description, recovery mechanisms, porous media properties and core analysis procedures, volumetric methods, hydrostatics, PVT behaviour and fluid properties, material balance equations for different subsurface reservoirs, fluid flow in porous media for linear and radial systems, steady-state, pseudo-steady-state and unsteady flows, wellbore productivity, wellbore damage and skin factor.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH1231 OR DPST1014 OR MATH1241
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #10
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL3015
+抓取时间: 2025-10-14 12:10:36
+================================================================================
+
+Handbook - Well Drilling Equipment and Operations
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Well Drilling Equipment and Operations page
+bookmark_border
+Well Drilling Equipment and Operations
+PTRL3015
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course covers both the theory and practical applications of well drilling equipment in well drilling operations. The combined lectures, workshops and laboratory experiments will provide students with a comprehensive understanding of the physical processes involved in drilling; rotary drilling rigs for both land and offshore operations; drilling equipment including… For more content click the Read More button below.
+The course covers both the theory and practical applications of well drilling equipment in well drilling operations. The combined lectures, workshops and laboratory experiments will provide students with a comprehensive understanding of the physical processes involved in drilling; rotary drilling rigs for both land and offshore operations; drilling equipment including rig powering and transmission, hoisting, rotary systems, BOP equipment and hookup, drill pipes and collars, drilling fluid circulating systems including pumps, mud tanks, mud mixtures and mud cleaners; elements of rock mechanics and its application in drilling; selection of drill bits and optimization of penetration rate; rig sizing and selection; special marine equipment for offshore drilling; formulation of a basic drilling fluid and cement flurry and measurement of their physical and chemical properties, including density, viscosity, filtration, alkalinity, acidity, solid contents, and consistency of cement slurry.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #11
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL3025
+抓取时间: 2025-10-14 12:10:40
+================================================================================
+
+Handbook - Petroleum Economics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Petroleum Economics page
+bookmark_border
+Petroleum Economics
+PTRL3025
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Students will learn how to carry out net cash flow analyses for petroleum industry investment decisions. The contents will include the definition and composition of cash flow, deriving net cash flow under tax/royalty systems and production sharing contracts, depreciation methods, inflation, sunk costs. Building on the net cash flow analyses… For more content click the Read More button below.
+Students will learn how to carry out net cash flow analyses for petroleum industry investment decisions. The contents will include the definition and composition of cash flow, deriving net cash flow under tax/royalty systems and production sharing contracts, depreciation methods, inflation, sunk costs.
+Building on the net cash flow analyses mentioned above, students will study economic indicators (net present value, rate of return and other indicators), what they mean, and the issues associated with their application in practice.
+Students will also carry out petroleum fiscal analyses, covering the nature of petroleum fiscal regimes, the effects of fiscal regimes on exploration and field development decision making and economic analyses of fiscal regimes in Australia and Indonesia.
+Moreover, the course will cover how risk analysis is conducted in the oil and gas industry. The coverage will include risks in the oil industry, project risk and expected value, sensitivity analysis, probability analysis, Monte Carlo simulation, probabilistic reserves estimates, probabilistic economics, portfolio analysis, asset management, risk and discount rates.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #12
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL2020
+抓取时间: 2025-10-14 12:10:49
+================================================================================
+
+Handbook - Petrophysics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Petrophysics page
+bookmark_border
+Petrophysics
+PTRL2020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course covers the reservoir rock and fluid properties and teaches the fundamental of well logging and log interpretation. The integration of fluid-rock properties through core analysis along with well-log interpretation forms the foundation of reservoir evaluation. Students will be introduced to real well-log data for quality control, analysis and… For more content click the Read More button below.
+This course covers the reservoir rock and fluid properties and teaches the fundamental of well logging and log interpretation. The integration of fluid-rock properties through core analysis along with well-log interpretation forms the foundation of reservoir evaluation. Students will be introduced to real well-log data for quality control, analysis and interpretation and will learn the way well-log data are obtained, processed and presented within industry standards. Students will also gain hands-on experience in a variety of core analysis in a well-equipped core analysis laboratory.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite:PTRL2019
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #13
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL5119
+抓取时间: 2025-10-14 13:57:56
+================================================================================
+
+Handbook - Geothermal Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geothermal Engineering page
+bookmark_border
+Geothermal Engineering
+PTRL5119
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In… For more content click the Read More button below.
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In this course, students will develop a deep understanding of geothermal systems, covering key topics such as geological characterisation, heat and mass transfer, well drilling and completion, analytical and numerical reservoir modelling, as well as the environmental and economic assessments of geothermal development. In the final project student integrates these concepts in a real-life scenario, hence equipping students with both theoretical insight and practical skills necessary to analyse and design geothermal energy systems
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #14
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL5100
+抓取时间: 2025-10-14 13:58:00
+================================================================================
+
+Handbook - Subsurface Geomechanics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Subsurface Geomechanics page
+bookmark_border
+Subsurface Geomechanics
+PTRL5100
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course delves into the mechanics of subsurface rocks, equipping students with essential skills for tackling real-world geomechanical challenges in energy and resource industries. Topics include rock behaviour, failure mechanics, and rock property estimation using lab tests and well log data. Students will learn concepts such as pore pressure prediction,… For more content click the Read More button below.
+This course delves into the mechanics of subsurface rocks, equipping students with essential skills for tackling real-world geomechanical challenges in energy and resource industries. Topics include rock behaviour, failure mechanics, and rock property estimation using lab tests and well log data. Students will learn concepts such as pore pressure prediction, in-situ stress estimation, and 1D Mechanical Earth Model (MEM) construction. Practical applications such as caprock integrity, fault reactivation, borehole stability, and hydraulic fracturing are explored to prepare students for dynamic roles in subsurface engineering.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisites: ENGG2400
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+3
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 1
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #15
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL5013
+抓取时间: 2025-10-14 14:17:44
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #16
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL9453
+抓取时间: 2025-10-14 15:53:19
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #17
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL9452
+抓取时间: 2025-10-14 15:53:23
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #18
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL7011
+抓取时间: 2025-10-14 15:53:28
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #19
+课程代码: 2026
+URL: https://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL9451
+抓取时间: 2025-10-14 15:53:32
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #20
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL4953
+抓取时间: 2025-10-14 17:47:55
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #21
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL4951
+抓取时间: 2025-10-14 17:48:04
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #22
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL4952
+抓取时间: 2025-10-14 17:48:12
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #23
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL5102
+抓取时间: 2025-10-14 20:59:04
+================================================================================
+
+Handbook - Digital Core Analysis
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Digital Core Analysis page
+bookmark_border
+Digital Core Analysis
+PTRL5102
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+This course introduces concepts of digital core analysis and provides resources engineers with the knowledge to define the objectives of and execute a digital core analysis acquisition program. The course covers topics from sample preparation and 3D tomographic image acquisition to image processing, rock-typing and physical property calculations including pore-scale… For more content click the Read More button below.
+This course introduces concepts of digital core analysis and provides resources engineers with the knowledge to define the objectives of and execute a digital core analysis acquisition program. The course covers topics from sample preparation and 3D tomographic image acquisition to image processing, rock-typing and physical property calculations including pore-scale modeling.
+Delivery
+Expand all
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #24
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL5119
+抓取时间: 2025-10-14 20:59:13
+================================================================================
+
+Handbook - Geothermal Engineering
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Geothermal Engineering page
+bookmark_border
+Geothermal Engineering
+PTRL5119
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In… For more content click the Read More button below.
+As the world transitions to renewable energy, there is a growing demand for reliable baseload power, an area where geothermal energy plays a vital role. This course offers a comprehensive introduction to geothermal engineering, bridging multiple disciplines including geology, thermodynamics, drilling technology, and reservoir (heat and mass transfer) simulation. In this course, students will develop a deep understanding of geothermal systems, covering key topics such as geological characterisation, heat and mass transfer, well drilling and completion, analytical and numerical reservoir modelling, as well as the environmental and economic assessments of geothermal development. In the final project student integrates these concepts in a real-life scenario, hence equipping students with both theoretical insight and practical skills necessary to analyse and design geothermal energy systems
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Postgraduate
+Offering Terms
+info
+Depending on the Academic Calendar type, an offering term generally refers to an academic teaching period of between 8-13 weeks in duration.
+Term 3
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #25
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL2019
+抓取时间: 2025-10-14 21:05:32
+================================================================================
+
+Handbook - Reservoir Engineering A
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Reservoir Engineering A page
+bookmark_border
+Reservoir Engineering A
+PTRL2019
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This fundamental course provides students with a comprehensive understanding of the principles, concepts, and techniques used to quantify subsurface reservoirs. It will cover basic concepts of origin, accumulation and recovery of hydrocarbon fluids, reservoir description, recovery mechanisms, porous media properties and core analysis procedures, volumetric methods, hydrostatics, PVT behaviour and… For more content click the Read More button below.
+This fundamental course provides students with a comprehensive understanding of the principles, concepts, and techniques used to quantify subsurface reservoirs. It will cover basic concepts of origin, accumulation and recovery of hydrocarbon fluids, reservoir description, recovery mechanisms, porous media properties and core analysis procedures, volumetric methods, hydrostatics, PVT behaviour and fluid properties, material balance equations for different subsurface reservoirs, fluid flow in porous media for linear and radial systems, steady-state, pseudo-steady-state and unsteady flows, wellbore productivity, wellbore damage and skin factor.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite: MATH1231 OR DPST1014 OR MATH1241
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+5
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #26
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL2020
+抓取时间: 2025-10-14 21:05:36
+================================================================================
+
+Handbook - Petrophysics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Petrophysics page
+bookmark_border
+Petrophysics
+PTRL2020
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Conditions for Enrolment
+Delivery
+Overview
+This course covers the reservoir rock and fluid properties and teaches the fundamental of well logging and log interpretation. The integration of fluid-rock properties through core analysis along with well-log interpretation forms the foundation of reservoir evaluation. Students will be introduced to real well-log data for quality control, analysis and… For more content click the Read More button below.
+This course covers the reservoir rock and fluid properties and teaches the fundamental of well logging and log interpretation. The integration of fluid-rock properties through core analysis along with well-log interpretation forms the foundation of reservoir evaluation. Students will be introduced to real well-log data for quality control, analysis and interpretation and will learn the way well-log data are obtained, processed and presented within industry standards. Students will also gain hands-on experience in a variety of core analysis in a well-equipped core analysis laboratory.
+Read More
+about Overview
+Conditions for Enrolment
+Prerequisite:PTRL2019
+Delivery
+Expand all
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+In-person -
+keyboard_arrow_down
+Delivery Mode
+In-person
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #27
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL3025
+抓取时间: 2025-10-14 21:05:50
+================================================================================
+
+Handbook - Petroleum Economics
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Petroleum Economics page
+bookmark_border
+Petroleum Economics
+PTRL3025
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+Students will learn how to carry out net cash flow analyses for petroleum industry investment decisions. The contents will include the definition and composition of cash flow, deriving net cash flow under tax/royalty systems and production sharing contracts, depreciation methods, inflation, sunk costs. Building on the net cash flow analyses… For more content click the Read More button below.
+Students will learn how to carry out net cash flow analyses for petroleum industry investment decisions. The contents will include the definition and composition of cash flow, deriving net cash flow under tax/royalty systems and production sharing contracts, depreciation methods, inflation, sunk costs.
+Building on the net cash flow analyses mentioned above, students will study economic indicators (net present value, rate of return and other indicators), what they mean, and the issues associated with their application in practice.
+Students will also carry out petroleum fiscal analyses, covering the nature of petroleum fiscal regimes, the effects of fiscal regimes on exploration and field development decision making and economic analyses of fiscal regimes in Australia and Indonesia.
+Moreover, the course will cover how risk analysis is conducted in the oil and gas industry. The coverage will include risks in the oil industry, project risk and expected value, sensitivity analysis, probability analysis, Monte Carlo simulation, probabilistic reserves estimates, probabilistic economics, portfolio analysis, asset management, risk and discount rates.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #28
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/undergraduate/courses/2026/PTRL3015
+抓取时间: 2025-10-14 21:05:54
+================================================================================
+
+Handbook - Well Drilling Equipment and Operations
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Course
+print
+Print Well Drilling Equipment and Operations page
+bookmark_border
+Well Drilling Equipment and Operations
+PTRL3015
+6 Units of Credit
+You are viewing the 2026 version
+2026
+keyboard_arrow_down
+info
+Select the relevant year of handbook information you wish to view.
+Overview
+Delivery
+Overview
+The course covers both the theory and practical applications of well drilling equipment in well drilling operations. The combined lectures, workshops and laboratory experiments will provide students with a comprehensive understanding of the physical processes involved in drilling; rotary drilling rigs for both land and offshore operations; drilling equipment including… For more content click the Read More button below.
+The course covers both the theory and practical applications of well drilling equipment in well drilling operations. The combined lectures, workshops and laboratory experiments will provide students with a comprehensive understanding of the physical processes involved in drilling; rotary drilling rigs for both land and offshore operations; drilling equipment including rig powering and transmission, hoisting, rotary systems, BOP equipment and hookup, drill pipes and collars, drilling fluid circulating systems including pumps, mud tanks, mud mixtures and mud cleaners; elements of rock mechanics and its application in drilling; selection of drill bits and optimization of penetration rate; rig sizing and selection; special marine equipment for offshore drilling; formulation of a basic drilling fluid and cement flurry and measurement of their physical and chemical properties, including density, viscosity, filtration, alkalinity, acidity, solid contents, and consistency of cement slurry.
+Read More
+about Overview
+Delivery
+Expand all
+In-person - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+In-person
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Multimodal - Standard (usually weekly or fortnightly)
+keyboard_arrow_down
+Delivery Mode
+Multimodal
+Delivery Format
+Standard (usually weekly or fortnightly)
+Indicative Contact Hours
+6
+Please note that the above delivery information is an indication on how this course may be delivered within the year.  Delivery mode(s) for each term can be viewed on other sources such as
+myUNSW
+and
+class timetable
+site.
+This Handbook is a comprehensive catalogue of our offerings and includes courses that can be taken to satisfy program requirements irrespective as to their availability for a particular year. Availability of courses is best checked using filters on this site or on the
+class timetable
+site.
+Pre-2019 Handbook Editions
+Access past handbook editions (2018 and prior)
+open_in_new
+Pre-2019 Handbook Editions
+Faculty
+info
+Faculty: The primary academic unit in which related disciplines of teaching and research are conducted.
+Faculty of Engineering
+School
+info
+School: The academic unit responsible for teaching in disciplines or subject areas (school is part of a faculty).
+School of Minerals & Energy Resources Engineering
+Study Level
+info
+Study Level refers to the academic level of a program, specialisation or course.
+Undergraduate
+Campus
+Sydney
+Academic Calendar
+3+
+info
+Consists of three standard terms, each with ten weeks teaching, and an optional five week summer term.  Some programs in Medicine, AGSM, and UNSW Global have different term dates.  See the university website for details.
+Field of Education
+030303 Mining Engineering
+Timetable
+Visit timetable website for details
+Course Outline
+info
+This link will take you to UNSW Course Outline website that is first released for all faculties for 2024 academic year. Note that the Handbook publishes course information regardless of whether the course is offered (and therefore has a course outline available), or not.
+Visit Course Outline website
+open_in_new
+Fees Information
+Search UNSW fees and related policies
+open_in_new
+Credit Transfer
+Information on credit transfer, or recognition of prior learning, at UNSW Sydney, including any formal articulation or credit arrangements that relate to specific coursework programs.
+open_in_new
+Apply Online
+Some programs require application via the Universities Admissions Centre (UAC) depending on study level, applicant's residency etc. Please check the "Can I apply online?" section on the Apply Online page to confirm whether to apply via the UNSW Apply Online service or through the UAC
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #29
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL7011
+抓取时间: 2025-10-14 22:30:36
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #30
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL9451
+抓取时间: 2025-10-14 22:30:41
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #31
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL9453
+抓取时间: 2025-10-14 22:30:45
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+
+================================================================================
+条目 #32
+课程代码: 2026
+URL: http://www.handbook.unsw.edu.au/postgraduate/courses/2026/PTRL9452
+抓取时间: 2025-10-14 22:30:49
+================================================================================
+
+Handbook - 404 Page
+Skip to content
+bookmark
+Skip to content
+Handbook
+search
+Sorry, page not found
+The page you are looking for doesn't exist
+Browser cannot find the requested document on the server. Please note: a program, specialisation or course may not be available in the year to which this publication is relating.Contact School/Faculty or continue Handbook Search.
+Go back.
+
+
+
+
+================================================================================
+

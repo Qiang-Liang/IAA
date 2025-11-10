@@ -91,10 +91,9 @@ print("SQLite database connected successfully")
 #######################################################
 
 # API and KEY set up
-# 已移除 Dify API 配置，现在使用本地 AI Agent
 
 SECRET_KEY = '9900_F12A_CAKE'  # set a secret env
-EMAIL_API_KEY = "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"  # 替换为你的 Brevo API Key 
+EMAIL_API_KEY = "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"  # Brevo API Key 
 
 # token set up
 def generate_token(user_id):
@@ -128,13 +127,26 @@ def api_homepage():
 def serve_root():
     return send_from_directory(static_folder, 'index.html')
 
+# Frontend routes - return index.html for client-side routing
+@app.route('/cadmin/<path:subpath>')
+def serve_cadmin(subpath):
+    return send_from_directory(static_folder, 'index.html')
+
+@app.route('/sadmin/<path:subpath>')
+def serve_sadmin(subpath):
+    return send_from_directory(static_folder, 'index.html')
+
 # Serve static files (React app) - Put it last as a catch-all route
 @app.route('/<path:path>')
 def serve(path):
-    if path != "" and os.path.exists(os.path.join(static_folder, path)):
-        return send_from_directory(static_folder, path)
-    else:
-        return send_from_directory(static_folder, 'index.html')
+    # Check if it's a static file (in assets folder or specific files)
+    if path.startswith('assets/') or path in ['vite.svg', 'course_sample.json', 'program_sample.json']:
+        file_path = os.path.join(static_folder, path)
+        if os.path.exists(file_path):
+            return send_from_directory(static_folder, path)
+    
+    # For all other paths, return index.html for React Router
+    return send_from_directory(static_folder, 'index.html')
 
 # Get user list
 @app.route('/users', methods=['GET'])
@@ -1275,7 +1287,7 @@ def program_info_upload():
                             "program_uoc": program_uoc, 
                             "program_link": program_link, 
                             "program_faculty": program_faculty, 
-                            "implementation_year": year,  # ✅ 修改为 implementation_year
+                            "implementation_year": year,
                             
                             "specialization_code": specialization_code, 
                             "specialization_name": specialization_name, 
@@ -1337,6 +1349,129 @@ def program_info_upload():
     except Exception as e:
         print("Upload Error:", e)
         return jsonify({"error": str(e)}), 500
+
+
+# PDF file upload for course materials
+@app.route('/course_pdf_upload', methods=['POST'])
+def course_pdf_upload():
+    """Upload PDF files for specific subjects/courses"""
+    auth_header = request.headers.get('Authorization')
+    if not auth_header or not auth_header.startswith("Bearer "):
+        return jsonify({"status": "error", "msg": "Missing or invalid token"}), 401
+
+    token = auth_header.split(" ")[1]
+    user_id = verify_token(token)
+    if not user_id:
+        return jsonify({"status": "error", "msg": "Invalid or expired token"}), 401
+
+    if 'file' not in request.files:
+        return jsonify({"status": "error", "msg": "No file uploaded"}), 400
+        
+    file = request.files['file']
+    subject_code = request.form.get('subject_code', '').upper()  # e.g., COMP, MATH
+    
+    if not file.filename.endswith('.pdf'):
+        return jsonify({"status": "error", "msg": "Only PDF files are allowed"}), 400
+    
+    if not subject_code:
+        return jsonify({"status": "error", "msg": "Subject code is required"}), 400
+
+    try:
+        # Define upload directory
+        upload_dir = os.path.join(agent_path, 'data', subject_code)
+        os.makedirs(upload_dir, exist_ok=True)
+        
+        # Save PDF file
+        pdf_filename = file.filename
+        pdf_path = os.path.join(upload_dir, pdf_filename)
+        file.save(pdf_path)
+        print(f"[PDF Upload] Saved: {pdf_path}")
+        
+        # Extract text from PDF and save as TXT
+        txt_filename = pdf_filename.replace('.pdf', '.txt')
+        txt_path = os.path.join(upload_dir, txt_filename)
+        
+        extracted_text = ""
+        with pdfplumber.open(pdf_path) as pdf:
+            for page in pdf.pages:
+                extracted_text += page.extract_text() or ""
+                extracted_text += "\n\n"
+        
+        with open(txt_path, 'w', encoding='utf-8') as f:
+            f.write(f"Source: {pdf_filename}\n")
+            f.write(f"Subject: {subject_code}\n")
+            f.write(f"Upload Time: {datetime.now(pytz.timezone('Australia/Sydney')).isoformat()}\n")
+            f.write("=" * 80 + "\n\n")
+            f.write(extracted_text)
+        
+        print(f"[PDF Upload] Text extracted: {txt_path}")
+        
+        # Log the upload
+        current_time = datetime.now(pytz.timezone("Australia/Sydney"))
+        log = {
+            "file_name": pdf_filename,
+            "file_type": "pdf",
+            "subject_code": subject_code,
+            "time": current_time.isoformat(),
+            "status": "success",
+            "text_file": txt_filename
+        }
+        
+        user_collection.update_one(
+            {"user_id": user_id},
+            {
+                "$push": {"pdf_upload_log": log}, 
+                "$currentDate": {"update_at": True}
+            }
+        )
+        
+        return jsonify({
+            "status": "success",
+            "message": f"PDF uploaded and processed successfully",
+            "pdf_file": pdf_filename,
+            "text_file": txt_filename,
+            "subject_code": subject_code
+        }), 200
+        
+    except Exception as e:
+        print(f"[PDF Upload Error]: {e}")
+        return jsonify({"status": "error", "msg": str(e)}), 500
+
+
+# Get PDF upload log
+@app.route('/course_pdf_upload', methods=['GET'])
+def get_pdf_upload_log():
+    """Get PDF upload history for the logged-in user"""
+    auth_header = request.headers.get('Authorization')
+    if not auth_header or not auth_header.startswith("Bearer "):
+        return jsonify({"status": "error", "msg": "Missing or invalid token"}), 401
+
+    token = auth_header.split(" ")[1]
+    user_id = verify_token(token)
+    if not user_id:
+        return jsonify({"status": "error", "msg": "Invalid or expired token"}), 401
+
+    user = user_collection.find_one({"user_id": user_id})
+    if not user:
+        return jsonify({"status": "error", "msg": "User not found"}), 404
+
+    pdf_log = user.get("pdf_upload_log", [])
+    
+    # Convert datetime to ISO string if needed
+    serializable_log = []
+    for entry in pdf_log:
+        entry_copy = entry.copy()
+        if "time" in entry_copy:
+            if isinstance(entry_copy["time"], datetime):
+                entry_copy["time"] = entry_copy["time"].isoformat()
+        serializable_log.append(entry_copy)
+
+    return jsonify({
+        "log_list": {
+            "pdf_log": serializable_log
+        }
+    }), 200
+
 
 @app.route('/program_list', methods=['GET'])
 def program_list():

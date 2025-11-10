@@ -88,6 +88,7 @@ class DatabaseManager:
                     -- Admin fields
                     course_log TEXT,  -- JSON format
                     program_log TEXT,  -- JSON format
+                    pdf_upload_log TEXT,  -- JSON format for PDF uploads
                     
                     -- Chat history
                     history TEXT,  -- JSON format chat history
@@ -150,6 +151,8 @@ class DatabaseManager:
                 user_data_copy['course_log'] = json.dumps(user_data_copy['course_log'])
             if 'program_log' in user_data_copy and isinstance(user_data_copy['program_log'], list):
                 user_data_copy['program_log'] = json.dumps(user_data_copy['program_log'])
+            if 'pdf_upload_log' in user_data_copy and isinstance(user_data_copy['pdf_upload_log'], list):
+                user_data_copy['pdf_upload_log'] = json.dumps(user_data_copy['pdf_upload_log'])
             
             # Build SQL
             columns = ', '.join(user_data_copy.keys())
@@ -196,7 +199,7 @@ class DatabaseManager:
             if row:
                 result = self.dict_from_row(row)
                 # Parse JSON fields
-                for field in ['courses', 'favorite_program', 'history', 'course_log', 'program_log']:
+                for field in ['courses', 'favorite_program', 'history', 'course_log', 'program_log', 'pdf_upload_log']:
                     if field in result and result[field]:
                         try:
                             result[field] = json.loads(result[field])

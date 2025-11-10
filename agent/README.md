@@ -99,7 +99,6 @@ langGraph/
 ├── planning.py          # Agent planning & tool selection
 ├── generate.py          # Response generation
 ├── memory.py            # Redis memory management
-├── vec_extact.py        # Vector store initialization
 ├── data/
 │   └── test.txt         # Sample knowledge base
 ├── faiss_idx/           # FAISS index (auto-generated)

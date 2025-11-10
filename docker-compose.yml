@@ -28,11 +28,14 @@ services:
       - ./faiss_idx:/app/faiss_idx
       # Mount the entire agent folder to apply code changes without rebuild
       - ./agent:/app/agent
-      - ./.env:/app/agent/.env
+      # Mount frontend dist folder to use latest build
+      - ./frontend/dist:/app/frontend/dist
     environment:
       - FLASK_ENV=production
       - PYTHONUNBUFFERED=1
       - FLASK_DEBUG=1
+      # Google Gemini API Key
+      - GOOGLE_API_KEY=AIzaSyDF5ol72_xukr0WTkWMTeCpxkiqGe26mVg
       # Redis configuration for Docker network
       - REDIS_HOST=redis
       - REDIS_PORT=6379
@@ -40,6 +43,9 @@ services:
       # Hugging Face cache to speed up model downloads
       - HF_HOME=/app/.cache/huggingface
       - TRANSFORMERS_OFFLINE=0
+      # Fix PyTorch meta tensor issue
+      - PYTORCH_ENABLE_MPS_FALLBACK=1
+      - TORCH_DISTRIBUTED_DEBUG=OFF
 
     depends_on:
       redis:
