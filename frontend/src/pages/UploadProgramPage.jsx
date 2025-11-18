@@ -3,21 +3,30 @@ import Sidebar from "../components/Sidebar";
 import Topbar from "../components/Topbar";
 import CloudUploadIcon from "@mui/icons-material/CloudUpload";
 import { Alert, Collapse, Stack } from "@mui/material";
-import { uploadProgramFile, getProgramUploadLog } from "../api";
+import { uploadProgramFile, getProgramUploadLog, getUserInfo } from "../api";
 
 const UploadProgramPage = () => {
   const [uploadRecords, setUploadRecords] = useState([]);
   const [successMessage, setSuccessMessage] = useState(null);
+  const [userType, setUserType] = useState(null);
   const inputRef = useRef();
 
-  //  Page load to get upload records
+  //  Page load to get upload records and user info
   useEffect(() => {
-    const fetchUploadLog = async () => {
+    const fetchData = async () => {
       try {
+        // Fetch user info
+        const userInfo = await getUserInfo();
+        setUserType(userInfo.userType);
+
+        // Fetch upload log
         const logs = await getProgramUploadLog();
         const formatted = logs.map((item) => ({
-          fileName: item["file_name"],
-          fileType: item["file type"]?.toUpperCase() || "JSON",
+          originalFileName: item.original_file_name || item["file_name"],
+          renamedFileName: item.renamed_file_name || item["file_name"],
+          programCode: item.program_code || "-",
+          fileType: item["file type"] || item.file_type?.toUpperCase() || "JSON",
+          uploadedBy: item.uploaded_by || "Unknown",
           time: new Date(item.time).toLocaleString("en-AU", {
             dateStyle: "long",
             timeStyle: "short",
@@ -26,11 +35,11 @@ const UploadProgramPage = () => {
         }));
         setUploadRecords(formatted.reverse()); // Latest displayed at the top
       } catch (err) {
-        console.error("Failed to fetch upload log:", err);
+        console.error("Failed to fetch data:", err);
       }
     };
 
-    fetchUploadLog();
+    fetchData();
   }, []);
 
   const handleTriggerUpload = () => {
@@ -78,7 +87,7 @@ const UploadProgramPage = () => {
 
   return (
     <div className="flex h-screen">
-      <Sidebar role="cadmin" />
+      <Sidebar role={userType || "loading"} />
       <div className="flex flex-col flex-1">
         <Topbar />
 
@@ -118,12 +127,15 @@ const UploadProgramPage = () => {
             />
           </div>
 
-          <div className="bg-white rounded shadow p-4">
+          <div className="bg-white rounded shadow p-4 overflow-x-auto">
+            <h2 className="text-lg font-semibold mb-4">Upload History</h2>
             <table className="w-full text-left text-sm">
               <thead className="border-b text-gray-400 border-gray-200">
                 <tr>
-                  <th className="py-3 px-4">File Name</th>
-                  <th className="py-3 px-4">File Type</th>
+                  <th className="py-3 px-4">Original Name</th>
+                  <th className="py-3 px-4">Renamed As</th>
+                  <th className="py-3 px-4">Program Code</th>
+                  <th className="py-3 px-4">Uploaded By</th>
                   <th className="py-3 px-4">Time</th>
                   <th className="py-3 px-4">Status</th>
                 </tr>
@@ -131,16 +143,30 @@ const UploadProgramPage = () => {
               <tbody>
                 {uploadRecords.length === 0 ? (
                   <tr>
-                    <td className="py-4 px-4 text-gray-400" colSpan="4">
+                    <td className="py-4 px-4 text-gray-400" colSpan="6">
                       No uploads yet.
                     </td>
                   </tr>
                 ) : (
                   uploadRecords.map((record, idx) => (
                     <tr key={idx} className="border-b hover:bg-gray-50 border-gray-200">
-                      <td className="py-4 px-4">{record.fileName}</td>
-                      <td className="py-4 px-4">{record.fileType}</td>
-                      <td className="py-4 px-4">{record.time}</td>
+                      <td className="py-4 px-4">
+                        <div className="text-sm text-gray-800">{record.originalFileName}</div>
+                      </td>
+                      <td className="py-4 px-4">
+                        <div className="text-sm font-medium text-blue-600">{record.renamedFileName}</div>
+                      </td>
+                      <td className="py-4 px-4">
+                        <span className="bg-purple-100 text-purple-700 px-2 py-1 rounded text-xs font-medium">
+                          {record.programCode}
+                        </span>
+                      </td>
+                      <td className="py-4 px-4">
+                        <div className="text-sm text-gray-700">{record.uploadedBy}</div>
+                      </td>
+                      <td className="py-4 px-4">
+                        <div className="text-sm text-gray-600">{record.time}</div>
+                      </td>
                       <td className="py-4 px-4">
                         <span
                           className={`text-xs font-medium px-2 py-1 rounded-full ${

@@ -3,7 +3,7 @@ import Sidebar from "../components/Sidebar";
 import Topbar from "../components/Topbar";
 import CloudUploadIcon from "@mui/icons-material/CloudUpload";
 import { Alert, Collapse, Stack, TextField, MenuItem } from "@mui/material";
-import { uploadCoursePDF, getPDFUploadLog } from "../api";
+import { uploadCoursePDF, getPDFUploadLog, getUserInfo } from "../api";
 
 // Common subject codes
 const SUBJECT_CODES = [
@@ -35,6 +35,7 @@ const UploadCoursePDFPage = () => {
   const [successMessage, setSuccessMessage] = useState(null);
   const [selectedSubject, setSelectedSubject] = useState("");
   const [customSubject, setCustomSubject] = useState("");
+  const [userType, setUserType] = useState(null);
   const inputRef = useRef();
 
   const fetchHistory = async () => {
@@ -44,10 +45,12 @@ const UploadCoursePDFPage = () => {
         .slice()
         .reverse()
         .map((item) => ({
-          fileName: item.file_name,
+          originalFileName: item.original_file_name || item.file_name,
+          renamedFileName: item.renamed_file_name || item.file_name,
           fileType: item.file_type?.toUpperCase(),
           subjectCode: item.subject_code,
           textFile: item.text_file,
+          uploadedBy: item.uploaded_by || "Unknown",
           time: new Date(item.time).toLocaleString("en-AU", {
             dateStyle: "long",
             timeStyle: "short",
@@ -61,6 +64,15 @@ const UploadCoursePDFPage = () => {
   };
 
   useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const userInfo = await getUserInfo();
+        setUserType(userInfo.userType);
+      } catch (err) {
+        console.error("Failed to fetch user info:", err);
+      }
+    };
+    fetchData();
     fetchHistory();
   }, []);
 
@@ -125,7 +137,7 @@ const UploadCoursePDFPage = () => {
 
   return (
     <div className="flex h-screen">
-      <Sidebar role="cadmin" />
+      <Sidebar role={userType || "loading"} />
       <div className="flex flex-col flex-1">
         <Topbar />
 
@@ -203,14 +215,15 @@ const UploadCoursePDFPage = () => {
             </div>
           </div>
 
-          <div className="bg-white rounded shadow p-4">
+          <div className="bg-white rounded shadow p-4 overflow-x-auto">
             <h2 className="text-lg font-semibold mb-4">Upload History</h2>
             <table className="w-full text-left text-sm">
               <thead className="border-b text-gray-400 border-gray-200">
                 <tr>
-                  <th className="py-3 px-4">File Name</th>
+                  <th className="py-3 px-4">Original Name</th>
+                  <th className="py-3 px-4">Renamed As</th>
                   <th className="py-3 px-4">Subject</th>
-                  <th className="py-3 px-4">Text File</th>
+                  <th className="py-3 px-4">Uploaded By</th>
                   <th className="py-3 px-4">Time</th>
                   <th className="py-3 px-4">Status</th>
                 </tr>
@@ -218,23 +231,33 @@ const UploadCoursePDFPage = () => {
               <tbody>
                 {uploadRecords.length === 0 ? (
                   <tr>
-                    <td className="py-4 px-4 text-gray-400" colSpan="5">
+                    <td className="py-4 px-4 text-gray-400" colSpan="6">
                       No PDF uploads yet.
                     </td>
                   </tr>
                 ) : (
                   uploadRecords.map((record, idx) => (
                     <tr key={idx} className="border-b hover:bg-gray-50 border-gray-200">
-                      <td className="py-4 px-4">{record.fileName}</td>
+                      <td className="py-4 px-4">
+                        <div className="text-sm text-gray-800">{record.originalFileName}</div>
+                      </td>
+                      <td className="py-4 px-4">
+                        <div className="text-sm font-medium text-blue-600">{record.renamedFileName}</div>
+                        {record.textFile && (
+                          <div className="text-xs text-gray-500 mt-1">TXT: {record.textFile}</div>
+                        )}
+                      </td>
                       <td className="py-4 px-4">
                         <span className="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs font-medium">
                           {record.subjectCode}
                         </span>
                       </td>
-                      <td className="py-4 px-4 text-sm text-gray-600">
-                        {record.textFile || "N/A"}
+                      <td className="py-4 px-4">
+                        <div className="text-sm text-gray-700">{record.uploadedBy}</div>
                       </td>
-                      <td className="py-4 px-4">{record.time}</td>
+                      <td className="py-4 px-4">
+                        <div className="text-sm text-gray-600">{record.time}</div>
+                      </td>
                       <td className="py-4 px-4">
                         <span
                           className={`text-xs font-medium px-2 py-1 rounded-full ${

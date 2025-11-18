@@ -73,6 +73,10 @@ class DatabaseManager:
                     password BLOB NOT NULL,
                     userType TEXT NOT NULL,
                     
+                    -- Admin role fields
+                    admin_role TEXT,  -- 'super_admin' or 'college_admin'
+                    college TEXT,  -- College/Department code (e.g., 'COMP', 'MATH', 'ECON')
+                    
                     -- Enrolled/Prospective student fields
                     degree TEXT,
                     program TEXT,
@@ -123,6 +127,28 @@ class DatabaseManager:
             
             # Program structure tables (dynamic, created based on program_code)
             # These will be created at runtime
+            
+            # Migration: Add previous education fields if they don't exist
+            try:
+                cursor.execute("ALTER TABLE users ADD COLUMN previous_degree TEXT")
+                print("Added column: previous_degree")
+            except Exception as e:
+                if "duplicate column name" not in str(e).lower():
+                    print(f"Note: previous_degree column might already exist: {e}")
+            
+            try:
+                cursor.execute("ALTER TABLE users ADD COLUMN previous_program TEXT")
+                print("Added column: previous_program")
+            except Exception as e:
+                if "duplicate column name" not in str(e).lower():
+                    print(f"Note: previous_program column might already exist: {e}")
+            
+            try:
+                cursor.execute("ALTER TABLE users ADD COLUMN previous_year TEXT")
+                print("Added column: previous_year")
+            except Exception as e:
+                if "duplicate column name" not in str(e).lower():
+                    print(f"Note: previous_year column might already exist: {e}")
             
             print("SQLite database initialized successfully")
     
@@ -475,17 +501,42 @@ class DatabaseManager:
                 json.dumps(program_data, ensure_ascii=False)
             ))
     
-    def find_courses(self, query={}):
-        """Find courses"""
+    def find_courses(self, query={}, table_name='courses'):
+        """Find courses from specified table"""
         with self.get_connection() as conn:
             cursor = conn.cursor()
+            
+            # Check if table exists, if not create it
+            cursor.execute('''
+                SELECT name FROM sqlite_master 
+                WHERE type='table' AND name=?
+            ''', (table_name,))
+            
+            if not cursor.fetchone():
+                print(f"[find_courses] Table {table_name} does not exist, creating it...")
+                # Create the table with same structure as courses table
+                cursor.execute(f'''
+                    CREATE TABLE IF NOT EXISTS {table_name} (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        implementation_year TEXT,
+                        course_code TEXT NOT NULL,
+                        course_name TEXT,
+                        course_uoc TEXT,
+                        data TEXT,
+                        UNIQUE(implementation_year, course_code)
+                    )
+                ''')
+                conn.commit()
+                print(f"[find_courses] Table {table_name} created successfully!")
+                # Return empty list since the table was just created
+                return []
             
             where_parts = []
             values = []
             
             for key, value in query.items():
                 # Use column names directly for faster queries
-                if key in ['implementation_year', 'course_code']:
+                if key in ['implementation_year', 'course_code', 'course_uoc']:
                     if isinstance(value, dict) and '$regex' in value:
                         pattern = value['$regex'].replace('^', '').replace('$', '')
                         where_parts.append(f"{key} LIKE ?")
@@ -503,24 +554,46 @@ class DatabaseManager:
                         values.append(value)
             
             where_clause = ' AND '.join(where_parts) if where_parts else '1=1'
-            sql = f'SELECT data FROM courses WHERE {where_clause}'
+            sql = f'SELECT data FROM {table_name} WHERE {where_clause}'
             
             cursor.execute(sql, values)
             rows = cursor.fetchall()
             return [json.loads(row['data']) for row in rows if row['data']]
     
-    def insert_or_update_course(self, course_data):
+    def insert_or_update_course(self, course_data, table_name='courses'):
         """Insert or update course"""
         with self.get_connection() as conn:
             cursor = conn.cursor()
             
+            # Ensure table exists
             cursor.execute('''
-                INSERT OR REPLACE INTO courses (implementation_year, course_code, course_name, data)
-                VALUES (?, ?, ?, ?)
+                SELECT name FROM sqlite_master 
+                WHERE type='table' AND name=?
+            ''', (table_name,))
+            
+            if not cursor.fetchone():
+                print(f"[insert_or_update_course] Table {table_name} does not exist, creating it...")
+                cursor.execute(f'''
+                    CREATE TABLE IF NOT EXISTS {table_name} (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        implementation_year TEXT,
+                        course_code TEXT NOT NULL,
+                        course_name TEXT,
+                        course_uoc TEXT,
+                        data TEXT,
+                        UNIQUE(implementation_year, course_code)
+                    )
+                ''')
+                conn.commit()
+            
+            cursor.execute(f'''
+                INSERT OR REPLACE INTO {table_name} (implementation_year, course_code, course_name, course_uoc, data)
+                VALUES (?, ?, ?, ?, ?)
             ''', (
                 course_data.get('implementation_year'),
                 course_data.get('course_code'),
                 course_data.get('course_name'),
+                course_data.get('course_uoc'),
                 json.dumps(course_data, ensure_ascii=False)
             ))
     
@@ -721,8 +794,8 @@ class MockCollection:
         if self.name == 'user' or self.name == 'users':
             return self.db.find_user(query, projection)
         elif self.name.startswith('courses'):
-            # For courses, return first match
-            results = self.db.find_courses(query)
+            # For courses, return first match - pass table name
+            results = self.db.find_courses(query, table_name=self.name)
             return results[0] if results else None
         elif self.name == 'program_list':
             results = self.db.find_programs(query, projection)
@@ -736,7 +809,8 @@ class MockCollection:
         elif self.name == 'program_list':
             return self.db.find_programs(query, projection)
         elif self.name.startswith('courses'):
-            return self.db.find_courses(query)
+            # Pass table name to find_courses
+            return self.db.find_courses(query, table_name=self.name)
         elif self.name.startswith('program_') and '_structure' in self.name:
             # For program structure tables
             program_code = self.name.replace('program_', '').replace('_2023_2025_structure', '')
@@ -750,7 +824,8 @@ class MockCollection:
         elif self.name == 'program_list':
             return self.db.insert_program(document)
         elif self.name.startswith('courses'):
-            return self.db.insert_or_update_course(document)
+            # Pass table name for dynamic course tables
+            return self.db.insert_or_update_course(document, table_name=self.name)
         elif self.name.startswith('program_') and '_structure' in self.name:
             # For program structure tables
             program_code = self.name.replace('program_', '').replace('_2023_2025_structure', '')

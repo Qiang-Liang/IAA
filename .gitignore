@@ -1,6 +1,71 @@
+# Environment variables
 .env
 .env.*
 **/.env
 **/.env.*
 agent/.env
+
+# Node modules
 frontend/node_modules/
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# FAISS index files (large binary files)
+faiss_idx/index.faiss
+faiss_idx/index.pkl
+agent/index.faiss
+agent/index.pkl
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+.dockerignore
+
+# Temporary files
+*.tmp
+*.temp

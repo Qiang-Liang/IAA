@@ -9,7 +9,7 @@ RUN npm ci
 
 # Copy frontend source and build
 COPY frontend/ /app/frontend/
-RUN npm run build && ls -la /app/frontend/dist || echo "Build failed or dist not created"
+RUN npm run build && ls -laR /app/frontend/dist || echo "Build failed or dist not created"
 
 # Stage 2: Python backend with frontend
 FROM python:3.11-slim
@@ -42,6 +42,8 @@ COPY agent/ /app/agent/
 RUN mkdir -p /app/faiss_idx
 COPY faiss_idx/ /app/faiss_idx/
 
+# Force cache busting for frontend copy
+ARG CACHEBUST=1
 
 # Copy frontend build artifacts from the build stage
 # Adjust the path based on where your frontend build outputs (usually dist or build)

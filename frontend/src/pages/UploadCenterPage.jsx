@@ -1,10 +1,11 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Sidebar from "../components/Sidebar";
 import Topbar from "../components/Topbar";
 import { Tabs, Tab, Box } from "@mui/material";
 import CloudUploadIcon from "@mui/icons-material/CloudUpload";
 import PictureAsPdfIcon from "@mui/icons-material/PictureAsPdf";
 import DescriptionIcon from "@mui/icons-material/Description";
+import { getUserInfo } from "../api";
 
 // Import existing upload components
 import UploadCourseContent from "./UploadCoursePage";
@@ -13,6 +14,19 @@ import UploadCoursePDFContent from "./UploadCoursePDFPage";
 
 const UploadCenterPage = () => {
   const [activeTab, setActiveTab] = useState(0);
+  const [userType, setUserType] = useState(null);
+  
+  useEffect(() => {
+    const fetchUserInfo = async () => {
+      try {
+        const userInfo = await getUserInfo();
+        setUserType(userInfo.userType);
+      } catch (err) {
+        console.error("Failed to fetch user info:", err);
+      }
+    };
+    fetchUserInfo();
+  }, []);
 
   const handleTabChange = (event, newValue) => {
     setActiveTab(newValue);
@@ -20,7 +34,7 @@ const UploadCenterPage = () => {
 
   return (
     <div className="flex h-screen">
-      <Sidebar role="cadmin" />
+      <Sidebar role={userType || "loading"} />
       <div className="flex flex-col flex-1">
         <Topbar />
 
@@ -51,9 +65,9 @@ const UploadCenterPage = () => {
                   }}
                 >
                   <Tab 
-                    icon={<DescriptionIcon />} 
+                    icon={<PictureAsPdfIcon />} 
                     iconPosition="start"
-                    label="Upload Course (JSON)" 
+                    label="Upload Course Materials (PDF)" 
                   />
                   <Tab 
                     icon={<CloudUploadIcon />} 
@@ -61,45 +75,15 @@ const UploadCenterPage = () => {
                     label="Upload Program (JSON)" 
                   />
                   <Tab 
-                    icon={<PictureAsPdfIcon />} 
+                    icon={<DescriptionIcon />} 
                     iconPosition="start"
-                    label="Upload Course Materials (PDF)" 
+                    label="Upload Course (JSON)" 
                   />
                 </Tabs>
               </Box>
 
               <div className="p-6">
                 {activeTab === 0 && (
-                  <div>
-                    <div className="mb-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
-                      <h3 className="font-semibold text-blue-900 mb-2">📚 Course JSON Upload</h3>
-                      <p className="text-sm text-blue-700">
-                        Upload course information in JSON format. This will update the course database with metadata like course code, name, prerequisites, etc.
-                      </p>
-                      <p className="text-xs text-blue-600 mt-2">
-                        <strong>Storage:</strong> MongoDB Database → <code>courses_collection</code>
-                      </p>
-                    </div>
-                    <CourseUploadTab />
-                  </div>
-                )}
-                
-                {activeTab === 1 && (
-                  <div>
-                    <div className="mb-4 p-4 bg-green-50 rounded-lg border border-green-200">
-                      <h3 className="font-semibold text-green-900 mb-2">🎓 Program JSON Upload</h3>
-                      <p className="text-sm text-green-700">
-                        Upload program information in JSON format. This will update the program database with structure, specializations, and requirements.
-                      </p>
-                      <p className="text-xs text-green-600 mt-2">
-                        <strong>Storage:</strong> MongoDB Database → <code>program_collection</code>
-                      </p>
-                    </div>
-                    <ProgramUploadTab />
-                  </div>
-                )}
-                
-                {activeTab === 2 && (
                   <div>
                     <div className="mb-4 p-4 bg-yellow-50 rounded-lg border border-yellow-200">
                       <h3 className="font-semibold text-yellow-900 mb-2">📄 Course Materials PDF Upload</h3>
@@ -111,6 +95,36 @@ const UploadCenterPage = () => {
                       </p>
                     </div>
                     <PDFUploadTab />
+                  </div>
+                )}
+                
+                {activeTab === 1 && (
+                  <div>
+                    <div className="mb-4 p-4 bg-yellow-50 rounded-lg border border-yellow-200">
+                      <h3 className="font-semibold text-yellow-900 mb-2">🎓 Program JSON Upload</h3>
+                      <p className="text-sm text-yellow-700">
+                        Upload program information in JSON format. This will update the program database with structure, specializations, and requirements.
+                      </p>
+                      <p className="text-xs text-yellow-600 mt-2">
+                        <strong>Storage:</strong> MongoDB Database → <code>program_collection</code>
+                      </p>
+                    </div>
+                    <ProgramUploadTab />
+                  </div>
+                )}
+                
+                {activeTab === 2 && (
+                  <div>
+                    <div className="mb-4 p-4 bg-yellow-50 rounded-lg border border-yellow-200">
+                      <h3 className="font-semibold text-yellow-900 mb-2">📚 Course JSON Upload</h3>
+                      <p className="text-sm text-yellow-700">
+                        Upload course information in JSON format. This will update the course database with metadata like course code, name, prerequisites, etc.
+                      </p>
+                      <p className="text-xs text-yellow-600 mt-2">
+                        <strong>Storage:</strong> MongoDB Database → <code>courses_collection</code>
+                      </p>
+                    </div>
+                    <CourseUploadTab />
                   </div>
                 )}
               </div>
@@ -193,7 +207,7 @@ const CourseUploadTab = () => {
       <div className="flex justify-between items-center mb-4">
         <button
           onClick={() => inputRef.current.click()}
-          className="flex items-center gap-2 bg-blue-500 hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded shadow"
+          className="flex items-center gap-2 bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-4 py-2 rounded shadow"
         >
           <CloudUploadIcon fontSize="small" />
           Upload Course JSON
@@ -315,7 +329,7 @@ const ProgramUploadTab = () => {
       <div className="flex justify-between items-center mb-4">
         <button
           onClick={() => inputRef.current.click()}
-          className="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-4 py-2 rounded shadow"
+          className="flex items-center gap-2 bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-4 py-2 rounded shadow"
         >
           <CloudUploadIcon fontSize="small" />
           Upload Program JSON

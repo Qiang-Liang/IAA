@@ -8,6 +8,7 @@ import CheckIcon from '@mui/icons-material/Check';
 import ClearIcon from '@mui/icons-material/Clear';
 import ChevronRightOutlinedIcon from '@mui/icons-material/ChevronRightOutlined';
 import KeyboardArrowDownOutlinedIcon from '@mui/icons-material/KeyboardArrowDownOutlined';
+import EditIcon from '@mui/icons-material/Edit';
 
 
 const ProgressCheckPage = () => {
@@ -38,7 +39,9 @@ const ProgressCheckPage = () => {
         }
 
         const data = await getProgramCheck();
-        console.log(data);
+        console.log("[ProgressCheck] Received data:", data);
+        console.log("[ProgressCheck] Structure:", data.structure);
+        console.log("[ProgressCheck] Structure length:", data.structure?.length);
 
         const passed = data.result || [];
 
@@ -72,6 +75,9 @@ const ProgressCheckPage = () => {
         console.error("Failed to load progress check data:", err);
         if (err.status === 404) {
           setErrorMessage(err.message || "Missing required information.");
+        } else if (err.response?.data?.need_setup) {
+          // New student without academic info
+          setErrorMessage(err.response.data.msg || "Please set your academic information first.");
         } else {
           navigate("/login");
         }
@@ -111,20 +117,41 @@ const ProgressCheckPage = () => {
         <Topbar />
         <main className="flex-1 bg-gray-100 px-10 py-6 overflow-y-auto space-y-10">
           {errorMessage ? (
-            <div className="bg-white shadow rounded-lg p-6 text-red-600 font-medium text-center">
-              {errorMessage}
+            <div className="bg-white shadow rounded-lg p-8 text-center">
+              <div className="text-yellow-600 font-semibold text-xl mb-4">
+                ⚠️ Academic Information Required
+              </div>
+              <p className="text-gray-700 mb-6">
+                {errorMessage}
+              </p>
+              <button
+                onClick={() => navigate('/program-list')}
+                className="px-6 py-3 bg-yellow-400 hover:bg-yellow-500 text-white font-semibold rounded-lg transition-colors duration-200"
+              >
+                Go to Program List →
+              </button>
             </div>
           ) : (
             <>
-              {/* Top UOC and basic information */}
-              <UOCProgressBar
-                taken={uoc}
-                enrolled={enrolledUOC}
-                required={requiredUOC}
-                user={userInfo}
-                programName={programName}
-                specializationName={specializationName}
-              />
+              {/* Top UOC and basic information - with edit button */}
+              <div className="relative">
+                <UOCProgressBar
+                  taken={uoc}
+                  enrolled={enrolledUOC}
+                  required={requiredUOC}
+                  user={userInfo}
+                  programName={programName}
+                  specializationName={specializationName}
+                />
+                {/* Edit button - positioned at top right of user info card */}
+                <button
+                  onClick={() => navigate('/academic/edit')}
+                  className="absolute top-4 right-4 flex items-center gap-2 px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg transition-colors duration-200 shadow-sm z-10"
+                >
+                  <EditIcon sx={{ fontSize: 18 }} />
+                  <span className="text-sm font-medium">Edit Academic Info</span>
+                </button>
+              </div>
 
               {/* Grouped display of courses (tree structure indentation) */}
               <div className="bg-white shadow rounded-lg p-6 space-y-8">

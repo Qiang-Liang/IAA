@@ -3,7 +3,7 @@ import { render, screen } from '@testing-library/react';
 import { BrowserRouter } from 'react-router-dom';
 import Sidebar from '../Sidebar';
 
-// 包装组件以提供Router上下文
+// Wrap component to provide Router context
 const renderWithRouter = (component) => {
   return render(
     <BrowserRouter>

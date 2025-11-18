@@ -28,16 +28,25 @@ const MarkdownRenderer = ({ content }) => {
             />
           ),
           p: ({ node, ...props }) => (
-            <p className="my-1 leading-snug" {...props} />
+            <p className="my-0 leading-snug" {...props} />
           ),
           ul: ({ node, ...props }) => (
-            <ul className="ml-4 my-0 list-disc" {...props} />
+            <ul className="ml-4 my-0 list-disc space-y-0" {...props} />
           ),
           li: ({ node, ...props }) => (
             <li className="my-0 leading-snug" {...props} />
           ),
           ol: ({ node, ...props }) => (
-            <ol className="ml-4 my-0 leading-snug" {...props} />
+            <ol className="ml-4 my-0 leading-snug space-y-0" {...props} />
+          ),
+          h1: ({ node, ...props }) => (
+            <h1 className="text-xl font-bold my-0 mt-1" {...props} />
+          ),
+          h2: ({ node, ...props }) => (
+            <h2 className="text-lg font-bold my-0 mt-1" {...props} />
+          ),
+          h3: ({ node, ...props }) => (
+            <h3 className="text-base font-semibold my-0" {...props} />
           ),
           a: ({ node, ...props }) => (
             <a

@@ -12,8 +12,9 @@ const Sidebar = ({ role }) => {
 
   return (
     <aside className="w-64 bg-[#161B26] text-white flex flex-col">
-      <div className="bg-yellow-300 text-black text-2xl font-bold h-16 flex items-center pl-6">
-        IAA
+      <div className="bg-yellow-300 text-black text-2xl font-bold h-16 flex items-center pl-6 gap-3">
+        <span>IAA</span>
+        <img src="/logo.png" alt="Logo" className="h-10 w-10 object-contain" />
       </div>
       <nav className="flex-1 mt-6">
         <ul className="space-y-2 px-4">
@@ -75,19 +76,43 @@ const Sidebar = ({ role }) => {
             </li>
           )}
 
-          {/* System Admin only: Manage User */}
+          {/* System Admin only: Manage User & Upload Files */}
           {role === "sadmin" && (
-            <li>
-              <NavLink
-                to="/sadmin/manage-user"
-                className={({ isActive }) =>
-                  `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
-                }
-              >
-                <PeopleIcon fontSize="small" />
-                <span className="ml-2">Manage User</span>
-              </NavLink>
-            </li>
+            <>
+              <li>
+                <NavLink
+                  to="/sadmin/manage-user"
+                  className={({ isActive }) =>
+                    `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
+                  }
+                >
+                  <PeopleIcon fontSize="small" />
+                  <span className="ml-2">Manage User</span>
+                </NavLink>
+              </li>
+              <li>
+                <NavLink
+                  to="/cadmin/upload-program"
+                  className={({ isActive }) =>
+                    `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
+                  }
+                >
+                  <UploadFileIcon fontSize="small" />
+                  <span className="ml-2">Upload Program</span>
+                </NavLink>
+              </li>
+              <li>
+                <NavLink
+                  to="/cadmin/upload-course"
+                  className={({ isActive }) =>
+                    `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
+                  }
+                >
+                  <UploadFileIcon fontSize="small" />
+                  <span className="ml-2">Upload Course</span>
+                </NavLink>
+              </li>
+            </>
           )}
 
           {/* Course Admin only: Upload Program & Upload Course */}

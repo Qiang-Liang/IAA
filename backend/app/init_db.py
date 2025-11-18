@@ -12,15 +12,15 @@ import pytz
 import json
 
 def init_admin_user():
-    """Create default admin account"""
+    """Create default super admin account"""
     
     # Check if admin already exists
     existing_admin = db.find_user({"userType": "sadmin"})
     if existing_admin:
-        print("Admin account already exists, skipping creation")
+        print("Super admin account already exists, skipping creation")
         return
     
-    # Create admin
+    # Create super admin
     admin_password = "admin123"  # Default password
     hashed_password = bcrypt.hashpw(admin_password.encode(), bcrypt.gensalt())
     
@@ -30,6 +30,8 @@ def init_admin_user():
         "email": "admin@unsw.edu.au",
         "password": hashed_password,
         "userType": "sadmin",
+        "admin_role": "super_admin",
+        "college": "",
         "degree": "",
         "program": "",
         "enroll_year": "",
@@ -44,7 +46,7 @@ def init_admin_user():
     }
     
     db.create_user(admin_data)
-    print("Admin account created successfully!")
+    print("Super admin account created successfully!")
     print(f"   User ID: {admin_data['user_id']}")
     print(f"   Password: {admin_password}")
 
@@ -67,7 +69,7 @@ def init_sample_student():
         "accountName": "test_student",
         "email": "student@unsw.edu.au",
         "password": hashed_password,
-        "userType": "Enrolled",
+        "userType": "enrolled",
         "degree": "Master",
         "program": "8543",
         "enroll_year": "2023",
@@ -89,6 +91,81 @@ def init_sample_student():
     print("Sample student account created successfully!")
     print(f"   User ID: {student_data['user_id']}")
     print(f"   Password: {student_password}")
+
+
+def init_college_admins():
+    """Create college administrator accounts"""
+    
+    college_admins = [
+        {
+            "user_id": "99000002",
+            "accountName": "Engineering Admin",
+            "email": "engineering.admin@unsw.edu.au",
+            "college": "COMP",
+            "password": "comp123"
+        },
+        {
+            "user_id": "99000003",
+            "accountName": "Business Admin",
+            "email": "business.admin@unsw.edu.au",
+            "college": "ECON",
+            "password": "econ123"
+        },
+        {
+            "user_id": "99000004",
+            "accountName": "Arts Admin",
+            "email": "arts.admin@unsw.edu.au",
+            "college": "ARTS",
+            "password": "arts123"
+        },
+        {
+            "user_id": "99000005",
+            "accountName": "Science Admin",
+            "email": "science.admin@unsw.edu.au",
+            "college": "MATH",
+            "password": "math123"
+        }
+    ]
+    
+    created_count = 0
+    for admin in college_admins:
+        # Check if already exists
+        existing = db.find_user({"user_id": admin["user_id"]})
+        if existing:
+            print(f"   {admin['accountName']} already exists, skipping")
+            continue
+        
+        # Create college admin
+        password = admin.pop("password")
+        hashed_password = bcrypt.hashpw(password.encode(), bcrypt.gensalt())
+        
+        admin_data = {
+            "user_id": admin["user_id"],
+            "accountName": admin["accountName"],
+            "email": admin["email"],
+            "password": hashed_password,
+            "userType": "cadmin",
+            "admin_role": "college_admin",
+            "college": admin["college"],
+            "degree": "",
+            "program": "",
+            "enroll_year": "",
+            "specialization": "",
+            "courses": "[]",
+            "academic_background": "",
+            "interest": "",
+            "career_aspirations": "",
+            "favorite_program": "[]",
+            "history": "[]",
+            "created_at": datetime.now(pytz.timezone("Australia/Sydney")).isoformat()
+        }
+        
+        db.create_user(admin_data)
+        print(f"   {admin['accountName']} created (college: {admin['college']}, password: {password})")
+        created_count += 1
+    
+    if created_count > 0:
+        print(f"   Total {created_count} college admin(s) created")
 
 
 def init_sample_programs():
@@ -129,25 +206,37 @@ def main():
     print("\n1. Creating database table structure...")
     db.init_database()
     
-    # Create admin account
-    print("\n2. Creating admin account...")
+    # Create super admin account
+    print("\n2. Creating super admin account...")
     init_admin_user()
     
+    # Create college admin accounts
+    print("\n3. Creating college admin accounts...")
+    init_college_admins()
+    
     # Create sample student
-    print("\n3. Creating sample student account...")
-    import json  # Need to import json
+    print("\n4. Creating sample student account...")
     init_sample_student()
     
     # Initialize sample programs
-    print("\n4. Initializing sample programs...")
+    print("\n5. Initializing sample programs...")
     init_sample_programs()
     
     print("\n" + "=" * 60)
     print("Database initialization completed!")
     print("=" * 60)
     print("\nDefault account information:")
-    print("   Admin  - user_id: 99000000, password: admin123")
-    print("   Student - user_id: 99000001, password: student123")
+    print("=" * 60)
+    print("Super Admin:")
+    print("   user_id: 99000000, password: admin123")
+    print("\nCollege Admins:")
+    print("   COMP (Engineering): user_id: 99000002, password: comp123")
+    print("   ECON (Business):    user_id: 99000003, password: econ123")
+    print("   ARTS (Arts):        user_id: 99000004, password: arts123")
+    print("   MATH (Science):     user_id: 99000005, password: math123")
+    print("\nStudent:")
+    print("   user_id: 99000001, password: student123")
+    print("=" * 60)
     print("\nYou can now start the backend:")
     print("   cd backend")
     print("   python app/backend_system.py")

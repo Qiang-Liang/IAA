@@ -5,6 +5,8 @@ import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import ChatPage from './pages/ChatPage';
 import UserInfoPage from './pages/UserInfoPage';
+import ProfileEditPage from './pages/ProfileEditPage';
+import AcademicEditPage from './pages/AcademicEditPage';
 import ProgramList from './pages/ProgramList';
 import FavoriteProgramList from './pages/FavoriteProgramList';
 import ProgressCheckPage from './pages/ProgressCheckPage';
@@ -22,6 +24,10 @@ const App = () => {
       <Route path="/login" element={<LoginPage />} />
       <Route path="/register" element={<RegisterPage />} />
       <Route path="/chat" element={<ChatPage />} />
+      <Route path="/profile" element={<UserInfoPage />} />
+      <Route path="/profile/edit" element={<ProfileEditPage />} />
+      <Route path="/academic/edit" element={<AcademicEditPage />} />
+      {/* Legacy route - keep for backward compatibility */}
       <Route path="/user" element={<UserInfoPage />} />
       <Route path="/program-list" element={<ProgramList />} />
       <Route path="/favorite-program" element={<FavoriteProgramList />} />

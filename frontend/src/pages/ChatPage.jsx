@@ -23,6 +23,27 @@ const ChatPage = () => {
   const [isChatReady, setIsChatReady] = useState(false);
   const chatContainerRef = useRef(null);
 
+  // Parse Follow-up questions
+  const extractFollowUpQuestions = (text) => {
+    const followUpPattern = /(?:Potential Follow-up Questions?|Follow-up Questions?|Additional Questions?):\s*([\s\S]*?)(?=\n\n|$)/i;
+    const match = text.match(followUpPattern);
+    
+    if (match) {
+      const questionsText = match[1];
+      const questions = questionsText
+        .split('\n')
+        .map(q => q.replace(/^\d+\.\s*/, '').trim())
+        .filter(q => q.length > 0 && !q.startsWith('Note:'));
+      
+      // Remove follow-up questions section from text
+      const cleanedText = text.replace(followUpPattern, '').trim();
+      
+      return { text: cleanedText, followUpQuestions: questions };
+    }
+    
+    return { text, followUpQuestions: [] };
+  };
+
 
   useEffect(() => {
     const init = async () => {
@@ -290,49 +311,82 @@ const ChatPage = () => {
         <main className="flex-1 bg-gray-100 p-6 overflow-hidden flex flex-col">
           <div className="bg-white flex flex-col rounded shadow flex-1 overflow-hidden">
             <div className="flex-1 overflow-y-auto p-4" ref={chatContainerRef}>
-              {chatHistory.map((item, idx) => (
-                <div
-                  key={idx}
-                  className={`mb-4 ${
-                    item.role === "user" ? "text-right" : "text-left"
-                  }`}
-                >
+              {chatHistory.map((item, idx) => {
+                const isAssistant = item.role === "assistant";
+                const { text, followUpQuestions } = isAssistant && !item.isRecallPrompt && !item.isStreaming
+                  ? extractFollowUpQuestions(String(item.text))
+                  : { text: item.text, followUpQuestions: [] };
+
+                return (
                   <div
-                    className={`inline-block px-3 py-2 rounded-lg whitespace-pre-wrap text-left ${
-                      item.role === "user"
-                        ? "bg-blue-100 text-blue-800"
-                        : "bg-gray-100 text-gray-700"
-                    } animate-fade`}
+                    key={idx}
+                    className={`mb-2 ${
+                      item.role === "user" ? "text-right" : "text-left"
+                    }`}
                   >
-                    {item.isRecallPrompt ? (
-                      <div>
-                        <p>{item.text}</p>
-                        <div className="mt-2 flex gap-2">
-                          <button
-                            onClick={handleRecall}
-                            className="bg-[#161B26] text-white px-3 py-1 rounded text-sm cursor-pointer"
-                          >
-                            Yes, continue
-                          </button>
-                          <button
-                            onClick={() => startNewConversation()}
-                            className="text-[#161B26] border border-[#161B26] px-3 py-1 rounded text-sm cursor-pointer"
-                          >
-                            No, start new
-                          </button>
+                    <div
+                      className={`inline-block px-3 py-2 rounded-lg whitespace-pre-wrap text-left max-w-[85%] ${
+                        item.role === "user"
+                          ? "bg-blue-100 text-blue-800"
+                          : "bg-gray-100 text-gray-700"
+                      } animate-fade`}
+                    >
+                      {item.isRecallPrompt ? (
+                        <div>
+                          <p>{item.text}</p>
+                          <div className="mt-2 flex gap-2">
+                            <button
+                              onClick={handleRecall}
+                              className="bg-[#161B26] text-white px-3 py-1 rounded text-sm cursor-pointer"
+                            >
+                              Yes, continue
+                            </button>
+                            <button
+                              onClick={() => startNewConversation()}
+                              className="text-[#161B26] border border-[#161B26] px-3 py-1 rounded text-sm cursor-pointer"
+                            >
+                              No, start new
+                            </button>
+                          </div>
                         </div>
+                      ) : item.role === "assistant" ? (
+                        <>
+                          <MarkdownRenderer content={String(text)} />
+                          {item.isStreaming && <span className="animate-dots ml-1" />}
+                          
+                          {/* Disclaimer */}
+                          {!item.isStreaming && idx > 0 && (
+                            <div className="mt-1 pt-1 border-t border-gray-300 text-xs text-gray-500 italic">
+                              ⚠️ This advice is generated based on uploaded data. Please verify the information.
+                            </div>
+                          )}
+                        </>
+                      ) : (
+                        item.text
+                      )}
+                    </div>
+
+                    {/* Follow-up 问题按钮 */}
+                    {isAssistant && followUpQuestions.length > 0 && !item.isStreaming && (
+                      <div className="mt-1 ml-3 flex flex-wrap gap-2">
+                        {followUpQuestions.map((question, qIdx) => (
+                          <button
+                            key={qIdx}
+                            onClick={() => {
+                              setMessage(question);
+                              setTimeout(() => handleSend(), 100);
+                            }}
+                            className="text-sm px-3 py-1.5 bg-white border border-gray-300 rounded-full text-gray-700 hover:bg-gray-50 hover:border-blue-400 hover:text-blue-600 transition-colors duration-200 shadow-sm"
+                            disabled={loading}
+                          >
+                            💭 {question}
+                          </button>
+                        ))}
                       </div>
-                    ) : item.role === "assistant" ? (
-                      <>
-                        <MarkdownRenderer content={String(item.text)} />
-                        {item.isStreaming && <span className="animate-dots ml-1" />}
-                      </>
-                    ) : (
-                      item.text
                     )}
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
 
             <div className="p-4 border-t border-gray-200 bg-white flex items-center gap-2">

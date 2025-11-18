@@ -1,6 +1,6 @@
 import os
 import dotenv
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
 from State import GraphState
 
@@ -8,11 +8,12 @@ dotenv.load_dotenv()
 
 
 # ############# LLM generate node #############
-# initial llm
-llm = ChatGoogleGenerativeAI(
-    model="gemini-2.0-flash-exp",
-    temperature=0,
-    google_api_key=os.environ.get("GOOGLE_API_KEY")
+# initial llm - Using Claude Sonnet 3.5 via OpenRouter
+llm = ChatOpenAI(
+    model="anthropic/claude-3.5-sonnet",
+    temperature=0.5,
+    api_key=os.environ.get("OPENROUTER_API_KEY"),
+    base_url="https://openrouter.ai/api/v1"
 )
 
 

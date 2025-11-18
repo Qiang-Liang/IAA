@@ -10,7 +10,11 @@ function ProtectedRoute({ element, requiredType }) {
     const checkPermission = async () => {
       try {
         const user = await getUserInfo();
-        if (!requiredType || user.userType === requiredType) {
+        
+        // Super admin (sadmin) can access all routes
+        if (user.userType === 'sadmin') {
+          setAuthState({ loading: false, isAllowed: true });
+        } else if (!requiredType || user.userType === requiredType) {
           setAuthState({ loading: false, isAllowed: true });
         } else {
           setAuthState({ loading: false, isAllowed: false });

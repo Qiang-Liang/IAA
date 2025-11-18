@@ -114,6 +114,50 @@ def verify_token(token):
         return None
 
 
+def check_admin_permission(user_id, subject_code=None):
+    """
+    Check if user has permission to access/modify resources for a specific college
+    
+    Args:
+        user_id: User ID to check
+        subject_code: College/Subject code (e.g., 'COMP', 'MATH'). None means check general admin access
+    
+    Returns:
+        tuple: (has_permission: bool, user_info: dict, error_msg: str)
+    """
+    user = user_collection.find_one({"user_id": user_id})
+    
+    if not user:
+        return False, None, "User not found"
+    
+    # Allow both sadmin (super admin) and cadmin (college admin)
+    user_type = user.get('userType')
+    if user_type not in ['sadmin', 'cadmin']:
+        return False, user, "User is not an admin"
+    
+    admin_role = user.get('admin_role')
+    user_college = user.get('college')
+    
+    # Super admin (sadmin) has access to everything
+    if user_type == 'sadmin' or admin_role == 'super_admin':
+        return True, user, None
+    
+    # College admin - check college restriction
+    if admin_role == 'college_admin':
+        # If no subject_code specified, college admin has limited general access
+        if subject_code is None:
+            return True, user, None
+        
+        # Check if the subject_code matches user's college
+        if user_college and user_college.upper() == subject_code.upper():
+            return True, user, None
+        else:
+            return False, user, f"Access denied: You can only manage {user_college} files"
+    
+    # Default: no admin_role set, treat as super_admin for backward compatibility
+    return True, user, None
+
+
 # API Homepage
 @app.route('/api', methods=['GET'])
 def api_homepage():
@@ -335,6 +379,11 @@ def get_current_user():
 
     # Remove sensitive fields
     user_info.pop('password', None)
+    
+    # Ensure admin_role and college are included for admin users
+    if not user_info.get('admin_role') and user_info.get('userType') == 'cadmin':
+        # Backward compatibility: treat old admins as super_admin
+        user_info['admin_role'] = 'super_admin'
 
     return jsonify(user_info), 200
 
@@ -533,16 +582,24 @@ def update_user_by_admin(user_id):
 @app.route('/users/login', methods=['POST'])
 def login():
     data = request.get_json(force =True)
-    user_id = str(data.get("user_id"))
-    input_password = data.get("password").encode()
-    #user_data["password"].encode()
-    if not user_id :
-        return jsonify({"status": "error", "msg": "User not found"}), 404
+    user_id_or_email = data.get("user_id") or data.get("email")
+    input_password = data.get("password")
+    
     if not input_password:
         return jsonify({"status": "error", "msg": "No password input"}), 404
     
-
-    user_info = user_collection.find_one({"user_id": user_id})
+    if not user_id_or_email:
+        return jsonify({"status": "error", "msg": "User ID or Email required"}), 400
+    
+    input_password = input_password.encode()
+    
+    # Auto-detect if input is email or user_id
+    if '@' in str(user_id_or_email):
+        # It's an email
+        user_info = user_collection.find_one({"email": user_id_or_email})
+    else:
+        # It's a user_id
+        user_info = user_collection.find_one({"user_id": str(user_id_or_email)})
 
     # Check if user exists first
     if user_info is None:
@@ -558,13 +615,13 @@ def login():
     try:
         password_valid = bcrypt.checkpw(input_password, saved_password)
     except (ValueError, Exception) as e:
-        print(f"Password verification error for user {user_id}: {e}")
+        print(f"Password verification error for user {user_info.get('user_id', 'unknown')}: {e}")
         print(f"Password data type: {type(user_info['password'])}")
         print(f"Password value (truncated): {str(user_info['password'])[:50]}...")
         password_valid = False
 
     if password_valid:
-        token = generate_token(user_id)
+        token = generate_token(user_info['user_id'])
         response = {
             "status": "Success",
             "token": token
@@ -1023,6 +1080,9 @@ def course_info_upload_log():
     
     # Get course_log and convert datetime to ISO string
     course_log = user_data.get("course_log", [])
+    # Handle None case
+    if course_log is None:
+        course_log = []
     
     # Convert datetime objects to ISO strings
     serializable_log = []
@@ -1077,9 +1137,23 @@ def course_info_upload():
     file = request.files['file']
 
     try:
+        # Get uploader info
+        user = user_collection.find_one({"user_id": user_id})
+        if not user:
+            return jsonify({"status": "error", "msg": "User not found"}), 404
+        uploader_name = user.get("accountName", "Unknown")
+        
+        # Generate timestamp for file renaming
+        current_time = datetime.now(pytz.timezone("Australia/Sydney"))
+        timestamp_str = current_time.strftime("%Y%m%d_%H%M%S")
+        
         data = json.load(file)
-        print(f"[Course Upload] File: {file.filename}")
-        print(f"[Course Upload] Data: {data.get('course_code')} - {data.get('course_name')}")
+        original_filename = file.filename
+        course_code = data.get('course_code', 'UNKNOWN')
+        
+        print(f"[Course Upload] Original File: {original_filename}")
+        print(f"[Course Upload] Data: {course_code} - {data.get('course_name')}")
+        print(f"[Course Upload] Uploader: {uploader_name} (ID: {user_id})")
 
         ################ update ##################################
         requireds = [
@@ -1112,11 +1186,18 @@ def course_info_upload():
         courses_collection.insert_one(data)
         print(f"[Course Upload] Successfully inserted {course_code}")
 
+        # New filename format: COURSE_{course_code}_{original_filename}_{timestamp}.json
+        original_name_without_ext = original_filename.rsplit('.', 1)[0] if '.' in original_filename else original_filename
+        renamed_filename = f"COURSE_{course_code}_{original_name_without_ext}_{timestamp_str}.json"
+        
         # Store datetime as ISO string in database
-        current_time = datetime.now(pytz.timezone("Australia/Sydney"))
         log = {
-            "file_name": file.filename,
-            "file type": "json",
+            "original_file_name": original_filename,
+            "renamed_file_name": renamed_filename,
+            "file_type": "json",
+            "course_code": course_code,
+            "uploaded_by": uploader_name,
+            "uploader_id": user_id,
             "time": current_time.isoformat(),  # Store as ISO string
             "status": "success"
         }
@@ -1171,6 +1252,9 @@ def program_info_upload_log():
     
     # Get program_log and convert datetime to ISO string
     program_log = user_data.get("program_log", [])
+    # Handle None case
+    if program_log is None:
+        program_log = []
     
     # Convert datetime objects to ISO strings
     serializable_log = []
@@ -1221,8 +1305,20 @@ def program_info_upload():
     file = request.files['file']
 
     try:
+        # Get uploader info
+        user = user_collection.find_one({"user_id": user_id})
+        if not user:
+            return jsonify({"status": "error", "msg": "User not found"}), 404
+        uploader_name = user.get("accountName", "Unknown")
+        
+        # Generate timestamp for file renaming
+        current_time = datetime.now(pytz.timezone("Australia/Sydney"))
+        timestamp_str = current_time.strftime("%Y%m%d_%H%M%S")
+        
         data = json.load(file)
-        print(f"[Program Upload] File: {file.filename}")
+        original_filename = file.filename
+        print(f"[Program Upload] Original File: {original_filename}")
+        print(f"[Program Upload] Uploader: {uploader_name} (ID: {user_id})")
         
         #################update######################################
         #new_collection = program_collection
@@ -1322,11 +1418,19 @@ def program_info_upload():
         #    "status": "Upload success"
         #    }
         #return jsonify(response),200
+        
+        # New filename format: PROGRAM_{program_code}_{original_filename}_{timestamp}.json
+        original_name_without_ext = original_filename.rsplit('.', 1)[0] if '.' in original_filename else original_filename
+        renamed_filename = f"PROGRAM_{program_code}_{original_name_without_ext}_{timestamp_str}.json"
+        
         # Store datetime as ISO string in database
-        current_time = datetime.now(pytz.timezone("Australia/Sydney"))
         log = {
-            "file_name": file.filename,
-            "file type": "json",
+            "original_file_name": original_filename,
+            "renamed_file_name": renamed_filename,
+            "file_type": "json",
+            "program_code": program_code,
+            "uploaded_by": uploader_name,
+            "uploader_id": user_id,
             "time": current_time.isoformat(),  # Store as ISO string
             "status": "success"
         }
@@ -1376,19 +1480,36 @@ def course_pdf_upload():
     if not subject_code:
         return jsonify({"status": "error", "msg": "Subject code is required"}), 400
 
+    # Check admin permission for this subject
+    has_permission, user, error_msg = check_admin_permission(user_id, subject_code)
+    if not has_permission:
+        return jsonify({"status": "error", "msg": error_msg}), 403
+
     try:
+        # Get uploader info
+        uploader_name = user.get("accountName", "Unknown")
+        
+        # Generate timestamp and new filename
+        current_time = datetime.now(pytz.timezone("Australia/Sydney"))
+        timestamp_str = current_time.strftime("%Y%m%d_%H%M%S")
+        original_filename = file.filename
+        original_name_without_ext = original_filename.rsplit('.', 1)[0]
+        
+        # New filename format: {subject_code}_{original_filename}_{timestamp}.pdf
+        pdf_filename = f"{subject_code}_{original_name_without_ext}_{timestamp_str}.pdf"
+        txt_filename = f"{subject_code}_{original_name_without_ext}_{timestamp_str}.txt"
+        
         # Define upload directory
         upload_dir = os.path.join(agent_path, 'data', subject_code)
         os.makedirs(upload_dir, exist_ok=True)
         
-        # Save PDF file
-        pdf_filename = file.filename
+        # Save PDF file with new name
         pdf_path = os.path.join(upload_dir, pdf_filename)
         file.save(pdf_path)
         print(f"[PDF Upload] Saved: {pdf_path}")
+        print(f"[PDF Upload] Uploader: {uploader_name} (ID: {user_id})")
         
         # Extract text from PDF and save as TXT
-        txt_filename = pdf_filename.replace('.pdf', '.txt')
         txt_path = os.path.join(upload_dir, txt_filename)
         
         extracted_text = ""
@@ -1398,20 +1519,24 @@ def course_pdf_upload():
                 extracted_text += "\n\n"
         
         with open(txt_path, 'w', encoding='utf-8') as f:
-            f.write(f"Source: {pdf_filename}\n")
+            f.write(f"Original Filename: {original_filename}\n")
+            f.write(f"Renamed As: {pdf_filename}\n")
             f.write(f"Subject: {subject_code}\n")
-            f.write(f"Upload Time: {datetime.now(pytz.timezone('Australia/Sydney')).isoformat()}\n")
+            f.write(f"Uploaded By: {uploader_name} (ID: {user_id})\n")
+            f.write(f"Upload Time: {current_time.isoformat()}\n")
             f.write("=" * 80 + "\n\n")
             f.write(extracted_text)
         
         print(f"[PDF Upload] Text extracted: {txt_path}")
         
-        # Log the upload
-        current_time = datetime.now(pytz.timezone("Australia/Sydney"))
+        # Log the upload with uploader info
         log = {
-            "file_name": pdf_filename,
+            "original_file_name": original_filename,
+            "renamed_file_name": pdf_filename,
             "file_type": "pdf",
             "subject_code": subject_code,
+            "uploaded_by": uploader_name,
+            "uploader_id": user_id,
             "time": current_time.isoformat(),
             "status": "success",
             "text_file": txt_filename
@@ -1428,9 +1553,12 @@ def course_pdf_upload():
         return jsonify({
             "status": "success",
             "message": f"PDF uploaded and processed successfully",
-            "pdf_file": pdf_filename,
+            "original_name": original_filename,
+            "renamed_name": pdf_filename,
             "text_file": txt_filename,
-            "subject_code": subject_code
+            "subject_code": subject_code,
+            "uploaded_by": uploader_name,
+            "upload_time": current_time.isoformat()
         }), 200
         
     except Exception as e:
@@ -1441,7 +1569,7 @@ def course_pdf_upload():
 # Get PDF upload log
 @app.route('/course_pdf_upload', methods=['GET'])
 def get_pdf_upload_log():
-    """Get PDF upload history for the logged-in user"""
+    """Get PDF upload history for the logged-in user (filtered by college for college admins)"""
     auth_header = request.headers.get('Authorization')
     if not auth_header or not auth_header.startswith("Bearer "):
         return jsonify({"status": "error", "msg": "Missing or invalid token"}), 401
@@ -1451,11 +1579,25 @@ def get_pdf_upload_log():
     if not user_id:
         return jsonify({"status": "error", "msg": "Invalid or expired token"}), 401
 
-    user = user_collection.find_one({"user_id": user_id})
-    if not user:
-        return jsonify({"status": "error", "msg": "User not found"}), 404
+    # Check permission (general check, no specific subject)
+    has_permission, user, error_msg = check_admin_permission(user_id, None)
+    if not has_permission:
+        return jsonify({"status": "error", "msg": error_msg}), 403
 
     pdf_log = user.get("pdf_upload_log", [])
+    
+    # Handle None case
+    if pdf_log is None:
+        pdf_log = []
+    
+    # Filter by college for college admins
+    admin_role = user.get('admin_role')
+    user_college = user.get('college')
+    
+    if admin_role == 'college_admin' and user_college:
+        # Filter to only show files for their college
+        pdf_log = [entry for entry in pdf_log if entry.get('subject_code', '').upper() == user_college.upper()]
+    # Super admin can see all files (no filtering needed)
     
     # Convert datetime to ISO string if needed
     serializable_log = []
@@ -1471,6 +1613,116 @@ def get_pdf_upload_log():
             "pdf_log": serializable_log
         }
     }), 200
+
+
+@app.route('/course_pdf_upload/<path:filename>', methods=['DELETE'])
+def delete_pdf_upload(filename):
+    """Delete a specific PDF upload and its associated text file"""
+    auth_header = request.headers.get('Authorization')
+    if not auth_header or not auth_header.startswith("Bearer "):
+        return jsonify({"status": "error", "msg": "Missing or invalid token"}), 401
+
+    token = auth_header.split(" ")[1]
+    user_id = verify_token(token)
+    if not user_id:
+        return jsonify({"status": "error", "msg": "Invalid or expired token"}), 401
+
+    try:
+        user = user_collection.find_one({"user_id": user_id})
+        if not user:
+            return jsonify({"status": "error", "msg": "User not found"}), 404
+
+        pdf_log = user.get("pdf_upload_log", [])
+        target_log = None
+        for log in pdf_log:
+            if log.get("file_name") == filename:
+                target_log = log
+                break
+
+        if not target_log:
+            return jsonify({"status": "error", "msg": "File not found in upload log"}), 404
+
+        subject_code = target_log.get("subject_code")
+        
+        # Check admin permission for this subject
+        has_permission, _, error_msg = check_admin_permission(user_id, subject_code)
+        if not has_permission:
+            return jsonify({"status": "error", "msg": error_msg}), 403
+        text_file = target_log.get("text_file")
+        
+        if subject_code:
+            pdf_path = os.path.join(agent_path, 'data', subject_code, filename)
+            if os.path.exists(pdf_path):
+                os.remove(pdf_path)
+                print(f"[PDF Delete] Removed: {pdf_path}")
+            
+            if text_file:
+                txt_path = os.path.join(agent_path, 'data', subject_code, text_file)
+                if os.path.exists(txt_path):
+                    os.remove(txt_path)
+                    print(f"[PDF Delete] Removed: {txt_path}")
+
+        user_collection.update_one(
+            {"user_id": user_id},
+            {
+                "$pull": {"pdf_upload_log": {"file_name": filename}},
+                "$currentDate": {"update_at": True}
+            }
+        )
+        
+        return jsonify({
+            "status": "success",
+            "message": f"PDF {filename} deleted successfully"
+        }), 200
+
+    except Exception as e:
+        print(f"[PDF Delete Error]: {e}")
+        return jsonify({"status": "error", "msg": str(e)}), 500
+
+
+@app.route('/course_info_upload/<path:filename>', methods=['DELETE'])
+def delete_course_info_upload(filename):
+    """Delete a course JSON upload from the log"""
+    auth_header = request.headers.get('Authorization')
+    if not auth_header or not auth_header.startswith("Bearer "):
+        return jsonify({"status": "error", "msg": "Missing or invalid token"}), 401
+
+    token = auth_header.split(" ")[1]
+    user_id = verify_token(token)
+    if not user_id:
+        return jsonify({"status": "error", "msg": "Invalid or expired token"}), 401
+
+    try:
+        user = user_collection.find_one({"user_id": user_id})
+        if not user:
+            return jsonify({"status": "error", "msg": "User not found"}), 404
+
+        course_log = user.get("course_log", {}).get("course_log", [])
+        target_log = None
+        for log in course_log:
+            if log.get("file_name") == filename:
+                target_log = log
+                break
+
+        if not target_log:
+            return jsonify({"status": "error", "msg": "File not found in upload log"}), 404
+
+        user_collection.update_one(
+            {"user_id": user_id},
+            {
+                "$pull": {"course_log.course_log": {"file_name": filename}},
+                "$currentDate": {"update_at": True}
+            }
+        )
+        
+        return jsonify({
+            "status": "success",
+            "message": f"Course upload record {filename} deleted successfully"
+        }), 200
+
+    except Exception as e:
+        print(f"[Course Delete Error]: {e}")
+        return jsonify({"status": "error", "msg": str(e)}), 500
 
 
 @app.route('/program_list', methods=['GET'])
@@ -1704,36 +1956,27 @@ def program_check():
 
     print(f"[Progress Check] User: {user_id}")
     
+    # Get courses (can be empty for new students)
     courses = user_info.get("courses")
     if not courses:
-        response = {
-            "status": "error", 
-            "msg": "No previous courses information"
-        }
-        return jsonify(response), 404
+        courses = []  # Initialize as empty list for new students
+        print(f"[Progress Check] New student with no enrolled courses yet")
         
     program = user_info.get("program")
-    if not program:
-        response = {
-            "status": "error", 
-            "msg": "No program information"
-        }
-        return jsonify(response), 404
-        
     enroll_year = user_info.get("enroll_year")
-    if not enroll_year:
-        response = {
-            "status": "error", 
-            "msg": "No enroll year information"
-        }
-        return jsonify(response), 404
     specialization = user_info.get("specialization")
-    if not specialization:
+    
+    # For new students without academic info, return empty structure with guidance message
+    if not program or not enroll_year or not specialization:
+        print(f"[Progress Check] New student without complete academic info: program={program}, year={enroll_year}, spec={specialization}")
         response = {
-            "status": "error", 
-            "msg": "No specialization information"
+            "total_uoc": 0,
+            "result": [],
+            "structure": [],
+            "msg": "Please set your academic information in Program List page first.",
+            "need_setup": True
         }
-        return jsonify(response), 404
+        return jsonify(response), 200
     
     print(f"[Progress Check] Program: {program}, Year: {enroll_year}, Spec: {specialization}")
     print(f"[Progress Check] Student Courses: {[c.get('code') for c in courses]}")
@@ -1741,10 +1984,10 @@ def program_check():
 
     total_uoc = 0
 
-    #courses_collection_name = f"program_{program}_2023_2025_courses"
+    courses_collection_name = "courses_2023_2025"
     structure_collection_name = f"program_{program}_2023_2025_structure"
 
-    user_courses_collection =  courses_collection#academic_db[courses_collection_name]
+    user_courses_collection = academic_db[courses_collection_name]
     user_program_collection = academic_db[structure_collection_name]
 
     enrolled_courses = []
@@ -1761,11 +2004,19 @@ def program_check():
         found_courses = list(user_courses_collection.find(course_query))
         print(f"[Progress Check] Found {len(found_courses)} course(s) for {input_course_code}")
         
-        for course in found_courses:
-            input_course["course_uoc"]= course.get("course_uoc","")
-            input_course["course_name"]= course.get("course_name","")
+        if found_courses:
+            # Found detailed course information
+            for course in found_courses:
+                input_course["course_uoc"]= course.get("course_uoc","")
+                input_course["course_name"]= course.get("course_name","")
+                enrolled_courses.append(input_course)
+                print(f"[Progress Check] Added to enrolled_courses with details: {input_course_code}")
+        else:
+            # No detailed information found, add course with default values
+            input_course["course_uoc"]= "6 UOC"  # Default credits
+            input_course["course_name"]= input_course_code  # Use course code as name
             enrolled_courses.append(input_course)
-            print(f"[Progress Check] Added to enrolled_courses: {input_course_code}")
+            print(f"[Progress Check] Added to enrolled_courses without details: {input_course_code}")
                 
         
     unique_courses = []
@@ -1780,6 +2031,12 @@ def program_check():
     enrolled_courses = unique_courses
     print(f"[Progress Check] Unique enrolled courses: {len(enrolled_courses)}")
     
+    # Get program name from program_list table as fallback
+    program_info = program_list_collection.find_one({"program_code": program})
+    default_program_name = program_info.get("program_name", "Unknown Program") if program_info else "Unknown Program"
+    default_specialization_name = specialization  # Use specialization code as name
+    print(f"[Progress Check] Fallback program info: {default_program_name}, {default_specialization_name}")
+    
     result = []
     
     for enrolled_course in enrolled_courses:
@@ -1788,22 +2045,33 @@ def program_check():
         query = {
             "program_code": program,
             "specialization_code": specialization.upper(),
-            "course_code": {"$regex": f"^{enrolled_course_code}$", "$options": "i"}, 
-            "implementation_year": enroll_year
+            "course_code": {"$regex": f"^{enrolled_course_code}$", "$options": "i"}
+            # Removed implementation_year filter - table name already specifies year range
         }
         
         print(f"[Progress Check] Matching {enrolled_course_code} in structure with query: {query}")
         structure_matches = list(user_program_collection.find(query))
         print(f"[Progress Check] Found {len(structure_matches)} structure match(es) for {enrolled_course_code}")
 
-        for program_result in structure_matches:
-            enrolled_course["program_uoc"] = program_result.get("program_uoc","")
-            enrolled_course["course_category"] = program_result.get("course_category","")
-            enrolled_course["program_name"] = program_result.get("program_name","")
-            enrolled_course["specialization_name"] = program_result.get("specialization_name","")
+        if structure_matches:
+            # Use data from structure table if available
+            for program_result in structure_matches:
+                enrolled_course["program_uoc"] = program_result.get("program_uoc","")
+                enrolled_course["course_category"] = program_result.get("course_category","")
+                enrolled_course["program_name"] = program_result.get("program_name","")
+                enrolled_course["specialization_name"] = program_result.get("specialization_name","")
 
+                result.append(enrolled_course.copy())
+                print(f"[Progress Check] Added to result: {enrolled_course_code} -> {enrolled_course.get('course_category')}")
+        else:
+            # Use fallback data if no structure table exists
+            enrolled_course["program_uoc"] = "96"  # Default UOC for postgraduate programs
+            enrolled_course["course_category"] = "Electives"  # Default category
+            enrolled_course["program_name"] = default_program_name
+            enrolled_course["specialization_name"] = default_specialization_name
+            
             result.append(enrolled_course.copy())
-            print(f"[Progress Check] Added to result: {enrolled_course_code} -> {enrolled_course.get('course_category')}")
+            print(f"[Progress Check] Added to result (fallback): {enrolled_course_code} -> Electives")
 
     
     passed_courses = []
@@ -1815,7 +2083,7 @@ def program_check():
         if code not in seen_codes:
             if result_course.get("status") == "Taken" and result_course.get("grade") == "Pass":
                 seen_codes.add(code)
-                uoc_str = course.get("course_uoc", "")
+                uoc_str = result_course.get("course_uoc", "")
                 match = re.search(r"\d+", uoc_str)
                 if match:
                     total_uoc += int(match.group())
@@ -1823,11 +2091,12 @@ def program_check():
             passed_courses.append(result_course)
 
 
-    print(f"[Progress Check] Querying aggregate with: program={program}, spec={specialization}, year={enroll_year}")
+    print(f"[Progress Check] Querying aggregate with: program={program}, spec={specialization}")
     
     structure = list(user_program_collection.aggregate([
         {"$match": {
-            "program_code": program, "specialization_code": specialization, "implementation_year": enroll_year
+            "program_code": program, "specialization_code": specialization
+            # Removed implementation_year filter - table name already specifies year range
         }
         },
         {"$group": {
@@ -1842,14 +2111,16 @@ def program_check():
         }
     ]))
 
-    print(f"[Progress Check] Result count: {len(result)}, Structure count: {len(structure)}")
+    print(f"[Progress Check] Passed courses count: {len(passed_courses)}, Structure count: {len(structure)}")
     print(f"[Progress Check] Total UOC: {total_uoc}")
+    print(f"[Progress Check] Structure categories: {[s.get('course_category') for s in structure]}")
     
     response = {
         "total_uoc": total_uoc,
-        "result": result,  # passed_courses 
+        "result": passed_courses,
         "structure": structure
     }
+    print(f"[Progress Check] Response keys: {list(response.keys())}, structure type: {type(structure)}")
     return jsonify(response), 200
 
 
@@ -2020,8 +2291,11 @@ def chat_ai_stream():
             print(f"Streaming Agent response completed (length: {len(buffer)})")
             
         except Exception as e:
+            import traceback
+            error_detail = traceback.format_exc()
             error_msg = f"\n[ERROR: {str(e)}]\n"
             print(f"Streaming Agent error: {e}")
+            print(f"Full traceback:\n{error_detail}")
             yield error_msg
             buffer = error_msg
             

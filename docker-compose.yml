@@ -20,22 +20,19 @@ services:
     ports:
       - "3900:3900"
     volumes:
-      # Mount the database file to persist data
-      - ./backend/app/unsw_academic.db:/app/backend/app/unsw_academic.db
-      # Mount the backend code to avoid rebuilding
+      # Mount the backend code to avoid rebuilding (includes database file)
       - ./backend/app:/app/backend/app
       # Mount FAISS index directory for persistence
       - ./faiss_idx:/app/faiss_idx
       # Mount the entire agent folder to apply code changes without rebuild
       - ./agent:/app/agent
-      # Mount frontend dist folder to use latest build
-      - ./frontend/dist:/app/frontend/dist
+      # Note: frontend/dist is NOT mounted - use the version built into the Docker image
     environment:
       - FLASK_ENV=production
       - PYTHONUNBUFFERED=1
       - FLASK_DEBUG=1
-      # Google Gemini API Key
-      - GOOGLE_API_KEY=AIzaSyDF5ol72_xukr0WTkWMTeCpxkiqGe26mVg
+      # OpenRouter API Key for Claude Sonnet 3.5
+      - OPENROUTER_API_KEY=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
       # Redis configuration for Docker network
       - REDIS_HOST=redis
       - REDIS_PORT=6379

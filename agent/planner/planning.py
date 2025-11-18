@@ -1,6 +1,6 @@
 import os
 import dotenv
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_openai import ChatOpenAI
 from tools.tool_box import get_tool_list
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from State import GraphState
@@ -21,11 +21,12 @@ When to use tools:
 
 Always use tools to retrieve accurate information rather than guessing."""
 
-# Base LLM without tools (will be bound per request)
-base_llm = ChatGoogleGenerativeAI(
-    model="gemini-2.0-flash-exp",
+# Base LLM without tools (will be bound per request) - Using Claude Sonnet 3.5 via OpenRouter
+base_llm = ChatOpenAI(
+    model="anthropic/claude-3.5-sonnet",
     temperature=0,
-    google_api_key=os.environ.get("GOOGLE_API_KEY")
+    api_key=os.environ.get("OPENROUTER_API_KEY"),
+    base_url="https://openrouter.ai/api/v1"
 )
 
 

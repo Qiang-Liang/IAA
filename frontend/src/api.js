@@ -259,6 +259,46 @@ export const getPDFUploadLog = async () => {
   return result.log_list?.pdf_log || [];
 };
 
+// delete PDF upload
+export const deletePDFUpload = async (filename) => {
+  const token = localStorage.getItem("token");
+
+  const res = await fetch(`${API_BASE}/course_pdf_upload/${encodeURIComponent(filename)}`, {
+    method: "DELETE",
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
+
+  const result = await res.json();
+
+  if (!res.ok) {
+    throw new Error(result.msg || "Failed to delete PDF");
+  }
+
+  return result;
+};
+
+// delete course JSON upload record
+export const deleteCourseUpload = async (filename) => {
+  const token = localStorage.getItem("token");
+
+  const res = await fetch(`${API_BASE}/course_info_upload/${encodeURIComponent(filename)}`, {
+    method: "DELETE",
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
+
+  const result = await res.json();
+
+  if (!res.ok) {
+    throw new Error(result.msg || "Failed to delete course upload record");
+  }
+
+  return result;
+};
+
 
 // get all program
 export const getProgramList = async () => {

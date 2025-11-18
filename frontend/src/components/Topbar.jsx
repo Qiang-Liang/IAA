@@ -9,7 +9,7 @@ import {
   MenuItem,
   Box,
 } from "@mui/material";
-import SettingsIcon from "@mui/icons-material/Settings";
+import PersonIcon from "@mui/icons-material/Person";
 import PowerSettingsNewIcon from "@mui/icons-material/PowerSettingsNew";
 import { getUserInfo } from "../api";
 
@@ -50,7 +50,7 @@ const Topbar = () => {
     localStorage.removeItem("token");
     navigate("/");
   };
-  const handleSettings = () => navigate("/user");
+  const handleProfile = () => navigate("/profile");
 
   const getTitle = (pathname) => {
     switch (pathname) {
@@ -62,8 +62,10 @@ const Topbar = () => {
         return "Favorite Program";
       case "/progress-check":
         return "Progress Check";
-      case "/user":
-        return "Account Settings";
+      case "/profile":
+        return "Profile";
+      case "/profile/edit":
+        return "Edit Profile";
       case "/sadmin/manage-user":
         return "Manage User";
       case "/cadmin/upload-program":
@@ -111,9 +113,9 @@ const Topbar = () => {
             transformOrigin={{ horizontal: "right", vertical: "top" }}
             anchorOrigin={{ horizontal: "right", vertical: "bottom" }}
           >
-            <MenuItem onClick={handleSettings} sx={{ color: "#717681", fontSize: "0.75rem" }}>
-              <SettingsIcon sx={{ fontSize: 16, mr: 1 }} />
-              Settings
+            <MenuItem onClick={handleProfile} sx={{ color: "#717681", fontSize: "0.75rem" }}>
+              <PersonIcon sx={{ fontSize: 16, mr: 1 }} />
+              Profile
             </MenuItem>
             <MenuItem onClick={handleLogout} sx={{ color: "#717681", fontSize: "0.75rem" }}>
               <PowerSettingsNewIcon sx={{ fontSize: 16, mr: 1 }} />

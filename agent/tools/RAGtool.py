@@ -24,7 +24,7 @@ def extract_course_codes(query: str):
     codes = re.findall(pattern, query)
     return list(set(code.upper() for code in codes))
 
-def advanced_recall(query, store, k=10, fetch_k=100, diversity_threshold=0.92):
+def advanced_recall(query, store, k=10, fetch_k=20, diversity_threshold=0.95):
     """
     Hybrid recall strategy - exact matching + vector retrieval
     
@@ -32,7 +32,7 @@ def advanced_recall(query, store, k=10, fetch_k=100, diversity_threshold=0.92):
         query: Query text
         store: FAISS vectorstore
         k: Final number of documents to return
-        fetch_k: Initial recall count
+        fetch_k: Initial recall count (reduced for speed)
         diversity_threshold: Diversity threshold (cosine similarity)
     
     Returns:
@@ -57,16 +57,12 @@ def advanced_recall(query, store, k=10, fetch_k=100, diversity_threshold=0.92):
         
         print(f"[Recall] Found {len(exact_matches)} exact matches in docstore")
     
+    # Use similarity search directly, faster
     try:
-        vector_docs = store.max_marginal_relevance_search(
-            query, 
-            k=fetch_k,
-            fetch_k=fetch_k * 2,
-            lambda_mult=0.5
-        )
-    except Exception as e:
-        print(f"[WARN] MMR failed, fallback to similarity search: {e}")
         vector_docs = [d for d, _ in store.similarity_search_with_score(query, k=fetch_k)]
+    except Exception as e:
+        print(f"[WARN] Similarity search failed: {e}")
+        vector_docs = []
     
     if exact_matches:
         exact_urls = {doc.metadata.get("url", "") for doc in exact_matches}
@@ -77,38 +73,30 @@ def advanced_recall(query, store, k=10, fetch_k=100, diversity_threshold=0.92):
     else:
         docs = vector_docs
     
+    # Simplified deduplication logic - based on URL and content hash only, no embedding calculation
     unique_docs = []
-    seen_hashes = set()
+    seen_urls = set()
     seen_doc_ids = set()
-    kept_embeddings = []
     
     for doc in docs:
+        # Deduplicate by URL
+        url = doc.metadata.get("url", "")
+        if url and url in seen_urls:
+            continue
+        
+        # Deduplicate by doc_id
         doc_id = doc.metadata.get("doc_id")
         if doc_id and doc_id in seen_doc_ids:
             continue
         
-        content_hash = _h(doc.page_content)
-        if content_hash in seen_hashes:
-            continue
-        
-        if kept_embeddings:
-            embedding = _norm(store.embedding_function.embed_query(doc.page_content))
-            max_similarity = max(embedding @ kept_emb for kept_emb in kept_embeddings)
-            
-            if max_similarity >= diversity_threshold:
-                continue
-            
-            kept_embeddings.append(embedding)
-        else:
-            embedding = _norm(store.embedding_function.embed_query(doc.page_content))
-            kept_embeddings.append(embedding)
-        
-        seen_hashes.add(content_hash)
+        # Add to results
+        if url:
+            seen_urls.add(url)
         if doc_id:
             seen_doc_ids.add(doc_id)
         unique_docs.append(doc)
         
-        if len(unique_docs) >= fetch_k:
+        if len(unique_docs) >= k:
             break
     
     return unique_docs
@@ -197,7 +185,7 @@ class SearchTool(BaseTool):
         2. Advanced rerank (semantic reranking)
         """
         final_k = k if k is not None else 5
-        fetch_k = min(final_k * 20, 100)
+        fetch_k = min(final_k * 4, 20)  # Reduced from 60 to 20 for better speed
         
         print(f"[Recall] Fetching up to {fetch_k} candidates...")
         recalled_docs = advanced_recall(
@@ -205,11 +193,13 @@ class SearchTool(BaseTool):
             self._vstore, 
             k=fetch_k,
             fetch_k=fetch_k,
-            diversity_threshold=0.92
+            diversity_threshold=0.95  # Higher threshold to reduce redundant calculations
         )
         print(f"[Recall] Got {len(recalled_docs)} unique documents")
         
-        reranked_docs = advanced_rerank(q, recalled_docs, top_k=final_k)
+        # Skip reranking for better speed
+        reranked_docs = recalled_docs[:final_k]
+        print(f"[Recall] Using top {len(reranked_docs)} docs (reranking disabled for speed)")
         
         results = []
         for doc in reranked_docs:

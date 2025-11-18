@@ -78,18 +78,15 @@ def main():
     
     print("\nLoading embedding model...")
     embedding_model = HuggingFaceEmbeddings(
-        model_name="sentence-transformers/all-mpnet-base-v2",
+        model_name="sentence-transformers/all-MiniLM-L6-v2",
         model_kwargs=model_kwargs,
         encode_kwargs=encode_kwargs
     )
-    print("Embedding model loaded!")
+    print("Embedding model loaded (all-MiniLM-L6-v2, 384-dim)!")
     
     # Check if index exists
     if (faiss_dir / "index.faiss").exists():
-        response = input(f"\nFAISS index already exists. Overwrite? (y/N): ")
-        if response.lower() != 'y':
-            print("Aborted.")
-            return
+        print(f"\nFAISS index already exists. Auto-overwriting...")
         import shutil
         shutil.rmtree(faiss_dir)
     
