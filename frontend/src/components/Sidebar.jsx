@@ -92,17 +92,6 @@ const Sidebar = ({ role }) => {
               </li>
               <li>
                 <NavLink
-                  to="/cadmin/upload-program"
-                  className={({ isActive }) =>
-                    `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
-                  }
-                >
-                  <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Program</span>
-                </NavLink>
-              </li>
-              <li>
-                <NavLink
                   to="/cadmin/upload-course"
                   className={({ isActive }) =>
                     `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
@@ -115,20 +104,9 @@ const Sidebar = ({ role }) => {
             </>
           )}
 
-          {/* Course Admin only: Upload Program & Upload Course */}
+          {/* Course Admin only: Upload Course */}
           {role === "cadmin" && (
             <>
-              <li>
-                <NavLink
-                  to="/cadmin/upload-program"
-                  className={({ isActive }) =>
-                    `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
-                  }
-                >
-                  <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Program</span>
-                </NavLink>
-              </li>
               <li>
                 <NavLink
                   to="/cadmin/upload-course"

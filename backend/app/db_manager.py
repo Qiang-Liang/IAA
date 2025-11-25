@@ -379,10 +379,20 @@ class DatabaseManager:
                 print(f"[DEBUG] No fields to update")
                 return UpdateResult(matched_count=0, modified_count=0)
             
-            # Build WHERE clause (only use user_id for nested queries)
-            where_clause = 'user_id = ?'
-            where_values = [user_id]
+            # Build WHERE clause - support multiple query fields
+            where_parts = []
+            where_values = []
             
+            for key, value in query.items():
+                if '.' not in key:  # Skip nested field queries for now
+                    where_parts.append(f"{key} = ?")
+                    where_values.append(value)
+            
+            if not where_parts:
+                print(f"[DEBUG] No valid WHERE conditions")
+                return UpdateResult(matched_count=0, modified_count=0)
+            
+            where_clause = ' AND '.join(where_parts)
             set_clause = ', '.join(set_parts)
             
             # Execute update
@@ -393,13 +403,25 @@ class DatabaseManager:
             rowcount = cursor.rowcount
             print(f"[DEBUG] SQL executed, rows affected: {rowcount}")
 
-            if rowcount > 0 and user_id and REDIS_AVAILABLE:
-                try:
-                    user_profile_mem = UserProfileMemory(user_id=user_id)
-                    user_profile_mem.mark_updated()
-                    print(f"[DEBUG] Marked profile as stale for user {user_id}")
-                except Exception as e:
-                    print(f"[DEBUG] Failed to invalidate Redis cache: {e}")
+            # Get user_id for Redis cache invalidation if not in original query
+            if rowcount > 0 and REDIS_AVAILABLE:
+                if not user_id:
+                    # Try to get user_id from the query result
+                    for key, value in query.items():
+                        if key == 'email':
+                            cursor.execute('SELECT user_id FROM users WHERE email = ?', (value,))
+                            row = cursor.fetchone()
+                            if row:
+                                user_id = row['user_id']
+                            break
+                
+                if user_id:
+                    try:
+                        user_profile_mem = UserProfileMemory(user_id=user_id)
+                        user_profile_mem.mark_updated()
+                        print(f"[DEBUG] Marked profile as stale for user {user_id}")
+                    except Exception as e:
+                        print(f"[DEBUG] Failed to invalidate Redis cache: {e}")
 
             return UpdateResult(matched_count=rowcount, modified_count=rowcount)
     

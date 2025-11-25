@@ -11,7 +11,6 @@ import ProgramList from './pages/ProgramList';
 import FavoriteProgramList from './pages/FavoriteProgramList';
 import ProgressCheckPage from './pages/ProgressCheckPage';
 import ManageUserPage from './pages/ManageUserPage';
-import UploadProgramPage from './pages/UploadProgramPage';
 import UploadCoursePage from './pages/UploadCoursePage';
 import UploadCoursePDFPage from './pages/UploadCoursePDFPage';
 import UploadCenterPage from './pages/UploadCenterPage';
@@ -42,10 +41,6 @@ const App = () => {
         element={<ProtectedRoute element={<UploadCenterPage />} requiredType="cadmin" />}
       />
       {/* Legacy routes - keep for backward compatibility */}
-      <Route
-        path="/cadmin/upload-program"
-        element={<ProtectedRoute element={<UploadProgramPage />} requiredType="cadmin" />}
-      />
       <Route
         path="/cadmin/upload-course"
         element={<ProtectedRoute element={<UploadCoursePage />} requiredType="cadmin" />}

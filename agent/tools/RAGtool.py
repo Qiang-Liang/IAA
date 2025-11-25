@@ -12,6 +12,14 @@ from collections import defaultdict
 
 dotenv.load_dotenv()
 
+# Import user uploads index manager
+try:
+    from user_uploads_index import get_user_index_manager
+    USER_INDEX_AVAILABLE = True
+except:
+    USER_INDEX_AVAILABLE = False
+    print("[RAGtool] User uploads index not available")
+
 def _h(s):
     return hashlib.sha1(s.strip().lower().encode("utf-8")).hexdigest()
 
@@ -24,15 +32,15 @@ def extract_course_codes(query: str):
     codes = re.findall(pattern, query)
     return list(set(code.upper() for code in codes))
 
-def advanced_recall(query, store, k=10, fetch_k=20, diversity_threshold=0.95):
+def advanced_recall(query, store, k=5, fetch_k=12, diversity_threshold=0.95):
     """
-    Hybrid recall strategy - exact matching + vector retrieval
+    Hybrid recall strategy - exact matching + vector retrieval from both base and user indexes
     
     Args:
         query: Query text
-        store: FAISS vectorstore
-        k: Final number of documents to return
-        fetch_k: Initial recall count (reduced for speed)
+        store: FAISS vectorstore (base index)
+        k: Final number of documents to return (reduced to 5 for speed)
+        fetch_k: Initial recall count (reduced to 12 for speed)
         diversity_threshold: Diversity threshold (cosine similarity)
     
     Returns:
@@ -57,12 +65,31 @@ def advanced_recall(query, store, k=10, fetch_k=20, diversity_threshold=0.95):
         
         print(f"[Recall] Found {len(exact_matches)} exact matches in docstore")
     
-    # Use similarity search directly, faster
+    # Search base index
+    print(f"[Recall] Searching base index...")
     try:
-        vector_docs = [d for d, _ in store.similarity_search_with_score(query, k=fetch_k)]
+        base_vector_docs = [d for d, _ in store.similarity_search_with_score(query, k=fetch_k)]
+        print(f"[Recall] Base index returned {len(base_vector_docs)} documents")
     except Exception as e:
-        print(f"[WARN] Similarity search failed: {e}")
-        vector_docs = []
+        print(f"[WARN] Base index search failed: {e}")
+        base_vector_docs = []
+    
+    # Search user uploads index (reduced for speed)
+    user_vector_docs = []
+    if USER_INDEX_AVAILABLE:
+        try:
+            print(f"[Recall] Searching user uploads index...")
+            user_index_manager = get_user_index_manager()
+            user_store = user_index_manager.get_vectorstore()
+            user_vector_docs = user_store.similarity_search(query, k=max(3, fetch_k // 4))  # Get even fewer from user index
+            print(f"[Recall] User index returned {len(user_vector_docs)} documents")
+        except Exception as e:
+            print(f"[WARN] User index search failed: {e}")
+            user_vector_docs = []
+    
+    # Combine all vector results
+    vector_docs = base_vector_docs + user_vector_docs
+    print(f"[Recall] Combined vector search: {len(base_vector_docs)} base + {len(user_vector_docs)} user = {len(vector_docs)} total")
     
     if exact_matches:
         exact_urls = {doc.metadata.get("url", "") for doc in exact_matches}
@@ -184,8 +211,8 @@ class SearchTool(BaseTool):
         1. Advanced recall (diversity-aware)
         2. Advanced rerank (semantic reranking)
         """
-        final_k = k if k is not None else 5
-        fetch_k = min(final_k * 4, 20)  # Reduced from 60 to 20 for better speed
+        final_k = k if k is not None else 4  # Reduced from 5 to 4 for speed
+        fetch_k = min(final_k * 3, 12)  # Reduced from 20 to 12 for better speed
         
         print(f"[Recall] Fetching up to {fetch_k} candidates...")
         recalled_docs = advanced_recall(

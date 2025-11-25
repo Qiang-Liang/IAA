@@ -9,7 +9,6 @@ import { getUserInfo } from "../api";
 
 // Import existing upload components
 import UploadCourseContent from "./UploadCoursePage";
-import UploadProgramContent from "./UploadProgramPage";
 import UploadCoursePDFContent from "./UploadCoursePDFPage";
 
 const UploadCenterPage = () => {

@@ -244,7 +244,8 @@ const UploadCoursePage = () => {
         await deletePDFUpload(fileName);
       }
 
-      setUploadRecords((prev) => prev.filter(record => record.fileName !== fileName));
+      // Filter by renamedFileName since that's what we're passing now
+      setUploadRecords((prev) => prev.filter(record => record.renamedFileName !== fileName));
       setSuccessMessage(`File "${fileName}" deleted successfully`);
       setTimeout(() => setSuccessMessage(null), 2000);
     } catch (err) {
@@ -501,7 +502,7 @@ const UploadCoursePage = () => {
                           <Tooltip title="Delete file">
                             <IconButton
                               size="small"
-                              onClick={() => handleDeleteFile(record.originalFileName)}
+                              onClick={() => handleDeleteFile(record.renamedFileName)}
                               sx={{ color: '#ef4444' }}
                             >
                               <DeleteIcon fontSize="small" />

@@ -291,3 +291,4 @@ const AcademicEditPage = () => {
 
 export default AcademicEditPage;
 
+

@@ -2,107 +2,113 @@ import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Sidebar from "../components/Sidebar";
 import Topbar from "../components/Topbar";
-import SchoolIcon from "@mui/icons-material/School";
-import MenuBookIcon from "@mui/icons-material/MenuBook";
-import CalendarMonthIcon from "@mui/icons-material/CalendarMonth";
-import WorkspacePremiumIcon from "@mui/icons-material/WorkspacePremium";
-import EditIcon from "@mui/icons-material/Edit";
-import SaveIcon from "@mui/icons-material/Save";
-import CancelIcon from "@mui/icons-material/Cancel";
-import { getUserInfo, updateUserInfo } from "../api";
+import EnrolledProgramCard from "../components/EnrolledProgramCard";
+import SearchIcon from "@mui/icons-material/Search";
+import { getUserInfo, getProgramList, searchProgram, bookmarkProgram } from "../api";
 
 const ProgramList = () => {
   const navigate = useNavigate();
+  const [userType, setUserType] = useState(null);
+  const [programs, setPrograms] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [searchText, setSearchText] = useState("");
 
-  // User academic information
-  const [userAcademicInfo, setUserAcademicInfo] = useState({
-    enroll_year: "",
-    degree: "",
-    program: "",
-    specialization: "",
-    previous_degree: "",
-    previous_program: "",
-    previous_year: ""
-  });
-  const [isEditingAcademic, setIsEditingAcademic] = useState(false);
-  const [editedAcademicInfo, setEditedAcademicInfo] = useState({});
-  const [isSavingAcademic, setIsSavingAcademic] = useState(false);
+  const [currentPage, setCurrentPage] = useState(1);
+  const programsPerPage = 9;
+
+  const [favorites, setFavorites] = useState(new Set());
 
   useEffect(() => {
-    const fetchUserInfo = async () => {
+    const fetchUserAndPrograms = async () => {
       try {
         const user = await getUserInfo();
-        
-        // Load user academic information
-        setUserAcademicInfo({
-          enroll_year: user.enroll_year || "",
-          degree: user.degree || "",
-          program: user.program || "",
-          specialization: user.specialization || "",
-          previous_degree: user.previous_degree || "",
-          previous_program: user.previous_program || "",
-          previous_year: user.previous_year || ""
-        });
+        const type = user.userType?.toLowerCase() || "enrolled";
+        setUserType(type);
+
+        // Fix the data structure parsing of the favorite list
+        const favSet = new Set(
+          (user.favorite_program || [])
+            .map(p => p?.["Program Code"]?.replace(",", "").trim().toLowerCase())
+            .filter(Boolean)
+        );
+        setFavorites(favSet);
+
+        const programData = await getProgramList();
+        setPrograms(programData || []);
       } catch (err) {
-        console.error("Auth failed:", err);
+        console.error("Auth failed or failed to load programs:", err);
         navigate("/login");
       } finally {
         setLoading(false);
       }
     };
 
-    fetchUserInfo();
+    fetchUserAndPrograms();
   }, [navigate]);
 
-  // Handle academic information edit
-  const handleEditAcademic = () => {
-    setEditedAcademicInfo({ ...userAcademicInfo });
-    setIsEditingAcademic(true);
-  };
+  const handleToggleFavorite = async (programCodeRaw) => {
+    const programCode = (programCodeRaw || "").replace(",", "").trim().toLowerCase();
+    const isAlreadyFav = favorites.has(programCode);
 
-  const handleCancelEditAcademic = () => {
-    setIsEditingAcademic(false);
-    setEditedAcademicInfo({});
-  };
+    // Switch the status immediately on the frontend
+    setFavorites((prev) => {
+      const newSet = new Set(prev);
+      isAlreadyFav ? newSet.delete(programCode) : newSet.add(programCode);
+      return newSet;
+    });
 
-  const handleSaveAcademic = async () => {
-    setIsSavingAcademic(true);
     try {
-      await updateUserInfo({
-        enroll_year: editedAcademicInfo.enroll_year,
-        degree: editedAcademicInfo.degree,
-        program: editedAcademicInfo.program,
-        specialization: editedAcademicInfo.specialization,
-        previous_degree: editedAcademicInfo.previous_degree,
-        previous_program: editedAcademicInfo.previous_program,
-        previous_year: editedAcademicInfo.previous_year
-      });
-      setUserAcademicInfo({ ...editedAcademicInfo });
-      setIsEditingAcademic(false);
-      alert("Academic information updated successfully! AI will provide advice based on your new information.");
+      await bookmarkProgram(programCodeRaw, isAlreadyFav ? "unbookmark" : "bookmark");
     } catch (err) {
-      console.error("Failed to update academic info:", err);
-      alert("Update failed: " + (err.message || "Unknown error"));
-    } finally {
-      setIsSavingAcademic(false);
+      console.error("Bookmark failed:", err.message);
+      alert("Failed to update bookmark");
+
+      // Rollback after failure
+      setFavorites((prev) => {
+        const newSet = new Set(prev);
+        isAlreadyFav ? newSet.add(programCode) : newSet.delete(programCode);
+        return newSet;
+      });
     }
   };
 
-  const handleAcademicFieldChange = (field, value) => {
-    setEditedAcademicInfo(prev => ({
-      ...prev,
-      [field]: value
-    }));
+  const handleSearch = async () => {
+    if (!searchText.trim()) return;
+
+    try {
+      const result = await searchProgram(searchText.trim());
+      setPrograms(result);
+      setCurrentPage(1);
+    } catch (err) {
+      alert("Program not found or search failed");
+      console.error("Search error:", err.message);
+    }
   };
 
-  if (loading) {
+  const handleReset = async () => {
+    try {
+      const programData = await getProgramList();
+      setPrograms(programData || []);
+      setSearchText("");
+      setCurrentPage(1);
+    } catch (err) {
+      console.error("Failed to reset program list:", err);
+      alert("Reset failed.");
+    }
+  };
+
+  const totalPages = Math.ceil(programs.length / programsPerPage);
+  const indexOfLast = currentPage * programsPerPage;
+  const indexOfFirst = indexOfLast - programsPerPage;
+  const currentPrograms = programs.slice(indexOfFirst, indexOfLast);
+
+  if (userType === null || loading) {
     return (
       <div className="flex h-screen bg-white">
         <Sidebar role="loading" />
         <div className="flex flex-col flex-1">
           <Topbar />
-          <main className="p-6">Loading...</main>
+          <main className="p-6">Loading programs...</main>
         </div>
       </div>
     );
@@ -110,216 +116,123 @@ const ProgramList = () => {
 
   return (
     <div className="flex h-screen">
-      <Sidebar role="enrolled" />
+      <Sidebar role={userType} />
       <div className="flex flex-col flex-1">
         <Topbar />
 
         <main className="flex-1 bg-gray-100 px-10 py-6 overflow-y-auto">
-          {/* User Academic Information Card */}
-          <div className="bg-gradient-to-br from-yellow-50 to-white shadow-md rounded-xl p-6 mb-6 border border-yellow-200">
-            <div className="flex items-center justify-between mb-4">
-              <h2 className="text-xl font-bold text-gray-800">My Academic Information</h2>
-              {!isEditingAcademic ? (
-                <button
-                  onClick={handleEditAcademic}
-                  className="flex items-center gap-2 px-4 py-2 bg-yellow-300 hover:bg-yellow-400 text-white rounded-lg transition"
-                >
-                  <EditIcon fontSize="small" />
-                  Edit
-                </button>
-              ) : (
-                <div className="flex gap-2">
+          {/* Search bar */}
+          <div className="flex items-center gap-4 mb-4">
+            <div className="flex items-center border border-gray-300 rounded px-3 py-2 w-64 bg-white shadow-sm">
+              <SearchIcon className="text-gray-400 mr-2" fontSize="small" />
+              <input
+                type="text"
+                placeholder="Search"
+                className="w-full outline-none text-sm"
+                value={searchText}
+                onChange={(e) => setSearchText(e.target.value)}
+                onKeyDown={async (e) => {
+                  if (e.key === "Enter") await handleSearch();
+                }}
+              />
+            </div>
+            <button
+              className="bg-yellow-300 hover:bg-yellow-400 text-white font-semibold px-5 py-2 rounded cursor-pointer"
+              onClick={handleSearch}
+            >
+              Search
+            </button>
+            <button
+              className="bg-white hover:bg-gray-300 text-yellow-300 font-semibold px-5 py-2 rounded cursor-pointer"
+              onClick={handleReset}
+            >
+              Reset
+            </button>
+          </div>
+
+          {/* Total number of programs */}
+          <div className="text-lg font-semibold mb-4">
+            Total {programs.length} Programs
+          </div>
+
+          {/* Program cards */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            {currentPrograms.map((program, idx) => {
+              const programCode = (program["Program Code"] || "").replace(",", "").trim().toLowerCase();
+              return (
+                <EnrolledProgramCard
+                  key={idx}
+                  degree={program["Study Level"]}
+                  programName={program["Program Name"]}
+                  schoolName={programCode}
+                  facultyName={program["Faculty"]}
+                  programLink={program["Program Link"]}
+                  userType={userType}
+                  isFavorited={favorites.has(programCode)}
+                  onToggleFavorite={() => handleToggleFavorite(programCode)}
+                />
+              );
+            })}
+          </div>
+
+          {/* Pagination */}
+          <div className="flex justify-center mt-8 flex-wrap gap-2 items-center">
+            <button
+              onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
+              disabled={currentPage === 1}
+              className="px-3 py-1 border rounded bg-white hover:bg-gray-100 disabled:opacity-50"
+            >
+              Prev
+            </button>
+
+            {Array.from({ length: totalPages }, (_, i) => i + 1)
+              .filter((page) => page === 1 || page === totalPages || Math.abs(page - currentPage) <= 1)
+              .reduce((acc, page, idx, arr) => {
+                if (idx > 0 && page - arr[idx - 1] > 1) acc.push("ellipsis");
+                acc.push(page);
+                return acc;
+              }, [])
+              .map((item, idx) =>
+                item === "ellipsis" ? (
+                  <span key={`ellipsis-${idx}`} className="px-2 py-1 text-gray-400">...</span>
+                ) : (
                   <button
-                    onClick={handleSaveAcademic}
-                    disabled={isSavingAcademic}
-                    className="flex items-center gap-2 px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg transition disabled:opacity-50"
+                    key={item}
+                    onClick={() => setCurrentPage(item)}
+                    className={`px-3 py-1 border rounded ${
+                      item === currentPage ? "bg-black text-white" : "bg-white hover:bg-gray-100"
+                    }`}
                   >
-                    <SaveIcon fontSize="small" />
-                    {isSavingAcademic ? "Saving..." : "Save"}
+                    {item}
                   </button>
-                  <button
-                    onClick={handleCancelEditAcademic}
-                    disabled={isSavingAcademic}
-                    className="flex items-center gap-2 px-4 py-2 bg-gray-500 hover:bg-gray-600 text-white rounded-lg transition disabled:opacity-50"
-                  >
-                    <CancelIcon fontSize="small" />
-                    Cancel
-                  </button>
-                </div>
+                )
               )}
-            </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-              {/* Enroll Year */}
-              <div className="flex flex-col gap-2">
-                <div className="flex items-center gap-2 text-gray-700 font-medium">
-                  <CalendarMonthIcon fontSize="small" />
-                  Enroll Year
-                </div>
-                {isEditingAcademic ? (
-                  <input
-                    type="text"
-                    value={editedAcademicInfo.enroll_year || ""}
-                    onChange={(e) => handleAcademicFieldChange("enroll_year", e.target.value)}
-                    placeholder="e.g., 2023"
-                    className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
-                  />
-                ) : (
-                  <div className="px-3 py-2 bg-white rounded-lg border border-gray-200">
-                    {userAcademicInfo.enroll_year || <span className="text-gray-400">Not Set</span>}
-                  </div>
-                )}
-              </div>
+            <button
+              onClick={() => setCurrentPage((prev) => Math.min(prev + 1, totalPages))}
+              disabled={currentPage === totalPages}
+              className="px-3 py-1 border rounded bg-white hover:bg-gray-100 disabled:opacity-50"
+            >
+              Next
+            </button>
 
-              {/* Degree */}
-              <div className="flex flex-col gap-2">
-                <div className="flex items-center gap-2 text-gray-700 font-medium">
-                  <SchoolIcon fontSize="small" />
-                  Degree
-                </div>
-                {isEditingAcademic ? (
-                  <select
-                    value={editedAcademicInfo.degree || ""}
-                    onChange={(e) => handleAcademicFieldChange("degree", e.target.value)}
-                    className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
-                  >
-                    <option value="">Select Degree</option>
-                    <option value="Bachelor">Bachelor</option>
-                    <option value="Master">Master</option>
-                    <option value="PhD">PhD</option>
-                  </select>
-                ) : (
-                  <div className="px-3 py-2 bg-white rounded-lg border border-gray-200">
-                    {userAcademicInfo.degree || <span className="text-gray-400">Not Set</span>}
-                  </div>
-                )}
-              </div>
-
-              {/* Program */}
-              <div className="flex flex-col gap-2">
-                <div className="flex items-center gap-2 text-gray-700 font-medium">
-                  <MenuBookIcon fontSize="small" />
-                  Program Code
-                </div>
-                {isEditingAcademic ? (
-                  <input
-                    type="text"
-                    value={editedAcademicInfo.program || ""}
-                    onChange={(e) => handleAcademicFieldChange("program", e.target.value)}
-                    placeholder="e.g., 8543"
-                    className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
-                  />
-                ) : (
-                  <div className="px-3 py-2 bg-white rounded-lg border border-gray-200">
-                    {userAcademicInfo.program || <span className="text-gray-400">Not Set</span>}
-                  </div>
-                )}
-              </div>
-
-              {/* Specialization */}
-              <div className="flex flex-col gap-2">
-                <div className="flex items-center gap-2 text-gray-700 font-medium">
-                  <WorkspacePremiumIcon fontSize="small" />
-                  Specialization
-                </div>
-                {isEditingAcademic ? (
-                  <input
-                    type="text"
-                    value={editedAcademicInfo.specialization || ""}
-                    onChange={(e) => handleAcademicFieldChange("specialization", e.target.value)}
-                    placeholder="e.g., COMPA1"
-                    className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
-                  />
-                ) : (
-                  <div className="px-3 py-2 bg-white rounded-lg border border-gray-200">
-                    {userAcademicInfo.specialization || <span className="text-gray-400">Not Set</span>}
-                  </div>
-                )}
-              </div>
-            </div>
-
-            {/* Previous Education Section */}
-            {(isEditingAcademic || userAcademicInfo.previous_degree || userAcademicInfo.previous_program) && (
-              <>
-                <div className="mt-6 mb-3 border-t pt-4">
-                  <h3 className="text-lg font-semibold text-gray-700 mb-4">Previous Education (Optional)</h3>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    {/* Previous Degree */}
-                    <div className="flex flex-col gap-2">
-                      <div className="flex items-center gap-2 text-gray-700 font-medium">
-                        <SchoolIcon fontSize="small" />
-                        Previous Degree
-                      </div>
-                      {isEditingAcademic ? (
-                        <select
-                          value={editedAcademicInfo.previous_degree || ""}
-                          onChange={(e) => handleAcademicFieldChange("previous_degree", e.target.value)}
-                          className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
-                        >
-                          <option value="">Select Previous Degree</option>
-                          <option value="Bachelor">Bachelor</option>
-                          <option value="Master">Master</option>
-                        </select>
-                      ) : (
-                        <div className="px-3 py-2 bg-white rounded-lg border border-gray-200">
-                          {userAcademicInfo.previous_degree || <span className="text-gray-400">Not Set</span>}
-                        </div>
-                      )}
-                    </div>
-
-                    {/* Previous Program */}
-                    <div className="flex flex-col gap-2">
-                      <div className="flex items-center gap-2 text-gray-700 font-medium">
-                        <MenuBookIcon fontSize="small" />
-                        Previous Program
-                      </div>
-                      {isEditingAcademic ? (
-                        <input
-                          type="text"
-                          value={editedAcademicInfo.previous_program || ""}
-                          onChange={(e) => handleAcademicFieldChange("previous_program", e.target.value)}
-                          placeholder="e.g., 3778"
-                          className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
-                        />
-                      ) : (
-                        <div className="px-3 py-2 bg-white rounded-lg border border-gray-200">
-                          {userAcademicInfo.previous_program || <span className="text-gray-400">Not Set</span>}
-                        </div>
-                      )}
-                    </div>
-
-                    {/* Previous Year */}
-                    <div className="flex flex-col gap-2">
-                      <div className="flex items-center gap-2 text-gray-700 font-medium">
-                        <CalendarMonthIcon fontSize="small" />
-                        Graduation Year
-                      </div>
-                      {isEditingAcademic ? (
-                        <input
-                          type="text"
-                          value={editedAcademicInfo.previous_year || ""}
-                          onChange={(e) => handleAcademicFieldChange("previous_year", e.target.value)}
-                          placeholder="e.g., 2020"
-                          className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
-                        />
-                      ) : (
-                        <div className="px-3 py-2 bg-white rounded-lg border border-gray-200">
-                          {userAcademicInfo.previous_year || <span className="text-gray-400">Not Set</span>}
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </>
-            )}
-
-            {!isEditingAcademic && (!userAcademicInfo.degree || !userAcademicInfo.program) && (
-              <div className="mt-4 p-3 bg-yellow-100 border border-yellow-300 rounded-lg">
-                <p className="text-sm text-yellow-800">
-                  💡 <strong>Tip:</strong> Please set your academic information to help AI provide more accurate advice based on your situation.
-                </p>
-              </div>
-            )}
+            <span className="ml-4 text-sm text-gray-500">Go to</span>
+            <input
+              type="number"
+              min="1"
+              max={totalPages}
+              placeholder="Page"
+              className="w-19 px-3 py-1 border rounded text-sm h-8.5"
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  const page = parseInt(e.target.value);
+                  if (!isNaN(page) && page >= 1 && page <= totalPages) {
+                    setCurrentPage(page);
+                    e.target.value = "";
+                  }
+                }
+              }}
+            />
           </div>
         </main>
       </div>

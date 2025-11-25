@@ -396,7 +396,7 @@ export const getProgramCheck = async () => {
 
 
 // forget password and reset password
-export const resetPasswordWithCode = async (email, code, newPassword) => {
+export const resetPasswordWithCode = async ({ email, code, newPassword }) => {
   const res = await fetch(`${API_BASE}/users/reset-password`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
