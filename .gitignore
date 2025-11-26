@@ -1,9 +1,13 @@
-# Environment variables
+# Environment variables (sensitive data)
 .env
-.env.*
+.env.local
+.env.*.local
 **/.env
-**/.env.*
+**/.env.local
 agent/.env
+
+# Keep .env.example as template
+!.env.example
 
 # Node modules
 frontend/node_modules/
