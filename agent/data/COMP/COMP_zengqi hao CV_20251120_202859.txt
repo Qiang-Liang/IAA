@@ -1,0 +1,115 @@
+Original Filename: zengqi hao CV.pdf
+Renamed As: COMP_zengqi hao CV_20251120_202859.pdf
+Subject: COMP
+Uploaded By: admin (ID: 99000000)
+Upload Time: 2025-11-20T20:28:59.475730+11:00
+================================================================================
+
+ZENGQI HAO
+Sydney, NSW 2138
+0426709999
+haozengqi97@gmail.com
+SUMMARY STATEMENT
+Motivated and detail-oriented Software Engineer with a strong foundation in IoT engineering and a
+Master’s in Information Technology (UNSW). Skilled in full stack development, backend APIs, and
+machine learning integration, with practical experience building IoT systems and intelligent
+applications. Adept at collaborating with multidisciplinary teams to deliver user-focused digital
+solutions. Demonstrated success in transforming ideas into functional, scalable, and innovative
+software products.
+Key Skills
+Full Stack Development | IoT Systems | Python | JavaScript | React | Node.js | RESTful APIs |
+SQL/NoSQL | Cloud Platforms | Agile Collaboration | Machine Learning | CodeReview |
+Documentation
+EDUCATION
+Master of Information Technology, University of New South Wales (UNSW), Sydney, Australia –
+Expected Completion: 2025
+Bachelor of Engineering (Internet of Things Engineering), University of Wuyi
+China – Completed: 2022
+PROJECT & TECHNICAL EXPERIENCE
+Smart Home Automation System – Hikvision Platform
+IoT System Developer | 2022
+- Developed a smart home control system enabling users to remotely control devices (lighting,
+curtains, air conditioning) using frontend-backend integration and a WeChat Mini Program.
+- Collaborated to integrate multiple IoT device protocols under Hikvision’s cloud platform.
+- Delivered a user-friendly and reliable system that optimized household comfort.
+Intelligent Community Management System
+Full Stack Developer | 2022
+- Designed and implemented a smart community platform enhancing communication between
+residents and property management.
+- Created forum features and backend APIs for real-time issue tracking and service response.
+- Improved resident engagement and reduced complaint rates by over 20%.
+Sea Turtle Image Recognition with Deep Learning
+Machine Learning Developer | 2024
+- Collaborated on developing an AI-based classification model for sea turtle species recognition
+using YOLOv8-segment and UNet architectures.
+
+- Improved detection accuracy through data optimization and algorithm refinement.
+- Enabled precise classification of marine species from captured camera images.
+Intelligent Academic Advisor System
+Backend & Algorithm Engineer | 2025
+- Built recall and rerank modules in an AI-powered recommendation system for student course and
+research advising.
+- Implemented ranking algorithms to optimize recommendation accuracy and user relevance.
+- Integrated backend modules into a scalable, modular architecture.
+TECHNICAL SKILLS
+Languages: Python, JavaScript, Java, C++
+Frameworks: React, Node.js, Flask, Express.js
+Databases: MySQL, MongoDB, Firebase
+Tools: Git, Docker, Postman, Figma, VS Code
+Cloud: AWS, Azure
+Practices: Agile/Scrum, Continuous Integration, Code Review
+ACHIEVEMENTS
+(cid:127) Delivered two industry-supported IoT solutions (in collaboration with Hikvision Group).
+(cid:127) Sea Turtle Classification project recognized for its innovation in environmental AI.
+(cid:127) Contributed to projects that enhanced community engagement and reduced issue rates
+significantly.
+LANGUAGES
+English – Fluent
+Mandarin – Native
+
+GSOE9011EngineeringPGCWResearchSkills A03CVDevelopment
+A03 CV Development - Job Listing Attachment
+Job Advertisement Summary
+This document summarises the details of the job advertisement you have selected for your CV
+Development assessment task. Note: your selected job advertisement must be for an
+engineering and/or research position. This should help you develop a clear understanding of
+what the roleinvolves and what it requires so that you can effectively communicate your suitability. It
+willalso beused toassess how well your CV meets the requirementsof the chosen job listing.
+Please fill out this document and submit it as an attachment along with your CV using the
+submissiontool onMoodle.
+1. Source
+Seek.com — https://www.seek.com.au
+2. Job Title
+Full Stack Software Engineer
+3. Role Description
+1.Participatein thetechnicaldesign anddevelopmentof websites,web applications,backend
+APIs,andother backendservices.
+2.Buildnewapplications andimprove existingones toenhance performance,scalability, and
+userexperience.
+3.Work closelywith product, marketing,andengineering teams todefine, refine,test, and
+delivernewdigitalsolutions.
+4.Communicateprogress effectively andseekguidance on technicalchallenges from senior
+engineers.
+5.Engagein codereviewstoensure quality,maintainability,and adherenceto project
+standards.
+6. Collaboratewith team membersto troubleshootand resolve bugsandperformanceissues.
+7.Communicatewith stakeholders to gatherrequirements,provide progress updates,and
+addressproject concerns.
+8.Contributetotechnicaldocumentation andinternal knowledge sharingtosupport ongoing
+maintenanceandfuture development.
+4. Requirements for the position
+1.Bachelor’s degreeinComputer Science,SoftwareEngineering,or arelated field (or
+equivalentpractical experience).
+2.Proficiencyinfrontendandbackend developmentusing moderntechnologies(e.g., React,
+GSOE9011
+
+GSOE9011EngineeringPGCWResearchSkills A03CVDevelopment
+Node.js,Python, orJava).
+3.Strongunderstanding ofRESTful APIs,databases (SQL/NoSQL), andcloudplatforms.
+4.Familiaritywith versioncontrolsystems (e.g.,Git) andCI/CD pipelines.
+5. Experiencein agile developmentenvironmentsandcollaborative teamwork.
+6.Strongproblem-solving,debugging,andcommunicationskills.
+7.Commitmenttobestcoding practicesandmaintaining high-qualitysoftware standards.
+8.Passionfor continuouslearning,innovation, andimprovingexisting solutions.
+GSOE9011
+

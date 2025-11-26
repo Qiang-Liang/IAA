@@ -6,6 +6,8 @@ import AssessmentIcon from "@mui/icons-material/Assessment";
 import FavoriteIcon from "@mui/icons-material/Favorite";
 import PeopleIcon from "@mui/icons-material/People";
 import UploadFileIcon from "@mui/icons-material/UploadFile";
+import MenuBookIcon from "@mui/icons-material/MenuBook";
+import PictureAsPdfIcon from "@mui/icons-material/PictureAsPdf";
 
 const Sidebar = ({ role }) => {
   const navItemClass = "flex items-center px-3 py-2 rounded-md hover:bg-gray-600";
@@ -92,30 +94,30 @@ const Sidebar = ({ role }) => {
               </li>
               <li>
                 <NavLink
-                  to="/cadmin/upload-center"
+                  to="/cadmin/upload-course"
                   className={({ isActive }) =>
                     `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
                   }
                 >
                   <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Center</span>
+                  <span className="ml-2">Upload Course</span>
                 </NavLink>
               </li>
             </>
           )}
 
-          {/* College Admin only: Upload Center */}
+          {/* College Admin only: Upload Course */}
           {role === "cadmin" && (
             <>
               <li>
                 <NavLink
-                  to="/cadmin/upload-center"
+                  to="/cadmin/upload-course"
                   className={({ isActive }) =>
                     `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
                   }
                 >
                   <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Center</span>
+                  <span className="ml-2">Upload Course</span>
                 </NavLink>
               </li>
             </>
