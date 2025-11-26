@@ -38,11 +38,8 @@ wheels/
 *.sqlite
 *.sqlite3
 
-# FAISS index files (large binary files)
-faiss_idx/index.faiss
-faiss_idx/index.pkl
-agent/index.faiss
-agent/index.pkl
+# User-uploaded FAISS index (dynamic content)
+agent/faiss_idx_users/
 
 # Frontend build output
 frontend/dist/
