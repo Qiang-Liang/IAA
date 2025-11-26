@@ -6,6 +6,8 @@ import AssessmentIcon from "@mui/icons-material/Assessment";
 import FavoriteIcon from "@mui/icons-material/Favorite";
 import PeopleIcon from "@mui/icons-material/People";
 import UploadFileIcon from "@mui/icons-material/UploadFile";
+import MenuBookIcon from "@mui/icons-material/MenuBook";
+import PictureAsPdfIcon from "@mui/icons-material/PictureAsPdf";
 
 const Sidebar = ({ role }) => {
   const navItemClass = "flex items-center px-3 py-2 rounded-md hover:bg-gray-600";
@@ -76,7 +78,7 @@ const Sidebar = ({ role }) => {
             </li>
           )}
 
-          {/* System Admin only: Manage User & Upload Files */}
+          {/* System Admin only: Manage User & Upload Center */}
           {role === "sadmin" && (
             <>
               <li>
@@ -88,17 +90,6 @@ const Sidebar = ({ role }) => {
                 >
                   <PeopleIcon fontSize="small" />
                   <span className="ml-2">Manage User</span>
-                </NavLink>
-              </li>
-              <li>
-                <NavLink
-                  to="/cadmin/upload-program"
-                  className={({ isActive }) =>
-                    `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
-                  }
-                >
-                  <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Program</span>
                 </NavLink>
               </li>
               <li>
@@ -115,20 +106,9 @@ const Sidebar = ({ role }) => {
             </>
           )}
 
-          {/* Course Admin only: Upload Program & Upload Course */}
+          {/* College Admin only: Upload Course */}
           {role === "cadmin" && (
             <>
-              <li>
-                <NavLink
-                  to="/cadmin/upload-program"
-                  className={({ isActive }) =>
-                    `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
-                  }
-                >
-                  <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Program</span>
-                </NavLink>
-              </li>
               <li>
                 <NavLink
                   to="/cadmin/upload-course"

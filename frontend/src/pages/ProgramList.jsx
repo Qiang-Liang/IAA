@@ -226,8 +226,8 @@ const ProgramList = () => {
                   <input
                     type="text"
                     value={editedAcademicInfo.specialization || ""}
-                    onChange={(e) => handleAcademicFieldChange("specialization", e.target.value)}
-                    placeholder="e.g., COMPA1"
+                    onChange={(e) => handleAcademicFieldChange("specialization", e.target.value.toUpperCase())}
+                    placeholder="e.g., COMPAQ"
                     className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
                   />
                 ) : (

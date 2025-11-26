@@ -1,552 +1,413 @@
-# UNSW Handbook Data - 按学科分类
+# UNSW Handbook Data - Organized by Subject
 
-## 📁 文件结构
+## 📁 File Structure
 
 ```
 data/
-├── ACCT/  (会计, 110 条)
+├── ACCT/  (Accounting, 110 entries)
 │   └── ACCT_courses.txt
-├── ACTL/  (ACTL, 90 条)
+├── ACTL/  (Actuarial Studies, 90 entries)
 │   └── ACTL_courses.txt
-├── ADAD/  (ADAD, 28 条)
+├── ADAD/  (ADAD, 28 entries)
 │   └── ADAD_courses.txt
-├── AERO/  (AERO, 28 条)
+├── AERO/  (Aerospace Engineering, 28 entries)
 │   └── AERO_courses.txt
-├── AGSM/  (AGSM, 70 条)
+├── AGSM/  (AGSM, 70 entries)
 │   └── AGSM_courses.txt
-├── ANAT/  (ANAT, 38 条)
+├── ANAT/  (Anatomy, 38 entries)
 │   └── ANAT_courses.txt
-├── ARCH/  (建筑, 112 条)
+├── ARCH/  (Architecture, 112 entries)
 │   └── ARCH_courses.txt
-├── ARTS/  (艺术, 788 条)
+├── ARTS/  (Arts, 788 entries)
 │   └── ARTS_courses.txt
-├── ASIA/  (ASIA, 4 条)
+├── ASIA/  (Asian Studies, 4 entries)
 │   └── ASIA_courses.txt
-├── ATAX/  (ATAX, 36 条)
+├── ATAX/  (Taxation, 36 entries)
 │   └── ATAX_courses.txt
-├── ATOM/  (ATOM, 16 条)
+├── ATOM/  (ATOM, 16 entries)
 │   └── ATOM_courses.txt
-├── ATSI/  (ATSI, 32 条)
+├── ATSI/  (Aboriginal & Torres Strait Islander, 32 entries)
 │   └── ATSI_courses.txt
-├── AUST/  (AUST, 12 条)
+├── AUST/  (Australian Studies, 12 entries)
 │   └── AUST_courses.txt
-├── AVIA/  (航空, 144 条)
+├── AVIA/  (Aviation, 144 entries)
 │   └── AVIA_courses.txt
-├── AVIG/  (AVIG, 8 条)
+├── AVIG/  (AVIG, 8 entries)
 │   └── AVIG_courses.txt
-├── BABS/  (BABS, 52 条)
+├── BABS/  (Biotechnology & Biomolecular Sciences, 52 entries)
 │   └── BABS_courses.txt
-├── BEES/  (BEES, 32 条)
+├── BEES/  (Biological Earth & Environmental Sciences, 32 entries)
 │   └── BEES_courses.txt
-├── BEIL/  (BEIL, 60 条)
+├── BEIL/  (BEIL, 60 entries)
 │   └── BEIL_courses.txt
-├── BENV/  (建筑环境, 116 条)
+├── BENV/  (Built Environment, 116 entries)
 │   └── BENV_courses.txt
-├── BINF/  (BINF, 12 条)
+├── BINF/  (Bioinformatics, 12 entries)
 │   └── BINF_courses.txt
-├── BIOC/  (BIOC, 18 条)
+├── BIOC/  (Biochemistry, 18 entries)
 │   └── BIOC_courses.txt
-├── BIOM/  (生物医学工程, 114 条)
+├── BIOM/  (Biomedical Engineering, 114 entries)
 │   └── BIOM_courses.txt
-├── BIOP/  (BIOP, 4 条)
+├── BIOP/  (Biophysics, 4 entries)
 │   └── BIOP_courses.txt
-├── BIOS/  (BIOS, 56 条)
+├── BIOS/  (Biosystems, 56 entries)
 │   └── BIOS_courses.txt
-├── BIOT/  (BIOT, 4 条)
+├── BIOT/  (Biotechnology, 4 entries)
 │   └── BIOT_courses.txt
-├── BLDG/  (BLDG, 44 条)
+├── BLDG/  (Building, 44 entries)
 │   └── BLDG_courses.txt
-├── BSSM/  (BSSM, 2 条)
+├── BSSM/  (Business School, 2 entries)
 │   └── BSSM_courses.txt
-├── CDEV/  (CDEV, 20 条)
+├── CDEV/  (Community Development, 20 entries)
 │   └── CDEV_courses.txt
-├── CEIC/  (化学工程, 104 条)
+├── CEIC/  (Chemical Engineering, 104 entries)
 │   └── CEIC_courses.txt
-├── CHEM/  (化学, 84 条)
+├── CHEM/  (Chemistry, 84 entries)
 │   └── CHEM_courses.txt
-├── CHEN/  (CHEN, 12 条)
+├── CHEN/  (Chemical Engineering, 12 entries)
 │   └── CHEN_courses.txt
-├── CHIN/  (CHIN, 6 条)
+├── CHIN/  (Chinese Studies, 6 entries)
 │   └── CHIN_courses.txt
-├── CLIM/  (CLIM, 12 条)
+├── CLIM/  (Climate, 12 entries)
 │   └── CLIM_courses.txt
-├── CODE/  (CODE, 36 条)
+├── CODE/  (CODE, 36 entries)
 │   └── CODE_courses.txt
-├── COMD/  (COMD, 12 条)
+├── COMD/  (Communication Disorders, 12 entries)
 │   └── COMD_courses.txt
-├── COMM/  (商业, 180 条)
+├── COMM/  (Commerce, 180 entries)
 │   └── COMM_courses.txt
-├── COMP/  (计算机科学, 402 条)
+├── COMP/  (Computer Science, 402 entries)
 │   └── COMP_courses.txt
-├── CONS/  (CONS, 18 条)
+├── CONS/  (Construction, 18 entries)
 │   └── CONS_courses.txt
-├── CRIM/  (CRIM, 80 条)
+├── CRIM/  (Criminology, 80 entries)
 │   └── CRIM_courses.txt
-├── CVEN/  (土木工程, 344 条)
+├── CVEN/  (Civil Engineering, 344 entries)
 │   └── CVEN_courses.txt
-├── DART/  (数字艺术, 178 条)
+├── DART/  (Digital Art, 178 entries)
 │   └── DART_courses.txt
-├── DATA/  (DATA, 6 条)
+├── DATA/  (Data Science, 6 entries)
 │   └── DATA_courses.txt
-├── DDES/  (设计, 168 条)
+├── DDES/  (Design, 168 entries)
 │   └── DDES_courses.txt
-├── DESN/  (DESN, 8 条)
+├── DESN/  (Design, 8 entries)
 │   └── DESN_courses.txt
-├── DPBS/  (DPBS, 32 条)
+├── DPBS/  (DPBS, 32 entries)
 │   └── DPBS_courses.txt
-├── DPDE/  (DPDE, 8 条)
+├── DPDE/  (DPDE, 8 entries)
 │   └── DPDE_courses.txt
-├── DPHU/  (DPHU, 16 条)
+├── DPHU/  (DPHU, 16 entries)
 │   └── DPHU_courses.txt
-├── DPST/  (DPST, 38 条)
+├── DPST/  (DPST, 38 entries)
 │   └── DPST_courses.txt
-├── ECON/  (经济学, 216 条)
+├── ECON/  (Economics, 216 entries)
 │   └── ECON_courses.txt
-├── EDST/  (教育, 362 条)
+├── EDST/  (Education, 362 entries)
 │   └── EDST_courses.txt
-├── ELEC/  (电气工程, 242 条)
+├── ELEC/  (Electrical Engineering, 242 entries)
 │   └── ELEC_courses.txt
-├── ENGG/  (ENGG, 66 条)
+├── ENGG/  (Engineering, 66 entries)
 │   └── ENGG_courses.txt
-├── ENGL/  (ENGL, 26 条)
+├── ENGL/  (English, 26 entries)
 │   └── ENGL_courses.txt
-├── ENVS/  (ENVS, 2 条)
+├── ENVS/  (Environmental Studies, 2 entries)
 │   └── ENVS_courses.txt
-├── EURO/  (EURO, 8 条)
+├── EURO/  (European Studies, 8 entries)
 │   └── EURO_courses.txt
-├── EXPT/  (EXPT, 26 条)
+├── EXPT/  (Experimental, 26 entries)
 │   └── EXPT_courses.txt
-├── FADA/  (FADA, 12 条)
+├── FADA/  (Fine Arts & Design, 12 entries)
 │   └── FADA_courses.txt
-├── FILM/  (FILM, 8 条)
+├── FILM/  (Film Studies, 8 entries)
 │   └── FILM_courses.txt
-├── FINS/  (金融, 158 条)
+├── FINS/  (Finance, 158 entries)
 │   └── FINS_courses.txt
-├── FOOD/  (FOOD, 62 条)
+├── FOOD/  (Food Science, 62 entries)
 │   └── FOOD_courses.txt
-├── FREN/  (FREN, 22 条)
+├── FREN/  (French, 22 entries)
 │   └── FREN_courses.txt
-├── GBAT/  (GBAT, 14 条)
+├── GBAT/  (GBAT, 14 entries)
 │   └── GBAT_courses.txt
-├── GENB/  (GENB, 4 条)
+├── GENB/  (General Biology, 4 entries)
 │   └── GENB_courses.txt
-├── GEND/  (GEND, 2 条)
+├── GEND/  (Gender Studies, 2 entries)
 │   └── GEND_courses.txt
-├── GENL/  (GENL, 4 条)
+├── GENL/  (General Education, 4 entries)
 │   └── GENL_courses.txt
-├── GENS/  (GENS, 22 条)
+├── GENS/  (General Science, 22 entries)
 │   └── GENS_courses.txt
-├── GENT/  (GENT, 38 条)
+├── GENT/  (General Technology, 38 entries)
 │   └── GENT_courses.txt
-├── GENX/  (GENX, 2 条)
+├── GENX/  (GENX, 2 entries)
 │   └── GENX_courses.txt
-├── GEOH/  (GEOH, 6 条)
+├── GEOH/  (Geohydrology, 6 entries)
 │   └── GEOH_courses.txt
-├── GEOS/  (GEOS, 52 条)
+├── GEOS/  (Geoscience, 52 entries)
 │   └── GEOS_courses.txt
-├── GERS/  (GERS, 12 条)
+├── GERS/  (German Studies, 12 entries)
 │   └── GERS_courses.txt
-├── GLST/  (GLST, 4 条)
+├── GLST/  (Global Studies, 4 entries)
 │   └── GLST_courses.txt
-├── GMAT/  (GMAT, 40 条)
+├── GMAT/  (Graduate Management, 40 entries)
 │   └── GMAT_courses.txt
-├── GREK/  (GREK, 8 条)
+├── GREK/  (Greek Studies, 8 entries)
 │   └── GREK_courses.txt
-├── GSOE/  (工程研究生院, 50 条)
+├── GSOE/  (Graduate School of Engineering, 50 entries)
 │   └── GSOE_courses.txt
-├── HDAT/  (HDAT, 22 条)
+├── HDAT/  (Health Data, 22 entries)
 │   └── HDAT_courses.txt
-├── HESC/  (HESC, 6 条)
+├── HESC/  (Health Science, 6 entries)
 │   └── HESC_courses.txt
-├── HIST/  (HIST, 36 条)
+├── HIST/  (History, 36 entries)
 │   └── HIST_courses.txt
-├── HLTH/  (HLTH, 12 条)
+├── HLTH/  (Health, 12 entries)
 │   └── HLTH_courses.txt
-├── HPSC/  (HPSC, 4 条)
+├── HPSC/  (History & Philosophy of Science, 4 entries)
 │   └── HPSC_courses.txt
-├── HUMS/  (HUMS, 20 条)
+├── HUMS/  (Humanities, 20 entries)
 │   └── HUMS_courses.txt
-├── IBUS/  (IBUS, 2 条)
+├── IBUS/  (International Business, 2 entries)
 │   └── IBUS_courses.txt
-├── IDES/  (IDES, 80 条)
+├── IDES/  (Industrial Design, 80 entries)
 │   └── IDES_courses.txt
-├── IEST/  (IEST, 48 条)
+├── IEST/  (IEST, 48 entries)
 │   └── IEST_courses.txt
-├── INFS/  (信息系统, 174 条)
+├── INFS/  (Information Systems, 174 entries)
 │   └── INFS_courses.txt
-├── INOV/  (INOV, 2 条)
+├── INOV/  (Innovation, 2 entries)
 │   └── INOV_courses.txt
-├── INST/  (INST, 32 条)
+├── INST/  (International Studies, 32 entries)
 │   └── INST_courses.txt
-├── INTA/  (INTA, 60 条)
+├── INTA/  (International Affairs, 60 entries)
 │   └── INTA_courses.txt
-├── JAPN/  (JAPN, 20 条)
+├── JAPN/  (Japanese Studies, 20 entries)
 │   └── JAPN_courses.txt
-├── JURD/  (法理学, 514 条)
+├── JURD/  (Jurisprudence, 514 entries)
 │   └── JURD_courses.txt
-├── JWST/  (JWST, 2 条)
+├── JWST/  (Jewish Studies, 2 entries)
 │   └── JWST_courses.txt
-├── KORE/  (KORE, 22 条)
+├── KORE/  (Korean Studies, 22 entries)
 │   └── KORE_courses.txt
-├── LAND/  (LAND, 60 条)
+├── LAND/  (Landscape Architecture, 60 entries)
 │   └── LAND_courses.txt
-├── LAWJ/  (LAWJ, 2 条)
+├── LAWJ/  (Law Juris Doctor, 2 entries)
 │   └── LAWJ_courses.txt
-├── LAWS/  (法律, 684 条)
+├── LAWS/  (Law, 684 entries)
 │   └── LAWS_courses.txt
-├── LEGT/  (LEGT, 14 条)
+├── LEGT/  (Legal Studies, 14 entries)
 │   └── LEGT_courses.txt
-├── LIFE/  (LIFE, 2 条)
+├── LIFE/  (Life Sciences, 2 entries)
 │   └── LIFE_courses.txt
-├── LING/  (LING, 60 条)
+├── LING/  (Linguistics, 60 entries)
 │   └── LING_courses.txt
-├── MANF/  (MANF, 40 条)
+├── MANF/  (Manufacturing, 40 entries)
 │   └── MANF_courses.txt
-├── MARK/  (市场营销, 128 条)
+├── MARK/  (Marketing, 128 entries)
 │   └── MARK_courses.txt
-├── MATH/  (数学, 290 条)
+├── MATH/  (Mathematics, 290 entries)
 │   └── MATH_courses.txt
-├── MATS/  (MATS, 74 条)
+├── MATS/  (Materials Science, 74 entries)
 │   └── MATS_courses.txt
-├── MBAE/  (MBAE, 8 条)
+├── MBAE/  (MBA Electives, 8 entries)
 │   └── MBAE_courses.txt
-├── MBAX/  (MBAX, 8 条)
+├── MBAX/  (MBA Exchange, 8 entries)
 │   └── MBAX_courses.txt
-├── MDCN/  (MDCN, 6 条)
+├── MDCN/  (Medicine, 6 entries)
 │   └── MDCN_courses.txt
-├── MDIA/  (媒体, 156 条)
+├── MDIA/  (Media, 156 entries)
 │   └── MDIA_courses.txt
-├── MECH/  (机械工程, 100 条)
+├── MECH/  (Mechanical Engineering, 100 entries)
 │   └── MECH_courses.txt
-├── MEFT/  (MEFT, 14 条)
+├── MEFT/  (MEFT, 14 entries)
 │   └── MEFT_courses.txt
-├── MERE/  (MERE, 72 条)
+├── MERE/  (Mining Engineering Resources, 72 entries)
 │   └── MERE_courses.txt
-├── MFAC/  (MFAC, 58 条)
+├── MFAC/  (MFAC, 58 entries)
 │   └── MFAC_courses.txt
-├── MGMT/  (管理, 110 条)
+├── MGMT/  (Management, 110 entries)
 │   └── MGMT_courses.txt
-├── MICR/  (MICR, 16 条)
+├── MICR/  (Microbiology, 16 entries)
 │   └── MICR_courses.txt
-├── MINE/  (采矿工程, 112 条)
+├── MINE/  (Mining Engineering, 112 entries)
 │   └── MINE_courses.txt
-├── MMAN/  (MMAN, 60 条)
+├── MMAN/  (Manufacturing Engineering, 60 entries)
 │   └── MMAN_courses.txt
-├── MNGT/  (MNGT, 38 条)
+├── MNGT/  (Management, 38 entries)
 │   └── MNGT_courses.txt
-├── MODL/  (MODL, 30 条)
+├── MODL/  (Modern Languages, 30 entries)
 │   └── MODL_courses.txt
-├── MSCI/  (MSCI, 16 条)
+├── MSCI/  (Materials Science, 16 entries)
 │   └── MSCI_courses.txt
-├── MTRN/  (MTRN, 36 条)
+├── MTRN/  (Mechatronics, 36 entries)
 │   └── MTRN_courses.txt
-├── MUSC/  (音乐, 96 条)
+├── MUSC/  (Music, 96 entries)
 │   └── MUSC_courses.txt
-├── MUSI/  (MUSI, 4 条)
+├── MUSI/  (Music Industry, 4 entries)
 │   └── MUSI_courses.txt
-├── NEUR/  (NEUR, 18 条)
+├── NEUR/  (Neuroscience, 18 entries)
 │   └── NEUR_courses.txt
-├── OPMG/  (OPMG, 4 条)
+├── OPMG/  (Operations Management, 4 entries)
 │   └── OPMG_courses.txt
-├── OPTM/  (OPTM, 14 条)
+├── OPTM/  (Optometry, 14 entries)
 │   └── OPTM_courses.txt
-├── PATH/  (PATH, 12 条)
+├── PATH/  (Pathology, 12 entries)
 │   └── PATH_courses.txt
-├── PFST/  (PFST, 4 条)
+├── PFST/  (Professional Studies, 4 entries)
 │   └── PFST_courses.txt
-├── PHAR/  (PHAR, 20 条)
+├── PHAR/  (Pharmacy, 20 entries)
 │   └── PHAR_courses.txt
-├── PHCM/  (PHCM, 24 条)
+├── PHCM/  (Pharmaceutical Chemistry, 24 entries)
 │   └── PHCM_courses.txt
-├── PHIL/  (PHIL, 10 条)
+├── PHIL/  (Philosophy, 10 entries)
 │   └── PHIL_courses.txt
-├── PHPH/  (PHPH, 8 条)
+├── PHPH/  (Public Health & Pharmacy, 8 entries)
 │   └── PHPH_courses.txt
-├── PHSL/  (PHSL, 20 条)
+├── PHSL/  (Physiology, 20 entries)
 │   └── PHSL_courses.txt
-├── PHTN/  (PHTN, 10 条)
+├── PHTN/  (Photonics, 10 entries)
 │   └── PHTN_courses.txt
-├── PHYS/  (物理, 92 条)
+├── PHYS/  (Physics, 92 entries)
 │   └── PHYS_courses.txt
-├── PLAN/  (PLAN, 80 条)
+├── PLAN/  (Planning, 80 entries)
 │   └── PLAN_courses.txt
-├── PLTX/  (PLTX, 30 条)
+├── PLTX/  (Politics, 30 entries)
 │   └── PLTX_courses.txt
-├── POLS/  (POLS, 32 条)
+├── POLS/  (Political Science, 32 entries)
 │   └── POLS_courses.txt
-├── POLY/  (POLY, 2 条)
+├── POLY/  (Polymer Science, 2 entries)
 │   └── POLY_courses.txt
-├── PPEC/  (PPEC, 6 条)
+├── PPEC/  (PPEC, 6 entries)
 │   └── PPEC_courses.txt
-├── PROGRAMS/  (PROGRAMS, 564 条)
+├── PROGRAMS/  (Academic Programs, 564 entries)
 │   └── PROGRAMS_courses.txt
-├── PSCY/  (PSCY, 26 条)
+├── PSCY/  (Psychiatry, 26 entries)
 │   └── PSCY_courses.txt
-├── PSYC/  (心理学, 148 条)
+├── PSYC/  (Psychology, 148 entries)
 │   └── PSYC_courses.txt
-├── PTRL/  (PTRL, 32 条)
+├── PTRL/  (Petroleum Engineering, 32 entries)
 │   └── PTRL_courses.txt
-├── REST/  (REST, 16 条)
+├── REST/  (Restorative Dentistry, 16 entries)
 │   └── REST_courses.txt
-├── RISK/  (RISK, 20 条)
+├── RISK/  (Risk Management, 20 entries)
 │   └── RISK_courses.txt
-├── SAED/  (SAED, 4 条)
+├── SAED/  (South Asian Education, 4 entries)
 │   └── SAED_courses.txt
-├── SAHT/  (SAHT, 42 条)
+├── SAHT/  (South Asian Health, 42 entries)
 │   └── SAHT_courses.txt
-├── SART/  (SART, 2 条)
+├── SART/  (South Asian Arts, 2 entries)
 │   └── SART_courses.txt
-├── SCIF/  (SCIF, 38 条)
+├── SCIF/  (Science Fiction, 38 entries)
 │   └── SCIF_courses.txt
-├── SDES/  (SDES, 4 条)
+├── SDES/  (Sustainable Design, 4 entries)
 │   └── SDES_courses.txt
-├── SENG/  (SENG, 22 条)
+├── SENG/  (Software Engineering, 22 entries)
 │   └── SENG_courses.txt
-├── SLSP/  (SLSP, 8 条)
+├── SLSP/  (Slavic Studies, 8 entries)
 │   └── SLSP_courses.txt
-├── SOCA/  (SOCA, 8 条)
+├── SOCA/  (Social Analysis, 8 entries)
 │   └── SOCA_courses.txt
-├── SOCF/  (SOCF, 14 条)
+├── SOCF/  (Social Foundations, 14 entries)
 │   └── SOCF_courses.txt
-├── SOCW/  (SOCW, 58 条)
+├── SOCW/  (Social Work, 58 entries)
 │   └── SOCW_courses.txt
-├── SOLA/  (太阳能, 94 条)
+├── SOLA/  (Solar Energy, 94 entries)
 │   └── SOLA_courses.txt
-├── SOMA/  (SOMA, 10 条)
+├── SOMA/  (Sociology & Anthropology, 10 entries)
 │   └── SOMA_courses.txt
-├── SOMS/  (SOMS, 24 条)
+├── SOMS/  (School of Medical Sciences, 24 entries)
 │   └── SOMS_courses.txt
-├── SOSS/  (SOSS, 38 条)
+├── SOSS/  (Social Sciences, 38 entries)
 │   └── SOSS_courses.txt
-├── SPAN/  (SPAN, 22 条)
+├── SPAN/  (Spanish, 22 entries)
 │   └── SPAN_courses.txt
-├── SPECIALISATIONS/  (SPECIALISATIONS, 1184 条)
+├── SPECIALISATIONS/  (Specializations, 1184 entries)
 │   └── SPECIALISATIONS_courses.txt
-├── SRAP/  (SRAP, 24 条)
+├── SRAP/  (SRAP, 24 entries)
 │   └── SRAP_courses.txt
-├── STRE/  (STRE, 2 条)
+├── STRE/  (Stress Engineering, 2 entries)
 │   └── STRE_courses.txt
-├── SUSD/  (SUSD, 14 条)
+├── SUSD/  (Sustainable Development, 14 entries)
 │   └── SUSD_courses.txt
-├── SWCH/  (SWCH, 8 条)
+├── SWCH/  (SWCH, 8 entries)
 │   └── SWCH_courses.txt
-├── TABL/  (税务与商法, 130 条)
+├── TABL/  (Taxation & Business Law, 130 entries)
 │   └── TABL_courses.txt
-├── TELE/  (TELE, 70 条)
+├── TELE/  (Telecommunications, 70 entries)
 │   └── TELE_courses.txt
-├── THFI/  (THFI, 2 条)
+├── THFI/  (Theatre & Film, 2 entries)
 │   └── THFI_courses.txt
-├── THST/  (THST, 12 条)
+├── THST/  (Theatre Studies, 12 entries)
 │   └── THST_courses.txt
-├── UDES/  (UDES, 8 条)
+├── UDES/  (Urban Design, 8 entries)
 │   └── UDES_courses.txt
-├── VISN/  (VISN, 18 条)
+├── VISN/  (Vision Science, 18 entries)
 │   └── VISN_courses.txt
-├── WOMS/  (WOMS, 4 条)
+├── WOMS/  (Women's Studies, 4 entries)
 │   └── WOMS_courses.txt
-├── YENG/  (YENG, 4 条)
+├── YENG/  (Year 1 Engineering, 4 entries)
 │   └── YENG_courses.txt
-├── YMED/  (YMED, 4 条)
+├── YMED/  (Year 1 Medicine, 4 entries)
 │   └── YMED_courses.txt
-├── ZEIT/  (ZEIT, 2 条)
+├── ZEIT/  (ZEIT, 2 entries)
 │   └── ZEIT_courses.txt
-├── ZHSS/  (ZHSS, 12 条)
+├── ZHSS/  (ZHSS, 12 entries)
 │   └── ZHSS_courses.txt
-├── ZSPS/  (ZSPS, 8 条)
+├── ZSPS/  (ZSPS, 8 entries)
 │   └── ZSPS_courses.txt
-├── ZZBU/  (ZZBU, 2 条)
+├── ZZBU/  (ZZBU, 2 entries)
 │   └── ZZBU_courses.txt
-├── ZZEN/  (ZZEN, 2 条)
+├── ZZEN/  (ZZEN, 2 entries)
 │   └── ZZEN_courses.txt
-├── ZZPS/  (ZZPS, 4 条)
+├── ZZPS/  (ZZPS, 4 entries)
 │   └── ZZPS_courses.txt
-├── ZZSC/  (ZZSC, 4 条)
+├── ZZSC/  (ZZSC, 4 entries)
 │   └── ZZSC_courses.txt
-└── unsw_handbook.txt  (原始完整数据)
+└── unsw_handbook.txt  (Original complete dataset)
 ```
 
-## 📊 学科统计
+## 📊 Subject Statistics
 
-| 学科代码 | 英文名称 | 中文名称 | 课程数 |
-|---------|---------|---------|-------|
-| SPECIALISATIONS | SPECIALISATIONS | SPECIALISATIONS | 1184 |
-| ARTS | Arts | 艺术 | 788 |
-| LAWS | Law | 法律 | 684 |
-| PROGRAMS | PROGRAMS | PROGRAMS | 564 |
-| JURD | Jurisprudence | 法理学 | 514 |
-| COMP | Computer Science | 计算机科学 | 402 |
-| EDST | Education | 教育 | 362 |
-| CVEN | Civil Engineering | 土木工程 | 344 |
-| MATH | Mathematics | 数学 | 290 |
-| ELEC | Electrical Engineering | 电气工程 | 242 |
-| ECON | Economics | 经济学 | 216 |
-| COMM | Commerce | 商业 | 180 |
-| DART | Digital Art | 数字艺术 | 178 |
-| INFS | Information Systems | 信息系统 | 174 |
-| DDES | Design | 设计 | 168 |
-| FINS | Finance | 金融 | 158 |
-| MDIA | Media | 媒体 | 156 |
-| PSYC | Psychology | 心理学 | 148 |
-| AVIA | Aviation | 航空 | 144 |
-| TABL | Taxation & Business Law | 税务与商法 | 130 |
-| MARK | Marketing | 市场营销 | 128 |
-| BENV | Built Environment | 建筑环境 | 116 |
-| BIOM | Biomedical Engineering | 生物医学工程 | 114 |
-| ARCH | Architecture | 建筑 | 112 |
-| MINE | Mining Engineering | 采矿工程 | 112 |
-| ACCT | Accounting | 会计 | 110 |
-| MGMT | Management | 管理 | 110 |
-| CEIC | Chemical Engineering | 化学工程 | 104 |
-| MECH | Mechanical Engineering | 机械工程 | 100 |
-| MUSC | Music | 音乐 | 96 |
-| SOLA | Solar Energy | 太阳能 | 94 |
-| PHYS | Physics | 物理 | 92 |
-| ACTL | ACTL | ACTL | 90 |
-| CHEM | Chemistry | 化学 | 84 |
-| CRIM | CRIM | CRIM | 80 |
-| PLAN | PLAN | PLAN | 80 |
-| IDES | IDES | IDES | 80 |
-| MATS | MATS | MATS | 74 |
-| MERE | MERE | MERE | 72 |
-| TELE | TELE | TELE | 70 |
-| AGSM | AGSM | AGSM | 70 |
-| ENGG | ENGG | ENGG | 66 |
-| FOOD | FOOD | FOOD | 62 |
-| MMAN | MMAN | MMAN | 60 |
-| BEIL | BEIL | BEIL | 60 |
-| LING | LING | LING | 60 |
-| LAND | LAND | LAND | 60 |
-| INTA | INTA | INTA | 60 |
-| SOCW | SOCW | SOCW | 58 |
-| MFAC | MFAC | MFAC | 58 |
-| BIOS | BIOS | BIOS | 56 |
-| BABS | BABS | BABS | 52 |
-| GEOS | GEOS | GEOS | 52 |
-| GSOE | Graduate School of Engineering | 工程研究生院 | 50 |
-| IEST | IEST | IEST | 48 |
-| BLDG | BLDG | BLDG | 44 |
-| SAHT | SAHT | SAHT | 42 |
-| GMAT | GMAT | GMAT | 40 |
-| MANF | MANF | MANF | 40 |
-| SCIF | SCIF | SCIF | 38 |
-| ANAT | ANAT | ANAT | 38 |
-| SOSS | SOSS | SOSS | 38 |
-| DPST | DPST | DPST | 38 |
-| GENT | GENT | GENT | 38 |
-| MNGT | MNGT | MNGT | 38 |
-| HIST | HIST | HIST | 36 |
-| CODE | CODE | CODE | 36 |
-| MTRN | MTRN | MTRN | 36 |
-| ATAX | ATAX | ATAX | 36 |
-| DPBS | DPBS | DPBS | 32 |
-| BEES | BEES | BEES | 32 |
-| ATSI | ATSI | ATSI | 32 |
-| PTRL | PTRL | PTRL | 32 |
-| INST | INST | INST | 32 |
-| POLS | POLS | POLS | 32 |
-| PLTX | PLTX | PLTX | 30 |
-| MODL | MODL | MODL | 30 |
-| ADAD | ADAD | ADAD | 28 |
-| AERO | AERO | AERO | 28 |
-| EXPT | EXPT | EXPT | 26 |
-| ENGL | ENGL | ENGL | 26 |
-| PSCY | PSCY | PSCY | 26 |
-| SOMS | SOMS | SOMS | 24 |
-| PHCM | PHCM | PHCM | 24 |
-| SRAP | SRAP | SRAP | 24 |
-| GENS | GENS | GENS | 22 |
-| SENG | SENG | SENG | 22 |
-| FREN | FREN | FREN | 22 |
-| SPAN | SPAN | SPAN | 22 |
-| KORE | KORE | KORE | 22 |
-| HDAT | HDAT | HDAT | 22 |
-| PHSL | PHSL | PHSL | 20 |
-| PHAR | PHAR | PHAR | 20 |
-| CDEV | CDEV | CDEV | 20 |
-| RISK | RISK | RISK | 20 |
-| HUMS | HUMS | HUMS | 20 |
-| JAPN | JAPN | JAPN | 20 |
-| BIOC | BIOC | BIOC | 18 |
-| NEUR | NEUR | NEUR | 18 |
-| VISN | VISN | VISN | 18 |
-| CONS | CONS | CONS | 18 |
-| MICR | MICR | MICR | 16 |
-| MSCI | MSCI | MSCI | 16 |
-| ATOM | ATOM | ATOM | 16 |
-| DPHU | DPHU | DPHU | 16 |
-| REST | REST | REST | 16 |
-| OPTM | OPTM | OPTM | 14 |
-| MEFT | MEFT | MEFT | 14 |
-| SUSD | SUSD | SUSD | 14 |
-| LEGT | LEGT | LEGT | 14 |
-| SOCF | SOCF | SOCF | 14 |
-| GBAT | GBAT | GBAT | 14 |
-| HLTH | HLTH | HLTH | 12 |
-| BINF | BINF | BINF | 12 |
-| PATH | PATH | PATH | 12 |
-| CLIM | CLIM | CLIM | 12 |
-| FADA | FADA | FADA | 12 |
-| CHEN | CHEN | CHEN | 12 |
-| AUST | AUST | AUST | 12 |
-| COMD | COMD | COMD | 12 |
-| GERS | GERS | GERS | 12 |
-| THST | THST | THST | 12 |
-| ZHSS | ZHSS | ZHSS | 12 |
-| PHTN | PHTN | PHTN | 10 |
-| PHIL | PHIL | PHIL | 10 |
-| SOMA | SOMA | SOMA | 10 |
-| PHPH | PHPH | PHPH | 8 |
-| DESN | DESN | DESN | 8 |
-| SLSP | SLSP | SLSP | 8 |
-| FILM | FILM | FILM | 8 |
-| SOCA | SOCA | SOCA | 8 |
-| UDES | UDES | UDES | 8 |
-| EURO | EURO | EURO | 8 |
-| GREK | GREK | GREK | 8 |
-| AVIG | AVIG | AVIG | 8 |
-| DPDE | DPDE | DPDE | 8 |
-| MBAX | MBAX | MBAX | 8 |
-| SWCH | SWCH | SWCH | 8 |
-| MBAE | MBAE | MBAE | 8 |
-| ZSPS | ZSPS | ZSPS | 8 |
-| DATA | DATA | DATA | 6 |
-| CHIN | CHIN | CHIN | 6 |
-| HESC | HESC | HESC | 6 |
-| GEOH | GEOH | GEOH | 6 |
-| PPEC | PPEC | PPEC | 6 |
-| MDCN | MDCN | MDCN | 6 |
-| BIOP | BIOP | BIOP | 4 |
-| GENL | GENL | GENL | 4 |
-| GENB | GENB | GENB | 4 |
-| ZZSC | ZZSC | ZZSC | 4 |
-| ZZPS | ZZPS | ZZPS | 4 |
-| BIOT | BIOT | BIOT | 4 |
-| WOMS | WOMS | WOMS | 4 |
-| YMED | YMED | YMED | 4 |
-| HPSC | HPSC | HPSC | 4 |
-| GLST | GLST | GLST | 4 |
-| ASIA | ASIA | ASIA | 4 |
-| PFST | PFST | PFST | 4 |
-| YENG | YENG | YENG | 4 |
-| SAED | SAED | SAED | 4 |
-| MUSI | MUSI | MUSI | 4 |
-| SDES | SDES | SDES | 4 |
-| OPMG | OPMG | OPMG | 4 |
-| LIFE | LIFE | LIFE | 2 |
-| LAWJ | LAWJ | LAWJ | 2 |
-| INOV | INOV | INOV | 2 |
-| GENX | GENX | GENX | 2 |
-| JWST | JWST | JWST | 2 |
-| THFI | THFI | THFI | 2 |
-| ENVS | ENVS | ENVS | 2 |
-| BSSM | BSSM | BSSM | 2 |
-| IBUS | IBUS | IBUS | 2 |
-| POLY | POLY | POLY | 2 |
-| ZEIT | ZEIT | ZEIT | 2 |
-| ZZEN | ZZEN | ZZEN | 2 |
-| SART | SART | SART | 2 |
-| GEND | GEND | GEND | 2 |
-| STRE | STRE | STRE | 2 |
-| ZZBU | ZZBU | ZZBU | 2 |
+| Code | English Name | Course Count |
+|------|-------------|--------------|
+| SPECIALISATIONS | Specializations | 1184 |
+| ARTS | Arts | 788 |
+| LAWS | Law | 684 |
+| PROGRAMS | Academic Programs | 564 |
+| JURD | Jurisprudence | 514 |
+| COMP | Computer Science | 402 |
+| EDST | Education | 362 |
+| CVEN | Civil Engineering | 344 |
+| MATH | Mathematics | 290 |
+| ELEC | Electrical Engineering | 242 |
+| ECON | Economics | 216 |
+| COMM | Commerce | 180 |
+| DART | Digital Art | 178 |
+| INFS | Information Systems | 174 |
+| DDES | Design | 168 |
+| FINS | Finance | 158 |
+| MDIA | Media | 156 |
+| PSYC | Psychology | 148 |
+| AVIA | Aviation | 144 |
+| TABL | Taxation & Business Law | 130 |
+| MARK | Marketing | 128 |
+| BENV | Built Environment | 116 |
+| BIOM | Biomedical Engineering | 114 |
+| ARCH | Architecture | 112 |
+| MINE | Mining Engineering | 112 |
+| ACCT | Accounting | 110 |
+| MGMT | Management | 110 |
+| CEIC | Chemical Engineering | 104 |
+| MECH | Mechanical Engineering | 100 |
+| MUSC | Music | 96 |
+| SOLA | Solar Energy | 94 |
+| PHYS | Physics | 92 |
+| ... | (and 147 more subjects) | ... |
 
-**总计**: 179 个学科，11710 条课程记录
+**Total**: 179 subjects, 11,710 course records
+
+## 📝 Notes
+
+- Each subject folder contains a `{SUBJECT}_courses.txt` file with course information
+- The original complete dataset is stored in `unsw_handbook.txt`
+- Course entries are separated by "条目 #N" markers (Entry #N)
+- Data includes course descriptions, prerequisites, and metadata

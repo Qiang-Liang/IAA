@@ -364,10 +364,10 @@ const ChatPage = () => {
                       ) : (
                         item.text
                       )}
-                    </div>
+                  </div>
 
-                    {/* Follow-up 问题按钮 */}
-                    {isAssistant && followUpQuestions.length > 0 && !item.isStreaming && (
+                  {/* Follow-up question buttons */}
+                  {isAssistant && followUpQuestions.length > 0 && !item.isStreaming && (
                       <div className="mt-1 ml-3 flex flex-wrap gap-2">
                         {followUpQuestions.map((question, qIdx) => (
                           <button

@@ -45,12 +45,23 @@ const ProgressCheckPage = () => {
 
         const passed = data.result || [];
 
-        const totalUOC = Number(data.total_uoc || 0);
-        setUoc(totalUOC);
+        // Calculate TAKEN: courses with status "Taken" and grade "Pass"
+        const totalTakenUOC = Number(data.total_uoc || 0);
+        setUoc(totalTakenUOC);
+
+        // Calculate ENROLLED: courses with status "Enrolled" (not yet completed)
+        const enrolledCourses = passed.filter(course => 
+          course.status === "Enrolled" || (course.status !== "Taken" && course.grade !== "Pass")
+        );
+        const totalEnrolledUOC = enrolledCourses.reduce((sum, course) => {
+          const uocStr = course.course_uoc || "";
+          const match = uocStr.match(/\d+/);
+          return sum + (match ? parseInt(match[0]) : 0);
+        }, 0);
+        setEnrolledUOC(totalEnrolledUOC);
 
         const programUOC = Number(passed[0]?.program_uoc || 96);
         setRequiredUOC(programUOC);
-        setEnrolledUOC(programUOC - totalUOC);
 
         setProgramName(passed[0]?.program_name || "");
         setSpecializationName(passed[0]?.specialization_name || "");

@@ -13,6 +13,8 @@ import string
 import pytz
 import os
 import sys
+import redis
+import threading
 
 # Add agent module path
 # Agent location: project_root/agent/ instead of backend/app/agent/
@@ -44,9 +46,18 @@ try:
         print("UserInfoTool database retriever configured")
     except Exception as e:
         print(f"Warning: Could not configure UserInfoTool retriever: {e}")
+    
+    # Import user uploads index manager
+    try:
+        from user_uploads_index import get_user_index_manager
+        print("[UserIndex] User uploads index manager imported successfully")
+    except Exception as e:
+        print(f"[UserIndex] Failed to import user uploads index manager: {e}")
+        get_user_index_manager = None
 
 except ImportError as e:
     AGENT_AVAILABLE = False
+    get_user_index_manager = None
     print(f"AI Agent module failed to load: {e}")
     print(f"   Agent path: {agent_path}")
 except Exception as e:
@@ -67,6 +78,19 @@ else:
 
 app = Flask(__name__, static_folder=static_folder, static_url_path='')
 CORS(app)
+
+# ==================== Redis Setup ====================
+# Initialize Redis for verification code storage
+redis_host = os.getenv("REDIS_HOST", "redis")
+redis_port = int(os.getenv("REDIS_PORT", 6379))
+redis_db = int(os.getenv("REDIS_DB", 0))
+try:
+    redis_client = redis.Redis(host=redis_host, port=redis_port, db=redis_db, decode_responses=True)
+    redis_client.ping()  # Test connection
+    print(f"[Redis] Connected to Redis at {redis_host}:{redis_port} (db={redis_db})")
+except Exception as e:
+    print(f"[Redis] Warning: Could not connect to Redis: {e}")
+    redis_client = None
 
 # ==================== DB Setup - SQLite ====================
 # Migrated from MongoDB to SQLite (fully localized)
@@ -241,15 +265,41 @@ def user_register():
         if not email or not email_code:
             return jsonify({"status": "error", "msg": "Missing email or code"}), 400
 
-        cache = email_code_cache.get(email)
-        if not cache or cache["code"] != email_code:
+        # Try to get code from Redis first, then fallback to memory
+        stored_code = None
+        if redis_client:
+            try:
+                redis_key = f"email_code:{email}"
+                stored_code = redis_client.get(redis_key)
+            except Exception as e:
+                print(f"[Redis] Error retrieving code: {e}, falling back to memory")
+                cache = email_code_cache.get(email)
+                if cache:
+                    stored_code = cache["code"]
+                    # Check expiry for memory cache
+                    if cache.get("expires") and cache["expires"] < datetime.utcnow():
+                        return jsonify({"status": "error", "msg": "Verification code expired"}), 400
+        else:
+            cache = email_code_cache.get(email)
+            if cache:
+                stored_code = cache["code"]
+                # Check expiry for memory cache
+                if cache.get("expires") and cache["expires"] < datetime.utcnow():
+                    return jsonify({"status": "error", "msg": "Verification code expired"}), 400
+
+        # Validate the code
+        if not stored_code or stored_code != email_code:
             return jsonify({"status": "error", "msg": "Invalid or expired verification code"}), 400
-        # Check whether the verification code is expired
-        if cache.get("expires") and cache["expires"] < datetime.utcnow():
-            return jsonify({"status": "error", "msg": "Verification code expired"}), 400
 
         # After verification, delete the verification code to prevent repeated registration
-        del email_code_cache[email]
+        if redis_client:
+            try:
+                redis_key = f"email_code:{email}"
+                redis_client.delete(redis_key)
+            except Exception as e:
+                print(f"[Redis] Error deleting code: {e}")
+        if email in email_code_cache:
+            del email_code_cache[email]
     
     # Remove emailCode from user_data before saving to database
     user_data.pop("emailCode", None)
@@ -420,12 +470,42 @@ def update_current_user():
     email = patch.get("email")
     email_code = patch.get("emailCode")
     if email_code:
-        cache = email_code_cache.get(email)
-        if not cache or cache["code"] != email_code:
+        # Try to get code from Redis first, then fallback to memory
+        stored_code = None
+        if redis_client:
+            try:
+                redis_key = f"email_code:{email}"
+                stored_code = redis_client.get(redis_key)
+            except Exception as e:
+                print(f"[Redis] Error retrieving code: {e}, falling back to memory")
+                cache = email_code_cache.get(email)
+                if cache:
+                    stored_code = cache["code"]
+                    # Check expiry for memory cache
+                    if cache.get("expires") and cache["expires"] < datetime.utcnow():
+                        return jsonify({"status": "error", "msg": "Verification code expired"}), 400
+        else:
+            cache = email_code_cache.get(email)
+            if cache:
+                stored_code = cache["code"]
+                # Check expiry for memory cache
+                if cache.get("expires") and cache["expires"] < datetime.utcnow():
+                    return jsonify({"status": "error", "msg": "Verification code expired"}), 400
+        
+        # Validate the code
+        if not stored_code or stored_code != email_code:
             return jsonify({"status": "error", "msg": "Invalid or expired verification code"}), 400
-        if cache.get("expires") and cache["expires"] < datetime.utcnow():
-            return jsonify({"status": "error", "msg": "Verification code expired"}), 400
-        del email_code_cache[email]
+        
+        # Delete the code after successful verification
+        if redis_client:
+            try:
+                redis_key = f"email_code:{email}"
+                redis_client.delete(redis_key)
+            except Exception as e:
+                print(f"[Redis] Error deleting code: {e}")
+        if email in email_code_cache:
+            del email_code_cache[email]
+        
         del patch["emailCode"]
 
     # Encrypted password
@@ -1529,6 +1609,35 @@ def course_pdf_upload():
         
         print(f"[PDF Upload] Text extracted: {txt_path}")
         
+        # Add to user uploads FAISS index (asynchronously to avoid blocking)
+        doc_id = None
+        if get_user_index_manager:
+            try:
+                def add_to_index():
+                    try:
+                        index_manager = get_user_index_manager()
+                        doc_id = index_manager.add_document(
+                            file_path=txt_path,
+                            user_id=user_id,
+                            subject_code=subject_code,
+                            course_code="",  # PDF uploads don't have course code
+                            metadata={
+                                "original_filename": original_filename,
+                                "renamed_filename": pdf_filename,
+                                "uploader_name": uploader_name,
+                                "upload_time": current_time.isoformat()
+                            }
+                        )
+                        print(f"[PDF Upload] Added to user index with doc_id: {doc_id}")
+                    except Exception as e:
+                        print(f"[PDF Upload] Failed to add to user index: {e}")
+                
+                # Run in background thread to avoid blocking
+                index_thread = threading.Thread(target=add_to_index)
+                index_thread.start()
+            except Exception as e:
+                print(f"[PDF Upload] Error starting index thread: {e}")
+        
         # Log the upload with uploader info
         log = {
             "original_file_name": original_filename,
@@ -1635,7 +1744,8 @@ def delete_pdf_upload(filename):
         pdf_log = user.get("pdf_upload_log", [])
         target_log = None
         for log in pdf_log:
-            if log.get("file_name") == filename:
+            # Check both renamed_file_name (new format) and file_name (old format) for compatibility
+            if log.get("renamed_file_name") == filename or log.get("file_name") == filename:
                 target_log = log
                 break
 
@@ -1650,8 +1760,11 @@ def delete_pdf_upload(filename):
             return jsonify({"status": "error", "msg": error_msg}), 403
         text_file = target_log.get("text_file")
         
+        # Use the renamed filename from log for deletion
+        actual_filename = target_log.get("renamed_file_name") or target_log.get("file_name") or filename
+        
         if subject_code:
-            pdf_path = os.path.join(agent_path, 'data', subject_code, filename)
+            pdf_path = os.path.join(agent_path, 'data', subject_code, actual_filename)
             if os.path.exists(pdf_path):
                 os.remove(pdf_path)
                 print(f"[PDF Delete] Removed: {pdf_path}")
@@ -1659,13 +1772,34 @@ def delete_pdf_upload(filename):
             if text_file:
                 txt_path = os.path.join(agent_path, 'data', subject_code, text_file)
                 if os.path.exists(txt_path):
+                    # Remove from user uploads FAISS index before deleting file
+                    if get_user_index_manager:
+                        try:
+                            index_manager = get_user_index_manager()
+                            # Generate the same doc_id that was used when adding
+                            import hashlib
+                            mtime = os.path.getmtime(txt_path) if os.path.exists(txt_path) else ''
+                            content = f"{user_id}_{txt_path}_{mtime}"
+                            doc_id = hashlib.md5(content.encode()).hexdigest()
+                            
+                            success = index_manager.delete_document(doc_id)
+                            if success:
+                                print(f"[PDF Delete] Removed from user index: {doc_id}")
+                            else:
+                                print(f"[PDF Delete] Document not found in user index: {doc_id}")
+                        except Exception as e:
+                            print(f"[PDF Delete] Error removing from user index: {e}")
+                    
                     os.remove(txt_path)
                     print(f"[PDF Delete] Removed: {txt_path}")
 
+        # Remove the target log entry from the array
+        updated_pdf_log = [log for log in pdf_log if log != target_log]
+        
         user_collection.update_one(
             {"user_id": user_id},
             {
-                "$pull": {"pdf_upload_log": {"file_name": filename}},
+                "$set": {"pdf_upload_log": updated_pdf_log},
                 "$currentDate": {"update_at": True}
             }
         )
@@ -1697,23 +1831,43 @@ def delete_course_info_upload(filename):
         if not user:
             return jsonify({"status": "error", "msg": "User not found"}), 404
 
-        course_log = user.get("course_log", {}).get("course_log", [])
+        # Check if course_log is a list or dict (for compatibility)
+        course_log_data = user.get("course_log", [])
+        if isinstance(course_log_data, dict):
+            course_log = course_log_data.get("course_log", [])
+        else:
+            course_log = course_log_data
+        
         target_log = None
         for log in course_log:
-            if log.get("file_name") == filename:
+            # Check both renamed_file_name (new format) and file_name (old format)
+            if log.get("renamed_file_name") == filename or log.get("file_name") == filename:
                 target_log = log
                 break
 
         if not target_log:
             return jsonify({"status": "error", "msg": "File not found in upload log"}), 404
 
-        user_collection.update_one(
-            {"user_id": user_id},
-            {
-                "$pull": {"course_log.course_log": {"file_name": filename}},
-                "$currentDate": {"update_at": True}
-            }
-        )
+        # Remove the target log entry
+        updated_course_log = [log for log in course_log if log != target_log]
+        
+        # Update based on structure type
+        if isinstance(course_log_data, dict):
+            user_collection.update_one(
+                {"user_id": user_id},
+                {
+                    "$set": {"course_log.course_log": updated_course_log},
+                    "$currentDate": {"update_at": True}
+                }
+            )
+        else:
+            user_collection.update_one(
+                {"user_id": user_id},
+                {
+                    "$set": {"course_log": updated_course_log},
+                    "$currentDate": {"update_at": True}
+                }
+            )
         
         return jsonify({
             "status": "success",
@@ -2172,7 +2326,7 @@ def send_verification(to_email, code):
         traceback.print_exc()
         return False
 
-# Temporarily store verification codes
+# Temporarily store verification codes (fallback if Redis unavailable)
 email_code_cache = {}
 
 @app.route('/send_code', methods=['POST'])
@@ -2185,11 +2339,25 @@ def send_code():
     # Generate a 6-digit verification code
     code = ''.join(random.choices(string.digits, k=6))
     
-    # Save to memory (redis is recommended for production environments)
-    email_code_cache[email] = {
-        "code": code,
-        "expires": datetime.utcnow() + timedelta(minutes=5)
-    }
+    # Save to Redis (with 5 minutes expiration) or memory as fallback
+    if redis_client:
+        try:
+            # Store code and expiry time in Redis
+            redis_key = f"email_code:{email}"
+            redis_client.setex(redis_key, 300, code)  # 300 seconds = 5 minutes
+            print(f"[Redis] Verification code stored for {email} in Redis")
+        except Exception as e:
+            print(f"[Redis] Error storing code: {e}, falling back to memory")
+            email_code_cache[email] = {
+                "code": code,
+                "expires": datetime.utcnow() + timedelta(minutes=5)
+            }
+    else:
+        # Fallback to memory storage
+        email_code_cache[email] = {
+            "code": code,
+            "expires": datetime.utcnow() + timedelta(minutes=5)
+        }
 
     if send_verification(email, code):
         return jsonify({"status": "success", "msg": "Verification code sent."}), 200
@@ -2207,17 +2375,51 @@ def reset_password_with_code():
     if not email or not code or not new_password:
         return jsonify({"status": "error", "msg": "Missing fields"}), 400
 
-    cache = email_code_cache.get(email)
-    if not cache or cache["code"] != code:
+    # Try to get code from Redis first, then fallback to memory
+    stored_code = None
+    if redis_client:
+        try:
+            redis_key = f"email_code:{email}"
+            stored_code = redis_client.get(redis_key)
+            print(f"[Redis] Retrieved code for {email}: {stored_code}")
+        except Exception as e:
+            print(f"[Redis] Error retrieving code: {e}, falling back to memory")
+            cache = email_code_cache.get(email)
+            if cache:
+                stored_code = cache["code"]
+                # Check expiry for memory cache
+                if cache.get("expires") and cache["expires"] < datetime.utcnow():
+                    return jsonify({"status": "error", "msg": "Verification code expired"}), 400
+    else:
+        # Fallback to memory storage
+        cache = email_code_cache.get(email)
+        if cache:
+            stored_code = cache["code"]
+            # Check expiry for memory cache
+            if cache.get("expires") and cache["expires"] < datetime.utcnow():
+                return jsonify({"status": "error", "msg": "Verification code expired"}), 400
+    
+    # Validate the code
+    if not stored_code or stored_code != code:
         return jsonify({"status": "error", "msg": "Invalid or expired verification code"}), 400
-    if cache.get("expires") and cache["expires"] < datetime.utcnow():
-        return jsonify({"status": "error", "msg": "Verification code expired"}), 400
 
+    # Update password
     hashed_password = bcrypt.hashpw(new_password.encode(), bcrypt.gensalt())
     result = user_collection.update_one({"email": email}, {"$set": {"password": hashed_password}})
     if result.matched_count == 0:
         return jsonify({"status": "error", "msg": "User not found"}), 404
-    del email_code_cache[email]
+    
+    # Delete the code after successful reset
+    if redis_client:
+        try:
+            redis_key = f"email_code:{email}"
+            redis_client.delete(redis_key)
+            print(f"[Redis] Deleted code for {email}")
+        except Exception as e:
+            print(f"[Redis] Error deleting code: {e}")
+    if email in email_code_cache:
+        del email_code_cache[email]
+    
     return jsonify({"status": "success", "msg": "Password reset successful"}), 200
 
 
@@ -2356,6 +2558,70 @@ def chat_ai_stream():
         print(f"Streaming interface error: {e}")
         return jsonify({"error": str(e)}), 500
 
+
+# ==================== Auto Initialize Database ====================
+def auto_initialize_database():
+    """
+    Automatically initialize database with admin accounts on first run
+    This ensures new deployments work out of the box
+    """
+    print("\n" + "=" * 60)
+    print("Checking database initialization status...")
+    print("=" * 60)
+    
+    # Check if super admin exists
+    existing_admin = user_collection.find_one({"userType": "sadmin"})
+    
+    if not existing_admin:
+        print("\n⚠️  No admin account found - Running first-time initialization...")
+        try:
+            # Import and run initialization
+            from init_db import init_admin_user, init_college_admins, init_sample_student
+            
+            print("\n1. Creating super admin account...")
+            init_admin_user()
+            
+            print("\n2. Creating college admin accounts...")
+            init_college_admins()
+            
+            print("\n3. Creating sample student account...")
+            init_sample_student()
+            
+            print("\n" + "=" * 60)
+            print("✅ Database initialization completed!")
+            print("=" * 60)
+            print("\n📋 Default Login Credentials:")
+            print("=" * 60)
+            print("🔐 Super Admin:")
+            print("   Username: admin")
+            print("   Password: admin123")
+            print("   User ID:  99000000")
+            print("\n🎓 Sample Student:")
+            print("   Username: test_student")
+            print("   Password: student123")
+            print("   User ID:  99000001")
+            print("\n🏛️  College Admins:")
+            print("   COMP Admin - Password: comp123 (User ID: 99000002)")
+            print("   ECON Admin - Password: econ123 (User ID: 99000003)")
+            print("   ARTS Admin - Password: arts123 (User ID: 99000004)")
+            print("   MATH Admin - Password: math123 (User ID: 99000005)")
+            print("=" * 60)
+            print("\n⚠️  SECURITY WARNING: Please change all default passwords after first login!")
+            print("=" * 60 + "\n")
+            
+        except Exception as e:
+            print(f"\n❌ Error during initialization: {e}")
+            import traceback
+            traceback.print_exc()
+            print("\nYou can manually run initialization with:")
+            print("   python backend/app/init_db.py")
+    else:
+        print("✅ Admin account exists - Database already initialized")
+        print("=" * 60 + "\n")
+
+
+# Run auto-initialization before starting the server
+auto_initialize_database()
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=3900, debug=True)

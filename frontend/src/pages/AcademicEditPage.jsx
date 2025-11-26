@@ -202,7 +202,7 @@ const AcademicEditPage = () => {
               </label>
               <input
                 type="text"
-                placeholder="e.g., COMPAQ or NO SPECIALISATION"
+                placeholder="e.g., COMPAQ"
                 value={specialization}
                 onChange={(e) => setSpecialization(e.target.value.toUpperCase())}
                 className="w-full px-4 py-3 border border-gray-300 rounded-xl bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -290,4 +290,5 @@ const AcademicEditPage = () => {
 };
 
 export default AcademicEditPage;
+
 

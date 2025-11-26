@@ -1,5 +1,5 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import Home from './pages/Home';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
@@ -11,10 +11,7 @@ import ProgramList from './pages/ProgramList';
 import FavoriteProgramList from './pages/FavoriteProgramList';
 import ProgressCheckPage from './pages/ProgressCheckPage';
 import ManageUserPage from './pages/ManageUserPage';
-import UploadProgramPage from './pages/UploadProgramPage';
 import UploadCoursePage from './pages/UploadCoursePage';
-import UploadCoursePDFPage from './pages/UploadCoursePDFPage';
-import UploadCenterPage from './pages/UploadCenterPage';
 import ProtectedRoute from './components/ProtectedRoute';
 
 const App = () => {
@@ -36,23 +33,19 @@ const App = () => {
         path="/sadmin/manage-user"
         element={<ProtectedRoute element={<ManageUserPage />} requiredType="sadmin" />}
       />
-      {/* Unified Upload Center */}
-      <Route
-        path="/cadmin/upload-center"
-        element={<ProtectedRoute element={<UploadCenterPage />} requiredType="cadmin" />}
-      />
-      {/* Legacy routes - keep for backward compatibility */}
-      <Route
-        path="/cadmin/upload-program"
-        element={<ProtectedRoute element={<UploadProgramPage />} requiredType="cadmin" />}
-      />
+      {/* Upload Course Page */}
       <Route
         path="/cadmin/upload-course"
         element={<ProtectedRoute element={<UploadCoursePage />} requiredType="cadmin" />}
       />
+      {/* Redirect old upload routes to upload-course */}
+      <Route
+        path="/cadmin/upload-program"
+        element={<Navigate to="/cadmin/upload-course" replace />}
+      />
       <Route
         path="/cadmin/upload-pdf"
-        element={<ProtectedRoute element={<UploadCoursePDFPage />} requiredType="cadmin" />}
+        element={<Navigate to="/cadmin/upload-course" replace />}
       />
     </Routes>
   );
