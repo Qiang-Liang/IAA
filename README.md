@@ -63,13 +63,25 @@ cd new_rag_logic
 cp .env.example .env
 ```
 
-Edit `.env` file and fill in your OpenRouter API Key:
+Edit `.env` file and fill in your credentials:
 
 ```env
+# Required: OpenRouter API Key for AI conversations
 OPENROUTER_API_KEY=your_api_key_here
+
+# Optional: Email SMTP settings (for password reset verification codes)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@gmail.com
+SMTP_PASSWORD=your_gmail_app_password
 ```
 
-> 💡 Get API Key: Visit [https://openrouter.ai/keys](https://openrouter.ai/keys)
+> 💡 **Get OpenRouter API Key**: Visit [https://openrouter.ai/keys](https://openrouter.ai/keys)
+> 
+> 📧 **Gmail App Password** (for email verification):
+> 1. Enable 2FA on your Google Account
+> 2. Generate app password at [https://myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords)
+> 3. Use the 16-character password in `.env`
 
 3. **Start Services**
 

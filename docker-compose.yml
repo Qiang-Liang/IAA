@@ -27,16 +27,9 @@ services:
       # Mount the entire agent folder to apply code changes without rebuild
       - ./agent:/app/agent
       # Note: frontend/dist is NOT mounted - use the version built into the Docker image
+    env_file:
+      - .env
     environment:
-      - FLASK_ENV=production
-      - PYTHONUNBUFFERED=1
-      - FLASK_DEBUG=1
-      # OpenRouter API Key for Claude Sonnet 3.5
-      - OPENROUTER_API_KEY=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
-      # Redis configuration for Docker network
-      - REDIS_HOST=redis
-      - REDIS_PORT=6379
-      - REDIS_DB=0
       # Hugging Face cache to speed up model downloads
       - HF_HOME=/app/.cache/huggingface
       - TRANSFORMERS_OFFLINE=0

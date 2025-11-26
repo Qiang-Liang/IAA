@@ -101,7 +101,7 @@ const ProgressCheckPage = () => {
       setSpecializationName(passed[0]?.specialization_name || "");
       
       const passedMap = passed.reduce((acc, course) => {
-        const cat = course.course_category || "Uncategorized";
+        const cat = course.course_category || "My Courses";
         if (!acc[cat]) acc[cat] = [];
         acc[cat].push(course);
         return acc;
@@ -111,7 +111,27 @@ const ProgressCheckPage = () => {
         (a.course_category || "").localeCompare(b.course_category || "")
       );
       
-      setGroupedCourses({ structure: sortedStructure, passedMap });
+      // Apply same logic as initial load: create structure if empty
+      let finalStructure = sortedStructure;
+      if (finalStructure.length === 0) {
+        const hasCoursesInResult = passed.length > 0;
+        const hasCoursesInMap = Object.keys(passedMap).length > 0;
+        
+        if (hasCoursesInResult || hasCoursesInMap) {
+          const categories = Object.keys(passedMap);
+          finalStructure = categories.map(cat => ({
+            course_category: cat,
+            credit_requirement: ""
+          }));
+        } else if (user.courses && user.courses.length > 0) {
+          finalStructure = [{
+            course_category: "My Courses",
+            credit_requirement: ""
+          }];
+        }
+      }
+      
+      setGroupedCourses({ structure: finalStructure, passedMap });
       setErrorMessage("");
       
       setIsEditMode(false);
