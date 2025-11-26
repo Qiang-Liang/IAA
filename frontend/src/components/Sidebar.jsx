@@ -76,7 +76,7 @@ const Sidebar = ({ role }) => {
             </li>
           )}
 
-          {/* System Admin only: Manage User & Upload Files */}
+          {/* System Admin only: Manage User & Upload Center */}
           {role === "sadmin" && (
             <>
               <li>
@@ -92,30 +92,30 @@ const Sidebar = ({ role }) => {
               </li>
               <li>
                 <NavLink
-                  to="/cadmin/upload-course"
+                  to="/cadmin/upload-center"
                   className={({ isActive }) =>
                     `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
                   }
                 >
                   <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Course</span>
+                  <span className="ml-2">Upload Center</span>
                 </NavLink>
               </li>
             </>
           )}
 
-          {/* Course Admin only: Upload Course */}
+          {/* College Admin only: Upload Center */}
           {role === "cadmin" && (
             <>
               <li>
                 <NavLink
-                  to="/cadmin/upload-course"
+                  to="/cadmin/upload-center"
                   className={({ isActive }) =>
                     `${navItemClass} ${isActive ? "bg-gray-600" : ""}`
                   }
                 >
                   <UploadFileIcon fontSize="small" />
-                  <span className="ml-2">Upload Course</span>
+                  <span className="ml-2">Upload Center</span>
                 </NavLink>
               </li>
             </>
