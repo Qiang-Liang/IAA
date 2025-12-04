@@ -53,9 +53,9 @@ const UOCProgressBar = ({
                   className="font-medium flex items-center space-x-1 cursor-pointer"
                 >
                   <span>
-                    {programName && user.program
-                      ? `${programName} [${user.program}]`
-                      : programName || user.program || "None"}
+                    {user.program
+                      ? `Program [${user.program}]`
+                      : programName || "None"}
                   </span>
                   {showSpecialisations ? (
                     <KeyboardArrowDownOutlinedIcon fontSize="small" />

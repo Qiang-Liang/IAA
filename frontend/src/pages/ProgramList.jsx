@@ -90,9 +90,31 @@ const ProgramList = () => {
   };
 
   const handleAcademicFieldChange = (field, value) => {
+    // Input validation based on field type
+    let validatedValue = value;
+    
+    switch(field) {
+      case 'enroll_year':
+      case 'previous_year':
+        // Only allow 4 digits
+        validatedValue = value.replace(/\D/g, '').slice(0, 4);
+        break;
+      case 'program':
+      case 'previous_program':
+        // Only allow 4 digits
+        validatedValue = value.replace(/\D/g, '').slice(0, 4);
+        break;
+      case 'specialization':
+        // Only allow 6 uppercase letters
+        validatedValue = value.replace(/[^A-Z]/gi, '').toUpperCase().slice(0, 6);
+        break;
+      default:
+        validatedValue = value;
+    }
+    
     setEditedAcademicInfo(prev => ({
       ...prev,
-      [field]: value
+      [field]: validatedValue
     }));
   };
 
@@ -162,6 +184,9 @@ const ProgramList = () => {
                     value={editedAcademicInfo.enroll_year || ""}
                     onChange={(e) => handleAcademicFieldChange("enroll_year", e.target.value)}
                     placeholder="e.g., 2023"
+                    maxLength={4}
+                    pattern="\d{4}"
+                    title="Please enter 4 digits (e.g., 2023)"
                     className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
                   />
                 ) : (
@@ -207,6 +232,9 @@ const ProgramList = () => {
                     value={editedAcademicInfo.program || ""}
                     onChange={(e) => handleAcademicFieldChange("program", e.target.value)}
                     placeholder="e.g., 8543"
+                    maxLength={4}
+                    pattern="\d{4}"
+                    title="Please enter 4 digits (e.g., 8543)"
                     className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
                   />
                 ) : (
@@ -226,8 +254,11 @@ const ProgramList = () => {
                   <input
                     type="text"
                     value={editedAcademicInfo.specialization || ""}
-                    onChange={(e) => handleAcademicFieldChange("specialization", e.target.value.toUpperCase())}
+                    onChange={(e) => handleAcademicFieldChange("specialization", e.target.value)}
                     placeholder="e.g., COMPAQ"
+                    maxLength={6}
+                    pattern="[A-Z]{6}"
+                    title="Please enter 6 uppercase letters (e.g., COMPAQ)"
                     className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
                   />
                 ) : (
@@ -279,6 +310,9 @@ const ProgramList = () => {
                           value={editedAcademicInfo.previous_program || ""}
                           onChange={(e) => handleAcademicFieldChange("previous_program", e.target.value)}
                           placeholder="e.g., 3778"
+                          maxLength={4}
+                          pattern="\d{4}"
+                          title="Please enter 4 digits (e.g., 3778)"
                           className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
                         />
                       ) : (
@@ -300,6 +334,9 @@ const ProgramList = () => {
                           value={editedAcademicInfo.previous_year || ""}
                           onChange={(e) => handleAcademicFieldChange("previous_year", e.target.value)}
                           placeholder="e.g., 2020"
+                          maxLength={4}
+                          pattern="\d{4}"
+                          title="Please enter 4 digits (e.g., 2020)"
                           className="px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-300"
                         />
                       ) : (

@@ -17,7 +17,17 @@ export const loginUser = async (data) => {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(data),
   });
-  return await res.json();
+  
+  const result = await res.json();
+  
+  // If response is not ok, throw error with status and message
+  if (!res.ok) {
+    const error = new Error(result.msg || 'Login failed');
+    error.response = { data: result, status: res.status };
+    throw error;
+  }
+  
+  return result;
 };
 
 

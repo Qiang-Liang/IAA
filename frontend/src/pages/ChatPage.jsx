@@ -140,6 +140,43 @@ const ChatPage = () => {
     }
   };
 
+  const handleResetToChoice = async () => {
+    console.log("🔄 Reset to choice clicked");
+    
+    // Always show conversation choice screen
+    try {
+      console.log("📞 Checking chat status...");
+      const status = await checkChatStatus();
+      console.log("📊 Chat status:", status);
+      
+      // Always show the choice screen regardless of status
+      console.log("✅ Showing conversation choice screen");
+      setRecallPending(true);
+      setIsChatReady(false);
+      setChatHistory([
+        {
+          role: "assistant",
+          isRecallPrompt: true,
+          text: status.start_information === "recall" 
+            ? "You have an unfinished conversation. Would you like to continue it?"
+            : "Would you like to start a new conversation or check if there's a previous one?",
+        },
+      ]);
+    } catch (err) {
+      console.error("❌ Failed to check chat status:", err);
+      // Fallback: show choice screen anyway
+      setRecallPending(true);
+      setIsChatReady(false);
+      setChatHistory([
+        {
+          role: "assistant",
+          isRecallPrompt: true,
+          text: "You have an unfinished conversation. Would you like to continue it?",
+        },
+      ]);
+    }
+  };
+
   // for block
 
   // const handleSend = async () => {
@@ -405,6 +442,15 @@ const ChatPage = () => {
                 }}
                 disabled={loading || !isChatReady}
               />
+
+              <button
+                onClick={handleResetToChoice}
+                className="px-4 py-2 rounded border border-gray-400 text-gray-700 hover:bg-gray-100 transition-colors duration-200"
+                disabled={loading}
+                title="Return to conversation choice"
+              >
+                🔄 New Chat
+              </button>
 
               <button
                 onClick={handleSend}

@@ -14,6 +14,7 @@ function LoginPage() {
   const [accountId, setAccountId] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false); // show password
+  const [agreePolicy, setAgreePolicy] = useState(false); // privacy policy agreement
   const [alert, setAlert] = useState({ type: '', message: '' });
   const [showAlert, setShowAlert] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -22,6 +23,14 @@ function LoginPage() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+
+    // Check privacy policy agreement
+    if (!agreePolicy) {
+      setAlert({ type: 'error', message: 'Please agree to the Privacy Policy to continue.' });
+      setShowAlert(true);
+      setTimeout(() => setShowAlert(false), 3000);
+      return;
+    }
 
     const loginData = {
       user_id: accountId, 
@@ -51,16 +60,28 @@ function LoginPage() {
           }
         }, 1500);
       } else {
-        // Password does not match
+        // Login failed - show generic error from backend
         setAlert({ type: 'error', message: result.msg || 'Invalid credentials.' });
         setShowAlert(true);
-        setTimeout(() => setShowAlert(false), 2000);
+        setTimeout(() => setShowAlert(false), 3000);
       }
     } catch (err) {
       console.error('Login failed:', err);
-      setAlert({ type: 'error', message: 'Something went wrong during login.' });
+      
+      // Provide specific error messages based on error status
+      let errorMessage = 'Something went wrong during login.';
+      
+      if (err.status === 404 || err.message?.includes('User not found')) {
+        errorMessage = '❌ User not found. Please check your email/ID or register a new account.';
+      } else if (err.status === 401 || err.message?.includes('Wrong password')) {
+        errorMessage = '🔒 Incorrect password. Please try again or use "Forgot Password" to reset.';
+      } else if (err.message) {
+        errorMessage = err.message;
+      }
+      
+      setAlert({ type: 'error', message: errorMessage });
       setShowAlert(true);
-      setTimeout(() => setShowAlert(false), 2000);
+      setTimeout(() => setShowAlert(false), 4000);
     }
 
   };
@@ -150,10 +171,50 @@ function LoginPage() {
                   </button>
                 </div>
                 
+                {/* Privacy Policy Agreement */}
+                <div className="flex items-start gap-3 px-2">
+                  <input
+                    type="checkbox"
+                    id="privacy-policy"
+                    checked={agreePolicy}
+                    onChange={(e) => setAgreePolicy(e.target.checked)}
+                    className="mt-1 w-4 h-4 text-yellow-400 bg-white border-gray-300 rounded focus:ring-yellow-400 focus:ring-2 cursor-pointer"
+                  />
+                  <label htmlFor="privacy-policy" className="text-xs text-slate-600 leading-relaxed cursor-pointer">
+                    I agree to the{' '}
+                    <a
+                      href="#"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        alert('Privacy Policy:\n\nWe collect and use your academic information solely for providing personalized academic advisory services. Your data is stored locally and will not be shared with third parties without your consent.\n\nFor detailed information, please contact the system administrator.');
+                      }}
+                      className="text-yellow-600 hover:text-yellow-500 font-medium underline"
+                    >
+                      Privacy Policy
+                    </a>
+                    {' '}and{' '}
+                    <a
+                      href="#"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        alert('Terms of Service:\n\n1. This system is for academic advisory purposes only\n2. AI-generated advice should be verified independently\n3. Users are responsible for their academic decisions\n4. Uploaded files must comply with copyright laws\n\nFor complete terms, please contact the system administrator.');
+                      }}
+                      className="text-yellow-600 hover:text-yellow-500 font-medium underline"
+                    >
+                      Terms of Service
+                    </a>
+                  </label>
+                </div>
+                
                 {/* Login button */}
                 <button
                   type="submit"
-                  className="w-full rounded-full bg-gradient-to-r from-slate-900 via-slate-800 to-black text-white py-3 text-base font-semibold shadow-[0_20px_40px_-25px_rgba(17,24,39,0.85)] hover:shadow-[0_24px_45px_-20px_rgba(17,24,39,0.75)] transition-all duration-200"
+                  disabled={!agreePolicy}
+                  className={`w-full rounded-full py-3 text-base font-semibold transition-all duration-200 ${
+                    agreePolicy 
+                      ? 'bg-gradient-to-r from-slate-900 via-slate-800 to-black text-white shadow-[0_20px_40px_-25px_rgba(17,24,39,0.85)] hover:shadow-[0_24px_45px_-20px_rgba(17,24,39,0.75)]' 
+                      : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                  }`}
                 >
                   Login
                 </button>

@@ -159,10 +159,28 @@ const ProgressCheckPage = () => {
   };
 
   const handleCourseChange = (index, field, value) => {
+    let validatedValue = value;
+    
+    // Validate course code input
+    if (field === 'code') {
+      // Only allow uppercase letters and numbers, max 8 characters (e.g., COMP9900)
+      validatedValue = value.replace(/[^A-Z0-9]/gi, '').toUpperCase().slice(0, 8);
+      
+      // Check for duplicates (excluding current index)
+      const isDuplicate = editForm.courses.some((course, i) => 
+        i !== index && course.code.toUpperCase() === validatedValue.toUpperCase() && validatedValue !== ""
+      );
+      
+      if (isDuplicate) {
+        alert(`⚠️ Course "${validatedValue}" has already been added. Please choose a different course.`);
+        return; // Don't update if duplicate
+      }
+    }
+    
     setEditForm(prev => ({
       ...prev,
       courses: prev.courses.map((course, i) => 
-        i === index ? { ...course, [field]: value } : course
+        i === index ? { ...course, [field]: validatedValue } : course
       )
     }));
   };
@@ -382,10 +400,19 @@ const ProgressCheckPage = () => {
                   <div className="grid grid-cols-2 gap-4">
                     <TextField
                       label="Enroll Year"
-                      type="number"
+                      type="text"
                       value={editForm.enrollYear}
-                      onChange={(e) => setEditForm({ ...editForm, enrollYear: e.target.value })}
+                      onChange={(e) => {
+                        // Only allow 4 digits
+                        const value = e.target.value.replace(/\D/g, '').slice(0, 4);
+                        setEditForm({ ...editForm, enrollYear: value });
+                      }}
                       placeholder="e.g., 2023"
+                      inputProps={{ 
+                        maxLength: 4,
+                        pattern: "\\d{4}",
+                        title: "Please enter 4 digits (e.g., 2023)"
+                      }}
                       fullWidth
                     />
                     
@@ -403,17 +430,37 @@ const ProgressCheckPage = () => {
                     
                     <TextField
                       label="Program Code"
+                      type="text"
                       value={editForm.program}
-                      onChange={(e) => setEditForm({ ...editForm, program: e.target.value })}
+                      onChange={(e) => {
+                        // Only allow 4 digits
+                        const value = e.target.value.replace(/\D/g, '').slice(0, 4);
+                        setEditForm({ ...editForm, program: value });
+                      }}
                       placeholder="e.g., 8543"
+                      inputProps={{ 
+                        maxLength: 4,
+                        pattern: "\\d{4}",
+                        title: "Please enter 4 digits (e.g., 8543)"
+                      }}
                       fullWidth
                     />
                     
                     <TextField
                       label="Specialization"
+                      type="text"
                       value={editForm.specialization}
-                      onChange={(e) => setEditForm({ ...editForm, specialization: e.target.value.toUpperCase() })}
+                      onChange={(e) => {
+                        // Only allow 6 uppercase letters
+                        const value = e.target.value.replace(/[^A-Z]/gi, '').toUpperCase().slice(0, 6);
+                        setEditForm({ ...editForm, specialization: value });
+                      }}
                       placeholder="e.g., COMPAQ"
+                      inputProps={{ 
+                        maxLength: 6,
+                        pattern: "[A-Z]{6}",
+                        title: "Please enter 6 uppercase letters (e.g., COMPAQ)"
+                      }}
                       fullWidth
                     />
                   </div>
@@ -436,10 +483,15 @@ const ProgressCheckPage = () => {
                           <TextField
                             label="Course Code"
                             value={course.code}
-                            onChange={(e) => handleCourseChange(index, 'code', e.target.value.toUpperCase())}
+                            onChange={(e) => handleCourseChange(index, 'code', e.target.value)}
                             placeholder="e.g., COMP9900"
                             size="small"
                             className="flex-1"
+                            inputProps={{ 
+                              maxLength: 8,
+                              pattern: "[A-Z0-9]{4,8}",
+                              title: "Course code (e.g., COMP9900, ACCT2589)"
+                            }}
                           />
                           
                           <TextField
@@ -495,7 +547,10 @@ const ProgressCheckPage = () => {
                 {/* Program layer (outermost) */}
                 <div className="flex items-center justify-between border-b pb-3 mb-4">
                   <h2 className="text-2xl font-bold text-gray-800">
-                    {(programName || "Program Name") + (specializationName ? ` [${specializationName}]` : "")}
+                    {userInfo?.program 
+                      ? `Program [${userInfo.program}]`
+                      : (programName || "Program Name") + (specializationName ? ` [${specializationName}]` : "")
+                    }
                   </h2>
                   <span className="text-sm text-gray-600">Total: {requiredUOC} Units of Credit</span>
                 </div>
