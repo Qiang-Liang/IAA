@@ -6,33 +6,33 @@ An intelligent academic advisory system based on RAG (Retrieval-Augmented Genera
 
 ---
 
-## ✨ Core Features
+## Core Features
 
-### 🤖 Intelligent AI Assistant
+### Intelligent AI Assistant
 - **RAG-Enhanced Conversations**: Combines FAISS vector retrieval with LLM generation for accurate academic advice
 - **Dual Index System**: Base knowledge index + user-uploaded documents for hybrid retrieval
 - **Personalized Responses**: Customized advice based on students' academic background, interests, and career goals
 - **Follow-up Questions**: Smart recommendation of related follow-up questions to guide in-depth discussion
 
-### 👥 Multi-Role System
+### Multi-Role System
 - **Super Admin**: Global system management, user permission control
 - **College Admin**: Upload and manage course materials and PDF documents for their college
 - **Enrolled Student**: View study progress, plan courses, consult AI
 - **Prospective Student**: Browse program list, bookmark programs of interest
 
-### 📚 Course & Progress Management
+### Course & Progress Management
 - **Course Structure Visualization**: Automatically displays program requirements, core courses, electives
 - **Progress Tracking**: Real-time display of completed credits, remaining credits, course status
 - **Academic Info Editing**: Students can independently set enrollment year, major, electives, etc.
 - **Undergraduate Background Recording**: Graduate students can record undergraduate education details
 
-### 📁 File Upload & Management
+### File Upload & Management
 - **Course JSON Upload**: Batch import course information
 - **PDF Document Upload**: Upload course syllabi, handbooks, and other academic materials
 - **Auto Indexing**: Uploaded PDFs are automatically parsed and added to FAISS vector database
 - **Upload Log Tracking**: Records uploader, timestamp, file renaming, and other detailed information
 
-### 🔒 Security & Authentication
+### Security & Authentication
 - **JWT Token Authentication**: Secure user session management
 - **Redis Caching**: Verification codes, user profile caching for improved performance
 - **Password Reset**: Email verification code-based password reset
@@ -40,15 +40,15 @@ An intelligent academic advisory system based on RAG (Retrieval-Augmented Genera
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
-### 📋 Prerequisites
+### Prerequisites
 
 - **Docker** and **Docker Compose** (recommended)
 - Or: **Python 3.11+** + **Node.js 20+** (for local development)
 - **OpenRouter API Key** (for AI conversations)
 
-### 🎯 One-Click Deployment (Recommended)
+### One-Click Deployment (Recommended)
 
 1. **Clone Repository**
 
@@ -76,12 +76,7 @@ SMTP_USER=your_email@gmail.com
 SMTP_PASSWORD=your_gmail_app_password
 ```
 
-> 💡 **Get OpenRouter API Key**: Visit [https://openrouter.ai/keys](https://openrouter.ai/keys)
-> 
-> 📧 **Gmail App Password** (for email verification):
-> 1. Enable 2FA on your Google Account
-> 2. Generate app password at [https://myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords)
-> 3. Use the 16-character password in `.env`
+> **Get OpenRouter API Key**: Visit https://openrouter.ai/keys
 
 3. **Start Services**
 
@@ -97,7 +92,7 @@ Open your browser and visit: **http://localhost:3900**
 
 ---
 
-## 🔐 Default Login Accounts
+## Default Login Accounts
 
 The system **automatically creates** the following accounts on first startup:
 
@@ -121,11 +116,11 @@ The system **automatically creates** the following accounts on first startup:
 - **User ID**: `99000001`
 - **Role**: Enrolled student
 
-> ⚠️ **Security Warning**: Please change all default passwords after first login!
+> **Security Warning**: Please change all default passwords after first login!
 
 ---
 
-## 🛠️ Technical Architecture
+## Technical Architecture
 
 ### Backend Stack
 - **Flask**: Web framework
@@ -153,7 +148,7 @@ The system **automatically creates** the following accounts on first startup:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 new_rag_logic/
@@ -175,7 +170,7 @@ new_rag_logic/
 │   └── data/                    # Base data (Handbook, course info)
 ├── backend/                     # Flask backend
 │   └── app/
-│       ├── backend_system.py    # Main application entry ⭐
+│       ├── backend_system.py    # Main application entry
 │       ├── db_manager.py        # SQLite database management
 │       ├── init_db.py           # Database initialization script
 │       └── unsw_academic.db     # SQLite database file (auto-generated)
@@ -199,9 +194,9 @@ new_rag_logic/
 
 ---
 
-## 📖 Usage Guide
+## Usage Guide
 
-### 1️⃣ Student Users
+### Student Users
 
 #### Set Academic Information
 1. After login, go to **Program List** page
@@ -230,7 +225,7 @@ new_rag_logic/
 3. AI will provide personalized advice based on your academic background and uploaded materials
 4. Click recommended **Follow-up questions** to continue in-depth discussion
 
-### 2️⃣ College Admins
+### College Admins
 
 #### Upload Course PDFs
 1. After login, go to **Upload Center** → **Course PDFs**
@@ -246,7 +241,7 @@ new_rag_logic/
 - View all upload records in **Upload Center** page
 - Delete files no longer needed (will also be removed from index)
 
-### 3️⃣ Super Admin
+### Super Admin
 
 #### User Management
 1. Go to **Manage Users** page
@@ -256,159 +251,7 @@ new_rag_logic/
 
 ---
 
-## 🔧 Advanced Configuration
-
-### Rebuild FAISS Index
-
-If you need to rebuild the base FAISS index (e.g., after adding new Handbook data):
-
-```bash
-# Enter container
-docker exec -it new_rag_logic-academic-advisor-1 bash
-
-# Run index build script
-cd /app/agent
-python build_faiss_optimized.py
-```
-
-### Local Development Mode
-
-If you want to run locally (without Docker):
-
-1. **Install Python Dependencies**
-
-```bash
-pip install -r requirements.txt
-```
-
-2. **Install Frontend Dependencies**
-
-```bash
-cd frontend
-npm install
-```
-
-3. **Start Redis** (optional, will automatically use in-memory cache if not available)
-
-```bash
-# macOS
-brew install redis
-brew services start redis
-
-# Ubuntu
-sudo apt install redis-server
-sudo systemctl start redis
-```
-
-4. **Start Backend**
-
-```bash
-cd backend/app
-python backend_system.py
-```
-
-5. **Start Frontend (Development Mode)**
-
-```bash
-cd frontend
-npm run dev
-```
-
-6. **Build Frontend (Production Mode)**
-
-```bash
-cd frontend
-npm run build
-# Build artifacts will be in dist/ directory, backend will serve automatically
-```
-
----
-
-## 🐛 Troubleshooting
-
-### Issue 1: Docker Build Failed
-
-**Error**: `ERROR: failed to solve: process "/bin/sh -c npm ci" did not complete successfully`
-
-**Solution**:
-```bash
-# Clear Docker cache
-docker system prune -a
-docker-compose build --no-cache
-```
-
-### Issue 2: FAISS Index Load Failed
-
-**Error**: `AssertionError` or dimension mismatch
-
-**Solution**:
-```bash
-# Rebuild FAISS index
-docker exec -it new_rag_logic-academic-advisor-1 bash
-cd /app/agent
-python build_faiss_optimized.py
-exit
-docker-compose restart academic-advisor
-```
-
-### Issue 3: Cannot Access Website
-
-**Error**: `ERR_CONNECTION_RESET` or `ERR_CONNECTION_REFUSED`
-
-**Solution**:
-1. Confirm containers are running: `docker ps`
-2. Confirm port mapping: Check if other services are using port 3900
-3. Use `http://` instead of `https://`
-4. Clear browser cache (Ctrl+Shift+R or Cmd+Shift+R)
-
-### Issue 4: AI Response Slow
-
-**Possible Causes**: First model load, network latency, RAG retrieval time
-
-**Optimization Suggestions**:
-- Ensure stable network connection
-- Wait for model to fully load (check Docker logs)
-- Verify OpenRouter API Key is valid
-- RAG retrieval is already optimized (fetch_k reduced to 12)
-
-### Issue 5: Redis Connection Failed
-
-**Error**: `[Redis] Could not connect to Redis`
-
-**Impact**: System will automatically use in-memory cache, functionality unaffected
-
-**Solution** (if Redis needed):
-```bash
-# Check Redis container status
-docker ps | grep redis
-
-# Restart Redis
-docker-compose restart redis
-```
-
----
-
-## 🔄 Auto-Initialization Feature
-
-### 🎯 Out-of-the-Box Design
-
-This system uses an **intelligent auto-initialization** mechanism to ensure anyone cloning the repository can use it directly:
-
-1. **On First Startup**:
-   - System automatically detects if admin accounts exist in database
-   - If not, automatically creates all default accounts (see "Default Login Accounts" above)
-   - Clearly displays all login credentials and security warnings in terminal
-
-2. **On Subsequent Startups**:
-   - Detects existing admin accounts, skips initialization
-   - Starts services directly
-
-3. **Technical Implementation**:
-   - `auto_initialize_database()` function in `backend/app/backend_system.py`
-   - Calls initialization functions in `backend/app/init_db.py`
-   - Executes automatically before Flask app starts
-
-### 📝 Initialization Flow
+### Initialization Flow
 
 ```
 Start Flask Application
@@ -429,66 +272,11 @@ Start App    ├─ Create 4 college admins
             Continue startup
 ```
 
----
-
-## 📊 Performance Optimization Record
-
-### RAG Retrieval Optimization
-- **Embedding Model**: Switched from `all-mpnet-base-v2` (768-dim) to `all-MiniLM-L6-v2` (384-dim)
-- **Retrieval Parameters**: `fetch_k` reduced from 20 to 12, `final_k` from 5 to 4
-- **Dual Index Weighting**: Base index 70% + User upload index 30%
-- **Performance Improvement**: RAG retrieval speed improved ~40%, total response time improved ~15%
-
-For detailed optimization explanation: See [`OPTIMIZATION_SUMMARY.md`](./OPTIMIZATION_SUMMARY.md)
-
----
-
-## 🤝 Contributing
-
-Issues and Pull Requests are welcome!
-
-1. Fork this repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is open-sourced under the MIT License. See [LICENSE](./LICENSE) file for details.
-
----
-
-## 👥 Authors & Acknowledgments
-
-**Development Team**:
-- Backend Development: Backend Team
-- Frontend Development: Frontend Team
-- AI Engineering: AI Team
-
-**Special Thanks**:
-- OpenRouter for providing LLM API services
-- LangChain & LangGraph for Agent framework
-- HuggingFace for open-source embedding models
-- UNSW for academic data support
-
----
-
-## 📞 Contact
-
-For questions or suggestions, please contact us through:
-
-- **GitHub Issues**: [Submit Issue](https://github.com/your-repo/issues)
-- **Email**: your-email@example.com
-
----
-
 <div align="center">
 
-**⭐ If this project helps you, please give us a Star! ⭐**
-
-Made with ❤️ by IAA Team
+Made by IAA Team
 
 </div>
+
+
+[def]: https://openrouter.ai/keys
