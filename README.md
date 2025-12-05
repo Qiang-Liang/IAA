@@ -52,7 +52,7 @@ An intelligent academic advisory system based on RAG (Retrieval-Augmented Genera
 
 ```bash
 git clone <your-repo-url>
-cd new_rag_logic
+cd capstone-project-25t3-9900-f12a-cake
 ```
 
 2. **Configure Environment Variables**
